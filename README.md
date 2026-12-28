@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  162 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  167 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
 </p>
 
 <p align="center">
@@ -17,19 +17,19 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
-| [Bandeiras de cartão](#bandeiras-de-cartão) | 4 | [`logos/bandeiras`](./logos/bandeiras) |
+| [Bandeiras de cartão](#bandeiras-de-cartão) | 7 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Adquirentes](#adquirentes) | 8 | [`logos/adquirentes`](./logos/adquirentes) |
-| [Meios de pagamento](#meios-de-pagamento) | 5 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
+| [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 111 delas também têm **SVG**, que fica nítido em qualquer tamanho.
+Todas têm **PNG**, e 121 delas também têm **SVG**, que fica nítido em qualquer tamanho.
 
 ## Como usar
 
 ### Direto da internet, sem baixar nada
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bandeiras/visa.png" alt="Visa" height="40">
+<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bandeiras/visa.svg" alt="Visa" height="40">
 <img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bancos/nubank.svg" alt="Nubank" width="48" height="48">
 ```
 
@@ -211,14 +211,17 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 
 ## Bandeiras de cartão
 
-<img src="./previa/bandeiras.png" alt="Visa, Mastercard, Elo e American Express" width="700">
+<img src="./previa/bandeiras.png" alt="Visa, Mastercard, Elo, American Express, Hipercard, Diners Club e Cabal" width="700">
 
 | Marca | `id` | Arquivos |
 | --- | --- | --- |
-| American Express | `american-express` | [png](./logos/bandeiras/american-express.png) |
-| Elo | `elo` | [png](./logos/bandeiras/elo.png) |
-| Mastercard | `mastercard` | [png](./logos/bandeiras/mastercard.png) |
-| Visa | `visa` | [png](./logos/bandeiras/visa.png) |
+| American Express | `american-express` | [svg](./logos/bandeiras/american-express.svg) · [png](./logos/bandeiras/american-express.png) |
+| Cabal | `cabal` | [png](./logos/bandeiras/cabal.png) |
+| Diners Club | `diners-club` | [svg](./logos/bandeiras/diners-club.svg) · [png](./logos/bandeiras/diners-club.png) |
+| Elo | `elo` | [svg](./logos/bandeiras/elo.svg) · [png](./logos/bandeiras/elo.png) |
+| Hipercard | `hipercard` | [svg](./logos/bandeiras/hipercard.svg) · [png](./logos/bandeiras/hipercard.png) |
+| Mastercard | `mastercard` | [svg](./logos/bandeiras/mastercard.svg) · [png](./logos/bandeiras/mastercard.png) |
+| Visa | `visa` | [svg](./logos/bandeiras/visa.svg) · [png](./logos/bandeiras/visa.png) |
 
 ## Adquirentes
 
@@ -241,11 +244,15 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 
 | Marca | `id` | Arquivos |
 | --- | --- | --- |
-| Apple Pay | `apple-pay` | [png](./logos/meios-de-pagamento/apple-pay.png) |
+| Apple Pay | `apple-pay` | [svg](./logos/meios-de-pagamento/apple-pay.svg) · [png](./logos/meios-de-pagamento/apple-pay.png) |
 | Boleto | `boleto` | [svg](./logos/meios-de-pagamento/boleto.svg) · [png](./logos/meios-de-pagamento/boleto.png) |
 | Google Pay | `google-pay` | [png](./logos/meios-de-pagamento/google-pay.png) |
+| Google Pay (texto cinza) | `google-pay-cinza` | [svg](./logos/meios-de-pagamento/google-pay-cinza.svg) · [png](./logos/meios-de-pagamento/google-pay-cinza.png) |
 | Pix | `pix` | [png](./logos/meios-de-pagamento/pix.png) |
-| Samsung Pay | `samsung-pay` | [png](./logos/meios-de-pagamento/samsung-pay.png) |
+| Pix (texto cinza) | `pix-cinza` | [svg](./logos/meios-de-pagamento/pix-cinza.svg) · [png](./logos/meios-de-pagamento/pix-cinza.png) |
+| Samsung Pay | `samsung-pay` | [svg](./logos/meios-de-pagamento/samsung-pay.svg) · [png](./logos/meios-de-pagamento/samsung-pay.png) |
+
+O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf) indica como preferencial o Pix com símbolo verde e texto cinza, que aqui é o `pix-cinza`.
 
 ## Operadoras
 
@@ -278,6 +285,8 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 ## Créditos
 
 As logos de bancos e adquirentes e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
+
+As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/) e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 
