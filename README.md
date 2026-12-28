@@ -248,11 +248,11 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Boleto | `boleto` | [svg](./logos/meios-de-pagamento/boleto.svg) · [png](./logos/meios-de-pagamento/boleto.png) |
 | Google Pay | `google-pay` | [png](./logos/meios-de-pagamento/google-pay.png) |
 | Google Pay (texto cinza) | `google-pay-cinza` | [svg](./logos/meios-de-pagamento/google-pay-cinza.svg) · [png](./logos/meios-de-pagamento/google-pay-cinza.png) |
-| Pix | `pix` | [png](./logos/meios-de-pagamento/pix.png) |
-| Pix (texto cinza) | `pix-cinza` | [svg](./logos/meios-de-pagamento/pix-cinza.svg) · [png](./logos/meios-de-pagamento/pix-cinza.png) |
+| Pix | `pix` | [svg](./logos/meios-de-pagamento/pix.svg) · [png](./logos/meios-de-pagamento/pix.png) |
+| Pix (texto preto) | `pix-preto` | [png](./logos/meios-de-pagamento/pix-preto.png) |
 | Samsung Pay | `samsung-pay` | [svg](./logos/meios-de-pagamento/samsung-pay.svg) · [png](./logos/meios-de-pagamento/samsung-pay.png) |
 
-O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf) indica como preferencial o Pix com símbolo verde e texto cinza, que aqui é o `pix-cinza`.
+O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf) indica como preferencial a versão com símbolo verde e texto cinza, que aqui é o `pix`. A versão com texto preto continua disponível como `pix-preto`.
 
 ## Operadoras
 
