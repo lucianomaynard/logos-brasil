@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  167 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  168 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 7 | [`logos/bandeiras`](./logos/bandeiras) |
-| [Adquirentes](#adquirentes) | 8 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 9 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 121 delas também têm **SVG**, que fica nítido em qualquer tamanho.
+Todas têm **PNG**, e 122 delas também têm **SVG**, que fica nítido em qualquer tamanho.
 
 ## Como usar
 
@@ -235,6 +235,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | InfinitePay | `infinitepay` | 542 | [svg](./logos/adquirentes/infinitepay.svg) · [png](./logos/adquirentes/infinitepay.png) |
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
+| Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
 
@@ -284,7 +285,7 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos e adquirentes e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
+As logos de bancos e adquirentes (exceto a Rede) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
 
 As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/) e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
