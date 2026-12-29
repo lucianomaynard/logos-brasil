@@ -269,7 +269,7 @@
   {"logo":"vouchers/triocard","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x123"},
   {"logo":"vouchers/uneocard","png":"imagem de origem","tamanho":"220x106"},
   {"logo":"vouchers/unik","png":"imagem de origem","tamanho":"198x98","aviso":"origem com só 132 px"},
-  {"logo":"vouchers/up-brasil","png":"imagem de origem","tamanho":"220x109"},
+  {"logo":"vouchers/up-brasil","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x109"},
   {"logo":"vouchers/usecred","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x37"},
   {"logo":"vouchers/vale-card","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x105"},
   {"logo":"vouchers/vale-shop","png":"imagem de origem","tamanho":"220x88"},

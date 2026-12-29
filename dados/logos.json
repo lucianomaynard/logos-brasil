@@ -243,7 +243,7 @@
   {"id": "triocard", "nome": "TrioCard", "categorias": ["vouchers"], "svg": "logos/vouchers/triocard.svg", "png": "logos/vouchers/triocard.png", "vetorizado": true, "fonte": "https://triocard.com.br/"},
   {"id": "uneocard", "nome": "UneoCard", "categorias": ["vouchers"], "png": "logos/vouchers/uneocard.png", "baixa_resolucao": true, "fonte": "https://www.calculadoradetaxas.com.br/bandeiras"},
   {"id": "unik", "nome": "Unik", "categorias": ["vouchers"], "png": "logos/vouchers/unik.png", "baixa_resolucao": true, "fonte": "https://www.calculadoradetaxas.com.br/bandeiras"},
-  {"id": "up-brasil", "nome": "Up Brasil (Up Plan)", "categorias": ["vouchers"], "png": "logos/vouchers/up-brasil.png", "fonte": "https://www.upbrasil.com/"},
+  {"id": "up-brasil", "nome": "Up Brasil (Up Plan)", "categorias": ["vouchers"], "svg": "logos/vouchers/up-brasil.svg", "png": "logos/vouchers/up-brasil.png", "fonte": "https://www.upbrasil.com/wp-content/uploads/2026/06/up-logo-novo.svg"},
   {"id": "usecred", "nome": "Usecred", "categorias": ["vouchers"], "svg": "logos/vouchers/usecred.svg", "png": "logos/vouchers/usecred.png", "vetorizado": true, "fonte": "https://www.usecred.com.br/"},
   {"id": "vale-card", "nome": "Vale Card", "categorias": ["vouchers"], "svg": "logos/vouchers/vale-card.svg", "png": "logos/vouchers/vale-card.png", "fonte": "https://www.valecard.com.br/"},
   {"id": "vale-shop", "nome": "Vale Shop", "categorias": ["vouchers"], "png": "logos/vouchers/vale-shop.png", "baixa_resolucao": true, "fonte": "https://www.calculadoradetaxas.com.br/bandeiras"},

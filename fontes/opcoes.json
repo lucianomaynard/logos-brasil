@@ -139,10 +139,6 @@
   "unik": {
     "remover_fundo_branco": true
   },
-  "up-brasil": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
   "vero-pay": {
     "remover_fundo_branco": true,
     "branco_interno": true,
