@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  271 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  281 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -16,24 +16,26 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
-| [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
-| [Bandeiras de cartão](#bandeiras-de-cartão) | 26 | [`logos/bandeiras`](./logos/bandeiras) |
-| [Vouchers e benefícios](#vouchers-e-benefícios) | 82 | [`logos/vouchers`](./logos/vouchers) |
+| [Bancos e instituições](#bancos-e-instituições) | 140 | [`logos/bancos`](./logos/bancos) |
+| [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
+| [Vouchers e benefícios](#vouchers-e-benefícios) | 87 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
-| [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
+| [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 205 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 213 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
-Outras 21 só foram encontradas em imagens pequenas e servem para tamanhos reduzidos. Elas aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
+Outras 20 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
+
+O [relatório de atualização](./LOGO_UPDATE_REPORT.md) mostra, marca por marca, a fonte consultada, a data e o que ainda falta confirmar.
 
 ## Como usar
 
 ### Direto da internet, sem baixar nada
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bandeiras/visa.svg" alt="Visa" height="40">
-<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bancos/nubank.svg" alt="Nubank" width="48" height="48">
+<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bandeiras/visa.svg" alt="Visa" width="64" height="64">
+<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main/logos/bancos/nubank.svg" alt="Nubank" width="64" height="64">
 ```
 
 O endereço é sempre `logos/<categoria>/<id>.<svg ou png>`. O `id` está nas tabelas abaixo.
@@ -57,8 +59,33 @@ logoDoBanco('00000000'); // Banco do Brasil, pelo ISPB
 
 ### Tamanhos
 
-- **Bancos e adquirentes:** ícones quadrados. O PNG tem 256×256. No SVG, defina largura e altura iguais.
-- **Bandeiras, vouchers, meios de pagamento e operadoras:** proporção 3:1. Use 120×40, 180×60 ou 240×80.
+Todas as logos seguem o mesmo padrão, em SVG e PNG:
+
+| Item | Medida |
+| --- | --- |
+| Canvas | 256×256 |
+| Área útil máxima | 220×220 |
+| Margem mínima | 18 px de cada lado |
+| Fundo | transparente |
+| Posição | centralizada, sem esticar nem cortar |
+
+**Use sempre largura e altura iguais**, como 48×48 ou 96×96. Assim qualquer logo cabe no mesmo espaço da tela. As horizontais, como Visa e Elo, ocupam a largura toda e sobra espaço acima e abaixo.
+
+Poucas logos em baixa resolução ficam menores que 220 px, para não borrar.
+
+### Se você já usava este pacote
+
+Os endereços continuam os mesmos, mas bandeiras, vouchers, meios de pagamento e operadoras eram 3:1 (720×240) e agora são quadradas. Troque medidas como `120×40` por medidas iguais, como `96×96`. Com largura e altura diferentes, o PNG fica esticado.
+
+Para continuar com as imagens antigas, troque `@main` por `@0396839` no endereço:
+
+```html
+<img src="https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@0396839/logos/bandeiras/visa.svg" alt="Visa" width="120" height="40">
+```
+
+### Ver todas de uma vez
+
+Baixe o pacote e abra `previa/index.html` no navegador. A página mostra todas as logos em fundo claro ou escuro, em SVG ou PNG, com busca.
 
 ## Bancos e instituições
 
@@ -157,6 +184,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Mercado Bitcoin | `mercado-bitcoin` | 576 | [svg](./logos/bancos/mercado-bitcoin.svg) · [png](./logos/bancos/mercado-bitcoin.png) |
 | Mercantil | `mercantil` | 389, 567 | [svg](./logos/bancos/mercantil.svg) · [png](./logos/bancos/mercantil.png) |
 | Mercedes-Benz | `mercedes-benz` | 381 | [png](./logos/bancos/mercedes-benz.png) |
+| meutudo | `meutudo` | — | [svg](./logos/bancos/meutudo.svg) · [png](./logos/bancos/meutudo.png) |
 | Midway | `midway` | 358 | [svg](./logos/bancos/midway.svg) · [png](./logos/bancos/midway.png) |
 | Mizuho | `mizuho` | 370 | [png](./logos/bancos/mizuho.png) |
 | Morgan Stanley | `morgan-stanley` | 066 | [png](./logos/bancos/morgan-stanley.png) |
@@ -168,11 +196,12 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Ouribank | `ouribank` | 712 | [png](./logos/bancos/ouribank.png) |
 | PagueVeloz | `pagueveloz` | 517 | [svg](./logos/bancos/pagueveloz.svg) · [png](./logos/bancos/pagueveloz.png) |
 | Paraná Banco | `parana-banco` | 254 | [png](./logos/bancos/parana-banco.png) |
-| Parati (meutudo) | `parati` | 326 | [svg](./logos/bancos/parati.svg) · [png](./logos/bancos/parati.png) |
+| Parati (meutudo) | `parati` | 326 | [svg](./logos/bancos/parati.svg) · [png](./logos/bancos/parati.png) (marca anterior, veja `meutudo`) |
 | Pefisa | `pefisa` | 174 | [svg](./logos/bancos/pefisa.svg) · [png](./logos/bancos/pefisa.png) |
 | PicPay | `picpay` | 079, 380, 469 | [svg](./logos/bancos/picpay.svg) · [png](./logos/bancos/picpay.png) |
-| PinBank | `pinbank` | 529 | [png](./logos/bancos/pinbank.png) |
+| PinBank | `pinbank` | 529 | [png](./logos/bancos/pinbank.png) (marca anterior, veja `pinfinance`) |
 | Pine | `pine` | 643 | [svg](./logos/bancos/pine.svg) · [png](./logos/bancos/pine.png) |
+| Pinfinance | `pinfinance` | — | [svg](./logos/bancos/pinfinance.svg) · [png](./logos/bancos/pinfinance.png) |
 | Planner | `planner` | 100 | [png](./logos/bancos/planner.png) |
 | QI Tech | `qi-tech` | 329, 363 | [svg](./logos/bancos/qi-tech.svg) · [png](./logos/bancos/qi-tech.png) |
 | QQPag (Verdecard) | `qqpag` | — | [svg](./logos/bancos/qqpag.svg) · [png](./logos/bancos/qqpag.png) |
@@ -221,6 +250,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | American Express | `american-express` | [svg](./logos/bandeiras/american-express.svg) · [png](./logos/bandeiras/american-express.png) |
 | Aura | `aura` | [svg](./logos/bandeiras/aura.svg) · [png](./logos/bandeiras/aura.png) |
 | Banescard | `banescard` | [svg](./logos/bandeiras/banescard.svg) · [png](./logos/bandeiras/banescard.png) |
+| Banescard Visa | `banescard-visa` | [svg](./logos/bandeiras/banescard-visa.svg) · [png](./logos/bandeiras/banescard-visa.png) |
 | Banese Card | `banese-card` | [svg](./logos/bandeiras/banese-card.svg) · [png](./logos/bandeiras/banese-card.png) |
 | Banricompras | `banricompras` | [svg](./logos/bandeiras/banricompras.svg) · [png](./logos/bandeiras/banricompras.png) |
 | BNB Clube Card | `bnb-clube-card` | [svg](./logos/bandeiras/bnb-clube-card.svg) · [png](./logos/bandeiras/bnb-clube-card.png) |
@@ -233,9 +263,10 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | CrediSis | `credisis` | [svg](./logos/bandeiras/credisis.svg) · [png](./logos/bandeiras/credisis.png) |
 | Diners Club | `diners-club` | [svg](./logos/bandeiras/diners-club.svg) · [png](./logos/bandeiras/diners-club.png) |
 | Discover | `discover` | [svg](./logos/bandeiras/discover.svg) · [png](./logos/bandeiras/discover.png) |
+| DM (FortBrasil) | `dm-fortbrasil` | [png](./logos/bandeiras/dm-fortbrasil.png) |
 | Dotz | `dotz` | [svg](./logos/bandeiras/dotz.svg) · [png](./logos/bandeiras/dotz.png) |
 | Elo | `elo` | [svg](./logos/bandeiras/elo.svg) · [png](./logos/bandeiras/elo.png) |
-| Fortbrasil | `fortbrasil` | [svg](./logos/bandeiras/fortbrasil.svg) · [png](./logos/bandeiras/fortbrasil.png) |
+| Fortbrasil | `fortbrasil` | [svg](./logos/bandeiras/fortbrasil.svg) · [png](./logos/bandeiras/fortbrasil.png) (marca anterior, veja `dm-fortbrasil`) |
 | Hiper | `hiper` | [svg](./logos/bandeiras/hiper.svg) · [png](./logos/bandeiras/hiper.png) |
 | Hipercard | `hipercard` | [svg](./logos/bandeiras/hipercard.svg) · [png](./logos/bandeiras/hipercard.png) |
 | JCB | `jcb` | [svg](./logos/bandeiras/jcb.svg) · [png](./logos/bandeiras/jcb.png) |
@@ -261,14 +292,14 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Alelo | `alelo` | [svg](./logos/vouchers/alelo.svg) · [png](./logos/vouchers/alelo.png) |
 | Avancard | `avancard` | [svg](./logos/vouchers/avancard.svg) · [png](./logos/vouchers/avancard.png) |
 | Banpará | `banpara` | [svg](./logos/vouchers/banpara.svg) · [png](./logos/vouchers/banpara.png) |
-| Banricard | `banricard` | [png](./logos/vouchers/banricard.png) (baixa resolução) |
+| Banricard | `banricard` | [svg](./logos/vouchers/banricard.svg) · [png](./logos/vouchers/banricard.png) |
 | Ben | `ben` | [png](./logos/vouchers/ben.png) (baixa resolução) |
 | BigCard | `bigcard` | [svg](./logos/vouchers/bigcard.svg) · [png](./logos/vouchers/bigcard.png) |
 | Biq Benefícios | `biq` | [svg](./logos/vouchers/biq.svg) · [png](./logos/vouchers/biq.png) |
 | BonusCred | `bonuscred` | [svg](./logos/vouchers/bonuscred.svg) · [png](./logos/vouchers/bonuscred.png) |
 | Bpf | `bpf` | [png](./logos/vouchers/bpf.png) (baixa resolução) |
 | BraxCard | `braxcard` | [svg](./logos/vouchers/braxcard.svg) · [png](./logos/vouchers/braxcard.png) |
-| Calcard | `calcard` | [png](./logos/vouchers/calcard.png) (baixa resolução) |
+| Calcard | `calcard` | [png](./logos/vouchers/calcard.png) (baixa resolução; marca anterior, veja `ouze`) |
 | CdcCard | `cdccard` | [svg](./logos/vouchers/cdccard.svg) · [png](./logos/vouchers/cdccard.png) |
 | ComproCard | `comprocard` | [svg](./logos/vouchers/comprocard.svg) · [png](./logos/vouchers/comprocard.png) |
 | Controllife | `controllife` | [png](./logos/vouchers/controllife.png) (baixa resolução) |
@@ -288,7 +319,8 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | GoiasCard | `goiascard` | [svg](./logos/vouchers/goiascard.svg) · [png](./logos/vouchers/goiascard.png) |
 | GoodCard | `goodcard` | [svg](./logos/vouchers/goodcard.svg) · [png](./logos/vouchers/goodcard.png) |
 | Grandcard | `grandcard` | [svg](./logos/vouchers/grandcard.svg) · [png](./logos/vouchers/grandcard.png) |
-| GreenCard | `greencard` | [svg](./logos/vouchers/greencard.svg) · [png](./logos/vouchers/greencard.png) |
+| Green Benefícios | `green-beneficios` | [png](./logos/vouchers/green-beneficios.png) |
+| GreenCard | `greencard` | [svg](./logos/vouchers/greencard.svg) · [png](./logos/vouchers/greencard.png) (marca anterior, veja `green-beneficios`) |
 | IdealCard | `idealcard` | [svg](./logos/vouchers/idealcard.svg) · [png](./logos/vouchers/idealcard.png) |
 | Lecard | `lecard` | [svg](./logos/vouchers/lecard.svg) · [png](./logos/vouchers/lecard.png) |
 | Libercard | `libercard` | [svg](./logos/vouchers/libercard.svg) · [png](./logos/vouchers/libercard.png) |
@@ -302,7 +334,10 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Nutricash | `nutricash` | [svg](./logos/vouchers/nutricash.svg) · [png](./logos/vouchers/nutricash.png) |
 | Ok Cartões | `ok-cartoes` | [png](./logos/vouchers/ok-cartoes.png) (baixa resolução) |
 | Onecard | `onecard` | [svg](./logos/vouchers/onecard.svg) · [png](./logos/vouchers/onecard.png) |
+| Onecard Multi (fundo escuro) | `onecard-fundo-escuro` | [png](./logos/vouchers/onecard-fundo-escuro.png) (para fundo escuro) |
+| Ouze | `ouze` | [svg](./logos/vouchers/ouze.svg) · [png](./logos/vouchers/ouze.png) (para fundo escuro) |
 | Personal Card | `personal-card` | [svg](./logos/vouchers/personal-card.svg) · [png](./logos/vouchers/personal-card.png) |
+| Personal Card (fundo escuro) | `personal-card-fundo-escuro` | [svg](./logos/vouchers/personal-card-fundo-escuro.svg) · [png](./logos/vouchers/personal-card-fundo-escuro.png) (para fundo escuro) |
 | Planvale | `planvale` | [svg](./logos/vouchers/planvale.svg) · [png](./logos/vouchers/planvale.png) |
 | Pluxee | `pluxee` | [svg](./logos/vouchers/pluxee.svg) · [png](./logos/vouchers/pluxee.png) |
 | Policard | `policard` | [svg](./logos/vouchers/policard.svg) · [png](./logos/vouchers/policard.png) |
@@ -333,6 +368,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Verde Card | `verde-card` | [svg](./logos/vouchers/verde-card.svg) · [png](./logos/vouchers/verde-card.png) |
 | Vero Pay | `vero-pay` | [png](./logos/vouchers/vero-pay.png) (baixa resolução) |
 | Verocard | `verocard` | [svg](./logos/vouchers/verocard.svg) · [png](./logos/vouchers/verocard.png) |
+| Verocard (fundo escuro) | `verocard-fundo-escuro` | [svg](./logos/vouchers/verocard-fundo-escuro.svg) · [png](./logos/vouchers/verocard-fundo-escuro.png) (para fundo escuro) |
 | Verocheque | `verocheque` | [png](./logos/vouchers/verocheque.png) (baixa resolução) |
 | Viasoft Pay | `viasoft-pay` | [svg](./logos/vouchers/viasoft-pay.svg) · [png](./logos/vouchers/viasoft-pay.png) |
 | Volus | `volus` | [svg](./logos/vouchers/volus.svg) · [png](./logos/vouchers/volus.png) |
@@ -381,6 +417,7 @@ O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceir
 
 | Marca | `id` | Arquivos |
 | --- | --- | --- |
+| Algar (fundo escuro) | `algar-fundo-escuro` | [svg](./logos/operadoras/algar-fundo-escuro.svg) · [png](./logos/operadoras/algar-fundo-escuro.png) (para fundo escuro) |
 | Algar Telecom | `algar` | [svg](./logos/operadoras/algar.svg) · [png](./logos/operadoras/algar.png) |
 | Claro | `claro` | [svg](./logos/operadoras/claro.svg) · [png](./logos/operadoras/claro.png) |
 | Claro tv | `claro-tv` | [svg](./logos/operadoras/claro-tv.svg) · [png](./logos/operadoras/claro-tv.png) |
@@ -392,8 +429,37 @@ O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceir
 ## Dicas
 
 - **Prefira fundo claro.** Apple Pay, Samsung Pay, Boleto, Elo e outras são escuras e somem em fundo escuro. Nesse caso, coloque a logo sobre um cartão branco.
+- **Algumas são só para fundo escuro.** São as marcadas com `"fundo_escuro": true`, como `ouze` e `algar-fundo-escuro`. O texto delas é branco.
+- **Marcas que mudaram de nome** continuam no pacote, com o campo `substituida_por` apontando para a atual. Exemplo: `greencard` aponta para `green-beneficios`.
 - **Não mude cores nem distorça as logos.** Cada marca tem o próprio manual de uso.
 - **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`.
+
+## Como manter o pacote
+
+É preciso ter o [Node.js](https://nodejs.org/) 18.17 ou mais novo. Na primeira vez, rode `npm install`.
+
+| Comando | O que faz |
+| --- | --- |
+| `npm run padronizar` | Lê os originais de `fontes/` e gera os arquivos de `logos/` em 256×256 |
+| `npm run padronizar -- visa elo` | Faz o mesmo só com as logos informadas |
+| `npm run previa` | Atualiza a página `previa/index.html` |
+| `npm run documentar` | Atualiza o relatório e as tabelas deste README |
+| `npm run validar` | Testa os arquivos, as medidas, a transparência, as proporções e os links |
+| `npm run tudo` | Roda os quatro, nessa ordem |
+
+Os arquivos de `logos/` são gerados. Para mudar uma logo, mexa sempre no original, em `fontes/`.
+
+**Adicionar uma logo**
+
+1. Coloque o arquivo em `fontes/<categoria>/<id>.svg`, ou `.png` se não houver SVG. O `id` usa minúsculas, sem acentos e com hífens.
+2. Inclua a entrada em `dados/logos.json`.
+3. Registre a fonte oficial, a data e o status em `dados/verificacao.json`.
+4. Se o arquivo tiver fundo branco que não faz parte da marca, inclua o `id` em `fontes/opcoes.json`.
+5. Rode `npm run tudo`.
+
+**Atualizar uma logo:** troque o arquivo em `fontes/`, ajuste a data e a fonte em `dados/verificacao.json` e rode `npm run tudo`. Mantenha o mesmo `id`. Se a marca mudou de nome, crie um `id` novo e preencha `substituida_por` no antigo.
+
+**Voltar uma versão:** o original anterior fica no histórico do Git. Recupere com `git checkout <commit> -- fontes/<categoria>/<arquivo>` e rode `npm run tudo`.
 
 ## Marcas e direitos
 
@@ -405,7 +471,7 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
+As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
@@ -417,8 +483,8 @@ Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detal
 
 Faltou uma marca ou alguma logo mudou? [Abra uma issue](https://github.com/lucianomaynard/logos-brasil/issues/new) ou envie um pull request com:
 
-1. o arquivo na pasta da categoria, em SVG de preferência, com nome em minúsculas, sem acentos e com hífens;
-2. a entrada correspondente em `dados/logos.json`;
+1. o arquivo original em `fontes/<categoria>/`, em SVG de preferência, e os arquivos gerados por `npm run tudo`;
+2. as entradas em `dados/logos.json` e `dados/verificacao.json`;
 3. o link da fonte da logo, de preferência o site da própria empresa.
 
 Se o pacote ajudou você, deixe uma estrela para que mais gente o encontre.

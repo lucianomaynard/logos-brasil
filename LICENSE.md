@@ -2,11 +2,11 @@
 
 ## 1. Logos e marcas: não cobertas pela licença MIT
 
-Os arquivos das pastas `logos/` e `previa/` reproduzem marcas que pertencem aos seus respectivos donos. Este repositório não concede licença nem qualquer direito sobre essas marcas. Quem as utiliza é responsável por respeitar a legislação e as regras de uso de cada empresa.
+Os arquivos das pastas `logos/`, `fontes/` e `previa/` reproduzem marcas que pertencem aos seus respectivos donos. Este repositório não concede licença nem qualquer direito sobre essas marcas. Quem as utiliza é responsável por respeitar a legislação e as regras de uso de cada empresa.
 
 Este projeto não tem vínculo, patrocínio ou aprovação das empresas citadas.
 
-## 2. Textos, dados e exemplos de código: MIT
+## 2. Textos, dados, scripts e exemplos de código: MIT
 
 Copyright (c) 2026 Luciano Maynard
 
@@ -30,7 +30,7 @@ SOFTWARE.
 
 ## 3. Material de terceiros
 
-As logos de `logos/bancos/` e `logos/adquirentes/` (exceto Rede e Serveloja), os arquivos de Avancard e Senff em `logos/vouchers/`, os de Mais! e parte da BTG Pay em `logos/bandeiras/` e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
+As logos de `logos/bancos/` e `logos/adquirentes/` (exceto Banestes, BRB, Dock, meutudo, Pinfinance, Rede e Serveloja), os arquivos de Avancard e Senff em `logos/vouchers/`, os de Mais! e parte da BTG Pay em `logos/bandeiras/` e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
 
 MIT License
 
