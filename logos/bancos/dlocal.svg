@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 443.62">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(18 30.4036) scale(0.44)"><defs>
     <style>
       .cls-1 {
         fill: #000;
@@ -22,5 +20,4 @@
         <rect class="cls-2" x="416.92" y="227.2" width="83.08" height="83.08" rx="5.28" ry="5.28"/>
       </g>
     </g>
-  </g>
-</svg>
+  </g></g></svg>

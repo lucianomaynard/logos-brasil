@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-1.00 -1.00 102.25 33.42" width="240" height="80" preserveAspectRatio="xMidYMid meet"><g clip-path="url(#clip0_12419_13883)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(17.9506 93.50871) scale(2.1955)"><g fill="none"><g clip-path="url(#clip0_12419_13883)">
     <mask id="mask0_12419_13883" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="101" height="32">
       <path d="M100.217 0H0V31.416H100.217V0Z" fill="white"></path>
     </mask>
@@ -18,5 +18,4 @@
     <clipPath id="clip0_12419_13883">
       <rect width="100.232" height="31.416" fill="white"></rect>
     </clipPath>
-  </defs>
-</svg>
+  </defs></g></g></svg>

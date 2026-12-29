@@ -1,0 +1,18 @@
+{
+  "name": "logos-brasil",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Logos de bancos, bandeiras, vouchers, adquirentes, meios de pagamento e operadoras do Brasil",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "padronizar": "node scripts/padronizar.mjs",
+    "previa": "node scripts/previa.mjs",
+    "documentar": "node scripts/documentar.mjs",
+    "validar": "node scripts/validar.mjs",
+    "tudo": "npm run padronizar && npm run previa && npm run documentar && npm run validar",
+    "test": "npm run validar"
+  },
+  "devDependencies": { "sharp": "^0.34.0" }
+}

@@ -1,6 +1,4 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="512" height="512" fill="white" fill-opacity="0.58"/>
-<g clip-path="url(#clip0_812_9969)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(-46.98013 -46.83444) scale(0.68295)"><g fill="none"><g clip-path="url(#clip0_812_9969)">
 <mask id="mask0_812_9969" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="90" y="196" width="332" height="120">
 <path d="M422 196H90V316H422V196Z" fill="white"/>
 </mask>
@@ -13,5 +11,4 @@
 <clipPath id="clip0_812_9969">
 <rect width="332" height="120" fill="white" transform="translate(90 196)"/>
 </clipPath>
-</defs>
-</svg>
+</defs></g></g></svg>

@@ -1,0 +1,150 @@
+{
+  "agora": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "arbi": {
+    "remover_fundo_branco": true
+  },
+  "banco-de-la-nacion-argentina": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "ben": {
+    "remover_fundo_branco": true
+  },
+  "bncard": {
+    "remover_fundo_branco": true
+  },
+  "bny-mellon": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "bocom-bbm": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "bpf": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "raio": 6
+  },
+  "bv": {
+    "remover_fundo_branco": true
+  },
+  "coopercred": {
+    "remover_fundo_branco": true
+  },
+  "credialimentacao": {
+    "remover_fundo_branco": true
+  },
+  "credit-agricole": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "crefisa": {
+    "remover_fundo_branco": true
+  },
+  "cresol": {
+    "remover_fundo_branco": true
+  },
+  "deutsche-bank": {
+    "remover_fundo_branco": true
+  },
+  "face-card": {
+    "remover_fundo_branco": "png",
+    "branco_interno": true
+  },
+  "fibra": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "raio": 9
+  },
+  "getnet": {
+    "remover_fundo_branco": true
+  },
+  "goldman-sachs": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "magalupay": {
+    "remover_fundo_branco": true
+  },
+  "max": {
+    "remover_fundo_branco": true
+  },
+  "mizuho": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "novocard": {
+    "remover_fundo_branco": true
+  },
+  "ok-cartoes": {
+    "remover_fundo_branco": true
+  },
+  "omni": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "parana-banco": {
+    "remover_fundo_branco": true
+  },
+  "praticard": {
+    "remover_fundo_branco": true
+  },
+  "revolut": {
+    "remover_fundo_branco": true
+  },
+  "safra": {
+    "remover_fundo_branco": true
+  },
+  "santander": {
+    "remover_fundo_branco": true
+  },
+  "sicredi": {
+    "remover_fundo_branco": true
+  },
+  "sofisa": {
+    "remover_fundo_branco": true
+  },
+  "soma": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "raio": 6
+  },
+  "stark-bank": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "state-street": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "stone": {
+    "remover_fundo_branco": true
+  },
+  "ubs": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "uneocard": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "raio": 6
+  },
+  "unicred": {
+    "remover_fundo_branco": true
+  },
+  "unik": {
+    "remover_fundo_branco": true
+  },
+  "vero-pay": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "raio": 6
+  },
+  "verocheque": {
+    "remover_fundo_branco": true
+  }
+}
