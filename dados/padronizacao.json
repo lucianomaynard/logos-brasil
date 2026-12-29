@@ -269,7 +269,7 @@
   {"logo":"vouchers/triocard","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x123"},
   {"logo":"vouchers/uneocard","png":"imagem de origem","tamanho":"220x106"},
   {"logo":"vouchers/unik","png":"imagem de origem","tamanho":"198x98","aviso":"origem com só 132 px"},
-  {"logo":"vouchers/up-brasil","png":"imagem de origem","tamanho":"120x120","aviso":"origem com só 80 px"},
+  {"logo":"vouchers/up-brasil","png":"imagem de origem","tamanho":"220x109"},
   {"logo":"vouchers/usecred","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x37"},
   {"logo":"vouchers/vale-card","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x105"},
   {"logo":"vouchers/vale-shop","png":"imagem de origem","tamanho":"220x88"},
@@ -282,6 +282,6 @@
   {"logo":"vouchers/verocheque","png":"imagem de origem","tamanho":"99x117","aviso":"origem com só 78 px"},
   {"logo":"vouchers/viasoft-pay","svg":"vetor preservado","png":"gerado do SVG","tamanho":"208x220"},
   {"logo":"vouchers/volus","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x67"},
-  {"logo":"vouchers/vr","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x218"},
+  {"logo":"vouchers/vr","svg":"vetor preservado","png":"imagem de origem","tamanho":"220x220"},
   {"logo":"vouchers/vs-card","svg":"vetor preservado","png":"gerado do SVG","tamanho":"220x219"}
 ]
