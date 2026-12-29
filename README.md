@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  281 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  285 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 140 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
-| [Vouchers e benefícios](#vouchers-e-benefícios) | 87 | [`logos/vouchers`](./logos/vouchers) |
+| [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 213 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 217 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 20 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -299,6 +299,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | BonusCred | `bonuscred` | [svg](./logos/vouchers/bonuscred.svg) · [png](./logos/vouchers/bonuscred.png) |
 | Bpf | `bpf` | [png](./logos/vouchers/bpf.png) (baixa resolução) |
 | BraxCard | `braxcard` | [svg](./logos/vouchers/braxcard.svg) · [png](./logos/vouchers/braxcard.png) |
+| Caju | `caju` | [svg](./logos/vouchers/caju.svg) · [png](./logos/vouchers/caju.png) |
 | Calcard | `calcard` | [png](./logos/vouchers/calcard.png) (baixa resolução; marca anterior, veja `ouze`) |
 | CdcCard | `cdccard` | [svg](./logos/vouchers/cdccard.svg) · [png](./logos/vouchers/cdccard.png) |
 | ComproCard | `comprocard` | [svg](./logos/vouchers/comprocard.svg) · [png](./logos/vouchers/comprocard.png) |
@@ -314,6 +315,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Eovale | `eovale` | [svg](./logos/vouchers/eovale.svg) · [png](./logos/vouchers/eovale.png) |
 | Eucard | `eucard` | [svg](./logos/vouchers/eucard.svg) · [png](./logos/vouchers/eucard.png) |
 | Face Card | `face-card` | [svg](./logos/vouchers/face-card.svg) · [png](./logos/vouchers/face-card.png) |
+| Flash | `flash` | [svg](./logos/vouchers/flash.svg) · [png](./logos/vouchers/flash.png) |
 | Flexo Card | `flexo-card` | [svg](./logos/vouchers/flexo-card.svg) · [png](./logos/vouchers/flexo-card.png) |
 | FortCard | `fortcard` | [png](./logos/vouchers/fortcard.png) (baixa resolução) |
 | GoiasCard | `goiascard` | [svg](./logos/vouchers/goiascard.svg) · [png](./logos/vouchers/goiascard.png) |
@@ -322,6 +324,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Green Benefícios | `green-beneficios` | [png](./logos/vouchers/green-beneficios.png) |
 | GreenCard | `greencard` | [svg](./logos/vouchers/greencard.svg) · [png](./logos/vouchers/greencard.png) (marca anterior, veja `green-beneficios`) |
 | IdealCard | `idealcard` | [svg](./logos/vouchers/idealcard.svg) · [png](./logos/vouchers/idealcard.png) |
+| iFood Benefícios | `ifood-beneficios` | [svg](./logos/vouchers/ifood-beneficios.svg) · [png](./logos/vouchers/ifood-beneficios.png) |
 | Lecard | `lecard` | [svg](./logos/vouchers/lecard.svg) · [png](./logos/vouchers/lecard.png) |
 | Libercard | `libercard` | [svg](./logos/vouchers/libercard.svg) · [png](./logos/vouchers/libercard.png) |
 | MaxxCard | `maxxcard` | [svg](./logos/vouchers/maxxcard.svg) · [png](./logos/vouchers/maxxcard.png) |
@@ -352,6 +355,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Softnex | `softnex` | [svg](./logos/vouchers/softnex.svg) · [png](./logos/vouchers/softnex.png) |
 | Soma | `soma` | [png](./logos/vouchers/soma.png) (baixa resolução) |
 | SoroCred | `sorocred` | [svg](./logos/vouchers/sorocred.svg) · [png](./logos/vouchers/sorocred.png) |
+| Swile | `swile` | [svg](./logos/vouchers/swile.svg) · [png](./logos/vouchers/swile.png) |
 | Syspro Card | `syspro-card` | [svg](./logos/vouchers/syspro-card.svg) · [png](./logos/vouchers/syspro-card.png) |
 | System Farma | `system-farma` | [svg](./logos/vouchers/system-farma.svg) · [png](./logos/vouchers/system-farma.png) |
 | Ticket | `ticket` | [svg](./logos/vouchers/ticket.svg) · [png](./logos/vouchers/ticket.png) |
