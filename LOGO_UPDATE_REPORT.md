@@ -2,10 +2,10 @@
 
 | Status | Logos | Significado |
 | --- | --- | --- |
-| ATUALIZADA | 20 | A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela. |
+| ATUALIZADA | 22 | A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela. |
 | JÁ ESTAVA ATUALIZADA | 179 | A arte confere com um canal da própria marca. Só mudou o enquadramento. |
 | PADRONIZADA | 8 | Só mudou o enquadramento. É uma versão anterior mantida por compatibilidade, uma variação ou um símbolo sem dono. |
-| PENDENTE DE VERIFICAÇÃO | 55 | Não foi possível confirmar, ou a marca mudou e falta um arquivo adequado. A arte foi mantida. |
+| PENDENTE DE VERIFICAÇÃO | 53 | Não foi possível confirmar, ou a marca mudou e falta um arquivo adequado. A arte foi mantida. |
 | NÃO ENCONTRADA | 23 | O site da marca não respondeu. A arte foi mantida. |
 | **Total** | **285** | |
 
@@ -273,7 +273,7 @@ Este arquivo é gerado por `npm run documentar`. Para corrigir uma linha, edite 
 | TrioCard | `vouchers/triocard.svg` `vouchers/triocard.png` | [svg](./logos/vouchers/triocard.svg) · [png](./logos/vouchers/triocard.png) | https://triocard.com.br/ | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | O SVG é um traçado automático. Falta o original. |
 | UneoCard | `vouchers/uneocard.png` | [png](./logos/vouchers/uneocard.png) | https://www.uneocard.com.br/ | 29/12/2026 | NÃO ENCONTRADA | Padronizada em 256×256. Fundo branco retirado. | O site da marca não respondeu. Só há imagem em baixa resolução. |
 | Unik | `vouchers/unik.png` | [png](./logos/vouchers/unik.png) | https://www.unik.com.br/ | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. Fundo branco retirado. | O site não abriu ou não mostrou a logo. Só há imagem em baixa resolução. Ficou menor que o padrão: origem com só 132 px. |
-| Up Brasil (Up Plan) | `vouchers/up-brasil.png` | [png](./logos/vouchers/up-brasil.png) | https://www.upbrasil.com/ | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. | Desatualizada: a logo nova aparece no site, que recusa o download automático. Só há imagem em baixa resolução. Ficou menor que o padrão: origem com só 80 px. |
+| Up Brasil (Up Plan) | `vouchers/up-brasil.png` | [png](./logos/vouchers/up-brasil.png) | https://www.upbrasil.com/ | 29/12/2026 | ATUALIZADA | Trocada pela identidade atual, com o símbolo do infinito, capturada do topo do site. Padronizada em 256×256. Fundo branco retirado. | Falta o SVG original: o site recusa o download automático. |
 | Usecred | `vouchers/usecred.svg` `vouchers/usecred.png` | [svg](./logos/vouchers/usecred.svg) · [png](./logos/vouchers/usecred.png) | https://www.usecred.com.br/ | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | O SVG é um traçado automático. Falta o original. |
 | Vale Card | `vouchers/vale-card.svg` `vouchers/vale-card.png` | [svg](./logos/vouchers/vale-card.svg) · [png](./logos/vouchers/vale-card.png) | https://www.valecard.com.br/ | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | — |
 | Vale Shop | `vouchers/vale-shop.png` | [png](./logos/vouchers/vale-shop.png) | https://www.valeshop.com.br/ | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. | O site não abriu ou não mostrou a logo. Só há imagem em baixa resolução. |
@@ -286,7 +286,7 @@ Este arquivo é gerado por `npm run documentar`. Para corrigir uma linha, edite 
 | Verocheque | `vouchers/verocheque.png` | [png](./logos/vouchers/verocheque.png) | https://www.verocheque.com.br/ | 29/12/2026 | NÃO ENCONTRADA | Padronizada em 256×256. Fundo branco retirado. | O site da marca não respondeu. Só há imagem em baixa resolução. Ficou menor que o padrão: origem com só 78 px. |
 | Viasoft Pay | `vouchers/viasoft-pay.svg` `vouchers/viasoft-pay.png` | [svg](./logos/vouchers/viasoft-pay.svg) · [png](./logos/vouchers/viasoft-pay.png) | https://www.viasoftpay.com.br/ | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | — |
 | Volus | `vouchers/volus.svg` `vouchers/volus.png` | [svg](./logos/vouchers/volus.svg) · [png](./logos/vouchers/volus.png) | https://volus.com.br/ | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | O site usa o mesmo desenho em uma cor só. Falta confirmar o verde. O SVG é um traçado automático. Falta o original. |
-| VR | `vouchers/vr.svg` `vouchers/vr.png` | [svg](./logos/vouchers/vr.svg) · [png](./logos/vouchers/vr.png) | https://www.vr.com.br/ | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. | Desatualizada: a VR tem identidade nova, mas só foi achado um arquivo de 52×52. O SVG é um traçado automático. Falta o original. |
+| VR | `vouchers/vr.svg` `vouchers/vr.png` | [svg](./logos/vouchers/vr.svg) · [png](./logos/vouchers/vr.png) | https://apps.apple.com/br/app/superapp-vr/id667577139 | 29/12/2026 | ATUALIZADA | Trocada pela identidade atual, usada no site da VR. A imagem é o ícone do SuperApp VR, em 1024×1024. Padronizada em 256×256. Fundo branco retirado. | O SVG é um traçado automático. Falta o original. |
 | VS Card | `vouchers/vs-card.svg` `vouchers/vs-card.png` | [svg](./logos/vouchers/vs-card.svg) · [png](./logos/vouchers/vs-card.png) | https://www.vscard.com.br/ | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. | O site não abriu ou não mostrou a logo. O SVG é um traçado automático. Falta o original. |
 
 ## Adquirentes
