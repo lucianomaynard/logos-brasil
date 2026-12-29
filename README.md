@@ -23,7 +23,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 217 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 218 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 19 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -363,7 +363,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | TrioCard | `triocard` | [svg](./logos/vouchers/triocard.svg) · [png](./logos/vouchers/triocard.png) |
 | UneoCard | `uneocard` | [png](./logos/vouchers/uneocard.png) (baixa resolução) |
 | Unik | `unik` | [png](./logos/vouchers/unik.png) (baixa resolução) |
-| Up Brasil (Up Plan) | `up-brasil` | [png](./logos/vouchers/up-brasil.png) |
+| Up Brasil (Up Plan) | `up-brasil` | [svg](./logos/vouchers/up-brasil.svg) · [png](./logos/vouchers/up-brasil.png) |
 | Usecred | `usecred` | [svg](./logos/vouchers/usecred.svg) · [png](./logos/vouchers/usecred.png) |
 | Vale Card | `vale-card` | [svg](./logos/vouchers/vale-card.svg) · [png](./logos/vouchers/vale-card.png) |
 | Vale Shop | `vale-shop` | [png](./logos/vouchers/vale-shop.png) (baixa resolução) |
