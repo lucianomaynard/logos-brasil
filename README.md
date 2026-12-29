@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  269 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  271 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
 </p>
 
 <p align="center">
@@ -17,13 +17,13 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
-| [Bandeiras de cartão](#bandeiras-de-cartão) | 24 | [`logos/bandeiras`](./logos/bandeiras) |
+| [Bandeiras de cartão](#bandeiras-de-cartão) | 26 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 82 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 203 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 64 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 205 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 21 só foram encontradas em imagens pequenas e servem para tamanhos reduzidos. Elas aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -226,6 +226,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | BNB Clube Card | `bnb-clube-card` | [svg](./logos/bandeiras/bnb-clube-card.svg) · [png](./logos/bandeiras/bnb-clube-card.png) |
 | BNCard | `bncard` | [png](./logos/bandeiras/bncard.png) (baixa resolução) |
 | BrasilCard | `brasilcard` | [svg](./logos/bandeiras/brasilcard.svg) · [png](./logos/bandeiras/brasilcard.png) |
+| BTG Pay | `btg-pay` | [svg](./logos/bandeiras/btg-pay.svg) · [png](./logos/bandeiras/btg-pay.png) |
 | Cabal | `cabal` | [svg](./logos/bandeiras/cabal.svg) · [png](./logos/bandeiras/cabal.png) |
 | Cirrus | `cirrus` | [svg](./logos/bandeiras/cirrus.svg) · [png](./logos/bandeiras/cirrus.png) |
 | Credishop | `credishop` | [svg](./logos/bandeiras/credishop.svg) · [png](./logos/bandeiras/credishop.png) |
@@ -240,6 +241,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | JCB | `jcb` | [svg](./logos/bandeiras/jcb.svg) · [png](./logos/bandeiras/jcb.png) |
 | Mais! | `mais` | [svg](./logos/bandeiras/mais.svg) · [png](./logos/bandeiras/mais.png) |
 | Mastercard | `mastercard` | [svg](./logos/bandeiras/mastercard.svg) · [png](./logos/bandeiras/mastercard.png) |
+| Plus (PlusCard) | `plus` | [svg](./logos/bandeiras/plus.svg) · [png](./logos/bandeiras/plus.png) |
 | UnionPay | `unionpay` | [svg](./logos/bandeiras/unionpay.svg) · [png](./logos/bandeiras/unionpay.png) |
 | Visa | `visa` | [svg](./logos/bandeiras/visa.svg) · [png](./logos/bandeiras/visa.png) |
 
@@ -405,7 +407,7 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
 
-Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff.
+Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
 JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
