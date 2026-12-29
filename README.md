@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  267 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  269 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
 </p>
 
 <p align="center">
@@ -19,11 +19,11 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 24 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 82 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 9 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 201 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 64 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 203 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 64 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 21 só foram encontradas em imagens pequenas e servem para tamanhos reduzidos. Elas aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -352,6 +352,8 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
 | Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
+| Serveloja | `serveloja` | — | [svg](./logos/adquirentes/serveloja.svg) · [png](./logos/adquirentes/serveloja.png) |
+| Serveloja (símbolo) | `serveloja-simbolo` | — | [svg](./logos/adquirentes/serveloja-simbolo.svg) · [png](./logos/adquirentes/serveloja-simbolo.png) |
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
 
@@ -401,7 +403,7 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos e adquirentes (exceto a Rede) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
+As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff.
 
