@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 27.9.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
-<style type="text/css">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(18 18) scale(0.42969)"><style type="text/css">
 	.st0{fill:#0B3471;}
 	.st1{fill:#0047BB;}
 </style>
@@ -135,5 +131,4 @@
 		<path class="st1" d="M462.5,272.1c-0.1,3.6,4.7,5.1,6.5,1.9l43-71.5l-48,35.9L462.5,272.1z"/>
 		<path class="st1" d="M423.3,184.3c-2.9-0.6-5.1,2.4-3.9,5l27.7,56.6c0.9,1.9,3.5,2.6,5.2,1.3l11.5-8.7l2.1-45.4L423.3,184.3z"/>
 	</g>
-</g>
-</svg>
+</g></g></svg>

@@ -1,10 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<!-- Creator: CorelDRAW 2019 (64 Bit) -->
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1206px" height="1206px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
-viewBox="0 0 255.87 255.87"
- xmlns:xlink="http://www.w3.org/1999/xlink">
- <defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(18 18) scale(0.85981)"><g style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"><defs>
   <style type="text/css">
    <![CDATA[
     .fil1 {fill:#FFDD21}
@@ -24,5 +18,4 @@ viewBox="0 0 255.87 255.87"
    <path class="fil2" d="M214.59 123.42c-19.98,-9.18 -50.16,-12.59 -69.26,-9.5l-5.9 -21.41c17.25,-2.48 45.5,-0.47 68.23,5.59l6.93 25.32z"/>
    <polygon class="fil2" points="112.54,181.94 133.89,191.42 133.89,51.74 112.64,34.14 "/>
   </g>
- </g>
-</svg>
+ </g></g></g></svg>

@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="641.237" height="641.237" viewBox="0 0 641.237 641.237">
-  <defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" height="256" width="256"><g transform="translate(-9.5 -9.5) scale(0.42886)"><defs>
     <linearGradient id="linear-gradient" x1="0.11" y1="0.063" x2="0.939" y2="1.123" gradientUnits="objectBoundingBox">
       <stop offset="0" stop-color="#1c49a5"/>
       <stop offset="1" stop-color="#57d9ff"/>
@@ -20,5 +19,4 @@
         <path id="Caminho_6" data-name="Caminho 6" d="M128.115,130.974a16.7,16.7,0,0,1,9.474,2.877,17.316,17.316,0,0,1,6.311,7.79,17.791,17.791,0,0,1,1.011,10.068,17.54,17.54,0,0,1-4.63,8.941,16.858,16.858,0,0,1-8.705,4.792,16.614,16.614,0,0,1-9.836-.978,17.085,17.085,0,0,1-7.641-6.418,17.743,17.743,0,0,1,2.108-21.981,16.774,16.774,0,0,1,12-5.092" transform="translate(63.647 74.941)" fill="#fff" fill-rule="evenodd"/>
       </g>
     </g>
-  </g>
-</svg>
+  </g></g></svg>
