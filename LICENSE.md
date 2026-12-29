@@ -30,7 +30,7 @@ SOFTWARE.
 
 ## 3. Material de terceiros
 
-As logos de `logos/bancos/` e `logos/adquirentes/` (exceto a Rede) e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
+As logos de `logos/bancos/` e `logos/adquirentes/` (exceto a Rede), os arquivos de Avancard e Senff em `logos/vouchers/`, os de Mais! em `logos/bandeiras/` e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
 
 MIT License
 

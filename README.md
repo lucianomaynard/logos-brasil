@@ -1,11 +1,11 @@
-<h1 align="center">Logos de Bancos, Bandeiras, Adquirentes e Operadoras do Brasil</h1>
+<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  168 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
+  267 logos organizadas por categoria, com nomes fáceis de achar e prontas para o seu projeto.
 </p>
 
 <p align="center">
-  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, adquirentes, meios de pagamento e operadoras do Brasil" width="900">
+  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, meios de pagamento e operadoras do Brasil" width="900">
 </p>
 
 <p align="center">
@@ -17,12 +17,15 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 138 | [`logos/bancos`](./logos/bancos) |
-| [Bandeiras de cartão](#bandeiras-de-cartão) | 7 | [`logos/bandeiras`](./logos/bandeiras) |
+| [Bandeiras de cartão](#bandeiras-de-cartão) | 24 | [`logos/bandeiras`](./logos/bandeiras) |
+| [Vouchers e benefícios](#vouchers-e-benefícios) | 82 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 9 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 7 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 122 delas também têm **SVG**, que fica nítido em qualquer tamanho.
+Todas têm **PNG**, e 201 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 64 foram vetorizadas a partir de uma imagem: são redesenhos fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+
+Outras 21 só foram encontradas em imagens pequenas e servem para tamanhos reduzidos. Elas aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
 ## Como usar
 
@@ -55,7 +58,7 @@ logoDoBanco('00000000'); // Banco do Brasil, pelo ISPB
 ### Tamanhos
 
 - **Bancos e adquirentes:** ícones quadrados. O PNG tem 256×256. No SVG, defina largura e altura iguais.
-- **Bandeiras, meios de pagamento e operadoras:** proporção 3:1. Use 120×40, 180×60 ou 240×80.
+- **Bandeiras, vouchers, meios de pagamento e operadoras:** proporção 3:1. Use 120×40, 180×60 ou 240×80.
 
 ## Bancos e instituições
 
@@ -144,8 +147,8 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Intex Bank | `intex-bank` | 143 | [png](./logos/bancos/intex-bank.png) |
 | Itaú | `itau` | 341, 479 | [svg](./logos/bancos/itau.svg) · [png](./logos/bancos/itau.png) |
 | iugu | `iugu` | 401 | [svg](./logos/bancos/iugu.svg) · [png](./logos/bancos/iugu.png) |
-| John Deere | `john-deere` | 217 | [png](./logos/bancos/john-deere.png) |
 | J.P. Morgan | `jp-morgan` | 376, 488 | [png](./logos/bancos/jp-morgan.png) |
+| John Deere | `john-deere` | 217 | [png](./logos/bancos/john-deere.png) |
 | Kiwify | `kiwify` | 773 | [svg](./logos/bancos/kiwify.svg) · [png](./logos/bancos/kiwify.png) |
 | Lecca | `lecca` | 105 | [png](./logos/bancos/lecca.png) |
 | Listo | `listo` | 397 | [svg](./logos/bancos/listo.svg) · [png](./logos/bancos/listo.png) |
@@ -211,17 +214,130 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 
 ## Bandeiras de cartão
 
-<img src="./previa/bandeiras.png" alt="Visa, Mastercard, Elo, American Express, Hipercard, Diners Club e Cabal" width="700">
+<img src="./previa/bandeiras.png" alt="Logos de bandeiras de cartão nacionais, internacionais e regionais" width="900">
 
 | Marca | `id` | Arquivos |
 | --- | --- | --- |
 | American Express | `american-express` | [svg](./logos/bandeiras/american-express.svg) · [png](./logos/bandeiras/american-express.png) |
-| Cabal | `cabal` | [png](./logos/bandeiras/cabal.png) |
+| Aura | `aura` | [svg](./logos/bandeiras/aura.svg) · [png](./logos/bandeiras/aura.png) |
+| Banescard | `banescard` | [svg](./logos/bandeiras/banescard.svg) · [png](./logos/bandeiras/banescard.png) |
+| Banese Card | `banese-card` | [svg](./logos/bandeiras/banese-card.svg) · [png](./logos/bandeiras/banese-card.png) |
+| Banricompras | `banricompras` | [svg](./logos/bandeiras/banricompras.svg) · [png](./logos/bandeiras/banricompras.png) |
+| BNB Clube Card | `bnb-clube-card` | [svg](./logos/bandeiras/bnb-clube-card.svg) · [png](./logos/bandeiras/bnb-clube-card.png) |
+| BNCard | `bncard` | [png](./logos/bandeiras/bncard.png) (baixa resolução) |
+| BrasilCard | `brasilcard` | [svg](./logos/bandeiras/brasilcard.svg) · [png](./logos/bandeiras/brasilcard.png) |
+| Cabal | `cabal` | [svg](./logos/bandeiras/cabal.svg) · [png](./logos/bandeiras/cabal.png) |
+| Cirrus | `cirrus` | [svg](./logos/bandeiras/cirrus.svg) · [png](./logos/bandeiras/cirrus.png) |
+| Credishop | `credishop` | [svg](./logos/bandeiras/credishop.svg) · [png](./logos/bandeiras/credishop.png) |
+| CrediSis | `credisis` | [svg](./logos/bandeiras/credisis.svg) · [png](./logos/bandeiras/credisis.png) |
 | Diners Club | `diners-club` | [svg](./logos/bandeiras/diners-club.svg) · [png](./logos/bandeiras/diners-club.png) |
+| Discover | `discover` | [svg](./logos/bandeiras/discover.svg) · [png](./logos/bandeiras/discover.png) |
+| Dotz | `dotz` | [svg](./logos/bandeiras/dotz.svg) · [png](./logos/bandeiras/dotz.png) |
 | Elo | `elo` | [svg](./logos/bandeiras/elo.svg) · [png](./logos/bandeiras/elo.png) |
+| Fortbrasil | `fortbrasil` | [svg](./logos/bandeiras/fortbrasil.svg) · [png](./logos/bandeiras/fortbrasil.png) |
+| Hiper | `hiper` | [svg](./logos/bandeiras/hiper.svg) · [png](./logos/bandeiras/hiper.png) |
 | Hipercard | `hipercard` | [svg](./logos/bandeiras/hipercard.svg) · [png](./logos/bandeiras/hipercard.png) |
+| JCB | `jcb` | [svg](./logos/bandeiras/jcb.svg) · [png](./logos/bandeiras/jcb.png) |
+| Mais! | `mais` | [svg](./logos/bandeiras/mais.svg) · [png](./logos/bandeiras/mais.png) |
 | Mastercard | `mastercard` | [svg](./logos/bandeiras/mastercard.svg) · [png](./logos/bandeiras/mastercard.png) |
+| UnionPay | `unionpay` | [svg](./logos/bandeiras/unionpay.svg) · [png](./logos/bandeiras/unionpay.png) |
 | Visa | `visa` | [svg](./logos/bandeiras/visa.svg) · [png](./logos/bandeiras/visa.png) |
+
+## Vouchers e benefícios
+
+Cartões de alimentação, refeição, convênio, frota e crédito aceitos em redes próprias.
+
+<img src="./previa/vouchers.png" alt="Logos de vouchers e cartões de benefícios" width="900">
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Marca | `id` | Arquivos |
+| --- | --- | --- |
+| Abrapetite | `abrapetite` | [svg](./logos/vouchers/abrapetite.svg) · [png](./logos/vouchers/abrapetite.png) |
+| Accredito | `accredito` | [svg](./logos/vouchers/accredito.svg) · [png](./logos/vouchers/accredito.png) |
+| Alelo | `alelo` | [svg](./logos/vouchers/alelo.svg) · [png](./logos/vouchers/alelo.png) |
+| Avancard | `avancard` | [svg](./logos/vouchers/avancard.svg) · [png](./logos/vouchers/avancard.png) |
+| Banpará | `banpara` | [svg](./logos/vouchers/banpara.svg) · [png](./logos/vouchers/banpara.png) |
+| Banricard | `banricard` | [png](./logos/vouchers/banricard.png) (baixa resolução) |
+| Ben | `ben` | [png](./logos/vouchers/ben.png) (baixa resolução) |
+| BigCard | `bigcard` | [svg](./logos/vouchers/bigcard.svg) · [png](./logos/vouchers/bigcard.png) |
+| Biq Benefícios | `biq` | [svg](./logos/vouchers/biq.svg) · [png](./logos/vouchers/biq.png) |
+| BonusCred | `bonuscred` | [svg](./logos/vouchers/bonuscred.svg) · [png](./logos/vouchers/bonuscred.png) |
+| Bpf | `bpf` | [png](./logos/vouchers/bpf.png) (baixa resolução) |
+| BraxCard | `braxcard` | [svg](./logos/vouchers/braxcard.svg) · [png](./logos/vouchers/braxcard.png) |
+| Calcard | `calcard` | [png](./logos/vouchers/calcard.png) (baixa resolução) |
+| CdcCard | `cdccard` | [svg](./logos/vouchers/cdccard.svg) · [png](./logos/vouchers/cdccard.png) |
+| ComproCard | `comprocard` | [svg](./logos/vouchers/comprocard.svg) · [png](./logos/vouchers/comprocard.png) |
+| Controllife | `controllife` | [png](./logos/vouchers/controllife.png) (baixa resolução) |
+| ConvCard | `convcard` | [svg](./logos/vouchers/convcard.svg) · [png](./logos/vouchers/convcard.png) |
+| Coopercred | `coopercred` | [png](./logos/vouchers/coopercred.png) (baixa resolução) |
+| CrediAlimentação | `credialimentacao` | [png](./logos/vouchers/credialimentacao.png) (baixa resolução) |
+| Credifarma | `credifarma` | [svg](./logos/vouchers/credifarma.svg) · [png](./logos/vouchers/credifarma.png) |
+| Credpar | `credpar` | [svg](./logos/vouchers/credpar.svg) · [png](./logos/vouchers/credpar.png) |
+| CredSystem | `credsystem` | [svg](./logos/vouchers/credsystem.svg) · [png](./logos/vouchers/credsystem.png) |
+| Credz | `credz` | [svg](./logos/vouchers/credz.svg) · [png](./logos/vouchers/credz.png) |
+| Croscard | `croscard` | [svg](./logos/vouchers/croscard.svg) · [png](./logos/vouchers/croscard.png) |
+| Eovale | `eovale` | [svg](./logos/vouchers/eovale.svg) · [png](./logos/vouchers/eovale.png) |
+| Eucard | `eucard` | [svg](./logos/vouchers/eucard.svg) · [png](./logos/vouchers/eucard.png) |
+| Face Card | `face-card` | [svg](./logos/vouchers/face-card.svg) · [png](./logos/vouchers/face-card.png) |
+| Flexo Card | `flexo-card` | [svg](./logos/vouchers/flexo-card.svg) · [png](./logos/vouchers/flexo-card.png) |
+| FortCard | `fortcard` | [png](./logos/vouchers/fortcard.png) (baixa resolução) |
+| GoiasCard | `goiascard` | [svg](./logos/vouchers/goiascard.svg) · [png](./logos/vouchers/goiascard.png) |
+| GoodCard | `goodcard` | [svg](./logos/vouchers/goodcard.svg) · [png](./logos/vouchers/goodcard.png) |
+| Grandcard | `grandcard` | [svg](./logos/vouchers/grandcard.svg) · [png](./logos/vouchers/grandcard.png) |
+| GreenCard | `greencard` | [svg](./logos/vouchers/greencard.svg) · [png](./logos/vouchers/greencard.png) |
+| IdealCard | `idealcard` | [svg](./logos/vouchers/idealcard.svg) · [png](./logos/vouchers/idealcard.png) |
+| Lecard | `lecard` | [svg](./logos/vouchers/lecard.svg) · [png](./logos/vouchers/lecard.png) |
+| Libercard | `libercard` | [svg](./logos/vouchers/libercard.svg) · [png](./logos/vouchers/libercard.png) |
+| MaxxCard | `maxxcard` | [svg](./logos/vouchers/maxxcard.svg) · [png](./logos/vouchers/maxxcard.png) |
+| Megavale | `megavale` | [svg](./logos/vouchers/megavale.svg) · [png](./logos/vouchers/megavale.png) |
+| MettaCard | `mettacard` | [png](./logos/vouchers/mettacard.png) (baixa resolução) |
+| MinasCred | `minascred` | [svg](./logos/vouchers/minascred.svg) · [png](./logos/vouchers/minascred.png) |
+| NgvCred | `ngvcred` | [svg](./logos/vouchers/ngvcred.svg) · [png](./logos/vouchers/ngvcred.png) |
+| NovoCard | `novocard` | [png](./logos/vouchers/novocard.png) (baixa resolução) |
+| NutriCard | `nutricard` | [svg](./logos/vouchers/nutricard.svg) · [png](./logos/vouchers/nutricard.png) |
+| Nutricash | `nutricash` | [svg](./logos/vouchers/nutricash.svg) · [png](./logos/vouchers/nutricash.png) |
+| Ok Cartões | `ok-cartoes` | [png](./logos/vouchers/ok-cartoes.png) (baixa resolução) |
+| Onecard | `onecard` | [svg](./logos/vouchers/onecard.svg) · [png](./logos/vouchers/onecard.png) |
+| Personal Card | `personal-card` | [svg](./logos/vouchers/personal-card.svg) · [png](./logos/vouchers/personal-card.png) |
+| Planvale | `planvale` | [svg](./logos/vouchers/planvale.svg) · [png](./logos/vouchers/planvale.png) |
+| Pluxee | `pluxee` | [svg](./logos/vouchers/pluxee.svg) · [png](./logos/vouchers/pluxee.png) |
+| Policard | `policard` | [svg](./logos/vouchers/policard.svg) · [png](./logos/vouchers/policard.png) |
+| Ponto Certo | `ponto-certo` | [svg](./logos/vouchers/ponto-certo.svg) · [png](./logos/vouchers/ponto-certo.png) |
+| Praticard | `praticard` | [png](./logos/vouchers/praticard.png) (baixa resolução) |
+| Realcard | `realcard` | [svg](./logos/vouchers/realcard.svg) · [png](./logos/vouchers/realcard.png) |
+| Rede Compras | `rede-compras` | [svg](./logos/vouchers/rede-compras.svg) · [png](./logos/vouchers/rede-compras.png) |
+| RomCard | `romcard` | [svg](./logos/vouchers/romcard.svg) · [png](./logos/vouchers/romcard.png) |
+| Senff | `senff` | [svg](./logos/vouchers/senff.svg) · [png](./logos/vouchers/senff.png) |
+| SinCard | `sincard` | [svg](./logos/vouchers/sincard.svg) · [png](./logos/vouchers/sincard.png) |
+| Sodexo (marca antiga) | `sodexo` | [svg](./logos/vouchers/sodexo.svg) · [png](./logos/vouchers/sodexo.png) |
+| Softnex | `softnex` | [svg](./logos/vouchers/softnex.svg) · [png](./logos/vouchers/softnex.png) |
+| Soma | `soma` | [png](./logos/vouchers/soma.png) (baixa resolução) |
+| SoroCred | `sorocred` | [svg](./logos/vouchers/sorocred.svg) · [png](./logos/vouchers/sorocred.png) |
+| Syspro Card | `syspro-card` | [svg](./logos/vouchers/syspro-card.svg) · [png](./logos/vouchers/syspro-card.png) |
+| System Farma | `system-farma` | [svg](./logos/vouchers/system-farma.svg) · [png](./logos/vouchers/system-farma.png) |
+| Ticket | `ticket` | [svg](./logos/vouchers/ticket.svg) · [png](./logos/vouchers/ticket.png) |
+| Ticket Log | `ticket-log` | [svg](./logos/vouchers/ticket-log.svg) · [png](./logos/vouchers/ticket-log.png) |
+| TrioCard | `triocard` | [svg](./logos/vouchers/triocard.svg) · [png](./logos/vouchers/triocard.png) |
+| UneoCard | `uneocard` | [png](./logos/vouchers/uneocard.png) (baixa resolução) |
+| Unik | `unik` | [png](./logos/vouchers/unik.png) (baixa resolução) |
+| Up Brasil (Up Plan) | `up-brasil` | [png](./logos/vouchers/up-brasil.png) (baixa resolução) |
+| Usecred | `usecred` | [svg](./logos/vouchers/usecred.svg) · [png](./logos/vouchers/usecred.png) |
+| Vale Card | `vale-card` | [svg](./logos/vouchers/vale-card.svg) · [png](./logos/vouchers/vale-card.png) |
+| Vale Shop | `vale-shop` | [png](./logos/vouchers/vale-shop.png) (baixa resolução) |
+| Valemais | `valemais` | [png](./logos/vouchers/valemais.png) (baixa resolução) |
+| Vegas | `vegas` | [svg](./logos/vouchers/vegas.svg) · [png](./logos/vouchers/vegas.png) |
+| Verde Card | `verde-card` | [svg](./logos/vouchers/verde-card.svg) · [png](./logos/vouchers/verde-card.png) |
+| Vero Pay | `vero-pay` | [png](./logos/vouchers/vero-pay.png) (baixa resolução) |
+| Verocard | `verocard` | [svg](./logos/vouchers/verocard.svg) · [png](./logos/vouchers/verocard.png) |
+| Verocheque | `verocheque` | [png](./logos/vouchers/verocheque.png) (baixa resolução) |
+| Viasoft Pay | `viasoft-pay` | [svg](./logos/vouchers/viasoft-pay.svg) · [png](./logos/vouchers/viasoft-pay.png) |
+| Volus | `volus` | [svg](./logos/vouchers/volus.svg) · [png](./logos/vouchers/volus.png) |
+| VR | `vr` | [svg](./logos/vouchers/vr.svg) · [png](./logos/vouchers/vr.png) |
+| VS Card | `vs-card` | [svg](./logos/vouchers/vs-card.svg) · [png](./logos/vouchers/vs-card.png) |
+
+</details>
 
 ## Adquirentes
 
@@ -287,7 +403,9 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 As logos de bancos e adquirentes (exceto a Rede) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados e agrupados por categoria.
 
-As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/) e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
+Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff.
+
+JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 
