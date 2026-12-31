@@ -1,11 +1,11 @@
-<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto, Recargas e Operadoras do Brasil</h1>
+<h1 align="center">Logos de Bancos, Fintechs, Cooperativas, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto, Recargas e Operadoras do Brasil</h1>
 
 <p align="center">
-  471 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  898 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
-  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas, recargas e operadoras do Brasil" width="900">
+  <img src="./previa/capa.png" alt="Logos de bancos, fintechs, cooperativas, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas, recargas e operadoras do Brasil" width="900">
 </p>
 
 <p align="center">
@@ -17,6 +17,12 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
 | [Bancos e instituições](#bancos-e-instituições) | 142 | [`logos/bancos`](./logos/bancos) |
+| [Instituições de pagamento](#instituições-de-pagamento) | 102 | [`logos/instituicoes-de-pagamento`](./logos/instituicoes-de-pagamento) |
+| [Sociedades de crédito direto](#sociedades-de-crédito-direto) | 89 | [`logos/credito-direto`](./logos/credito-direto) |
+| [Financeiras](#financeiras) | 44 | [`logos/financeiras`](./logos/financeiras) |
+| [Cooperativas de crédito](#cooperativas-de-crédito) | 175 | [`logos/cooperativas`](./logos/cooperativas) |
+| [Crédito ao microempreendedor](#crédito-ao-microempreendedor) | 9 | [`logos/microcredito`](./logos/microcredito) |
+| [Empréstimo entre pessoas](#empréstimo-entre-pessoas) | 8 | [`logos/emprestimo-entre-pessoas`](./logos/emprestimo-entre-pessoas) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 38 | [`logos/adquirentes`](./logos/adquirentes) |
@@ -29,9 +35,9 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 310 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 455 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
-Outras 24 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
+Outras 41 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
 O [relatório de atualização](./LOGO_UPDATE_REPORT.md) mostra, marca por marca, a fonte consultada, a data e o que ainda falta confirmar.
 
@@ -48,7 +54,7 @@ O endereço é sempre `logos/<categoria>/<id>.<svg ou png>`. O `id` está nas ta
 
 ### Pelo ISPB ou código do banco
 
-O arquivo [`dados/logos.json`](./dados/logos.json) liga cada logo aos códigos das instituições: são 619 ISPBs, incluindo as cooperativas que usam a logo do próprio sistema, como Sicoob e Sicredi.
+O arquivo [`dados/logos.json`](./dados/logos.json) liga cada logo aos códigos das instituições: são 1.205 ISPBs, incluindo as cooperativas que usam a logo do próprio sistema, como Sicoob e Sicredi.
 
 ```js
 const BASE = 'https://cdn.jsdelivr.net/gh/lucianomaynard/logos-brasil@main';
@@ -62,6 +68,20 @@ function logoDoBanco(codigo) {
 logoDoBanco('260');      // Nubank, pelo COMPE
 logoDoBanco('00000000'); // Banco do Brasil, pelo ISPB
 ```
+
+### Pelo CNPJ, para as instituições do Banco Central
+
+O arquivo [`dados/instituicoes.json`](./dados/instituicoes.json) traz as 1.199 instituições das listas do Banco Central de dezembro de 2026, por segmento, com CNPJ, cidade e a logo que cada uma usa. Os CNPJs têm só os 8 primeiros dígitos.
+
+```js
+const lista = await fetch(`${BASE}/dados/instituicoes.json`).then((r) => r.json());
+
+const item = lista.find((i) => i.cnpj === '18236120'); // Nu Pagamentos
+item.logo;    // "nubank"
+item.arquivo; // "logos/bancos/nubank.svg"
+```
+
+São 1.095 com logo. As outras 104 têm `"logo": null` e o motivo no campo `pendencia`.
 
 ### Tamanhos
 
@@ -104,7 +124,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 
 | Instituição | `id` | COMPE | Arquivos |
 | --- | --- | --- | --- |
-| 99Pay | `99pay` | 769 | [svg](./logos/bancos/99pay.svg) · [png](./logos/bancos/99pay.png) |
+| 99Pay | `99pay` | 769, 810 | [svg](./logos/bancos/99pay.svg) · [png](./logos/bancos/99pay.png) |
 | ABC Brasil | `abc-brasil` | 246 | [svg](./logos/bancos/abc-brasil.svg) · [png](./logos/bancos/abc-brasil.png) |
 | Accredito | `accredito` | 406 | [svg](./logos/bancos/accredito.svg) · [png](./logos/bancos/accredito.png) |
 | Agibank | `agibank` | 121 | [svg](./logos/bancos/agibank.svg) · [png](./logos/bancos/agibank.png) |
@@ -112,7 +132,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Ailos | `ailos` | 085 | [svg](./logos/bancos/ailos.svg) · [png](./logos/bancos/ailos.png) |
 | Arbi | `arbi` | 213 | [svg](./logos/bancos/arbi.svg) · [png](./logos/bancos/arbi.png) |
 | ASA | `asa` | 594 | [svg](./logos/bancos/asa.svg) · [png](./logos/bancos/asa.png) |
-| Asaas | `asaas` | 461 | [svg](./logos/bancos/asaas.svg) · [png](./logos/bancos/asaas.png) |
+| Asaas | `asaas` | 461, 796 | [svg](./logos/bancos/asaas.svg) · [png](./logos/bancos/asaas.png) |
 | Atacadão (Banco Carrefour) | `atacadao` | 368 | [svg](./logos/bancos/atacadao.svg) · [png](./logos/bancos/atacadao.png) |
 | Avancard | `avancard` | 588 | [svg](./logos/bancos/avancard.svg) · [png](./logos/bancos/avancard.png) |
 | Banco Alfa | `banco-alfa` | 025 | [svg](./logos/bancos/banco-alfa.svg) · [png](./logos/bancos/banco-alfa.png) |
@@ -198,7 +218,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Mizuho | `mizuho` | 370 | [png](./logos/bancos/mizuho.png) |
 | Morgan Stanley | `morgan-stanley` | 066 | [png](./logos/bancos/morgan-stanley.png) |
 | Neon | `neon` | 113, 426, 536 | [svg](./logos/bancos/neon.svg) · [png](./logos/bancos/neon.png) |
-| NG.CASH | `ngcash` | — | [png](./logos/bancos/ngcash.png) |
+| NG.CASH | `ngcash` | 586 | [png](./logos/bancos/ngcash.png) |
 | Nubank | `nubank` | 140, 260, 386 | [svg](./logos/bancos/nubank.svg) · [png](./logos/bancos/nubank.png) |
 | Oliveira Trust | `oliveira-trust` | 111 | [png](./logos/bancos/oliveira-trust.png) |
 | Omni | `omni` | 613 | [png](./logos/bancos/omni.png) |
@@ -210,12 +230,12 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | PicPay | `picpay` | 079, 380, 469 | [svg](./logos/bancos/picpay.svg) · [png](./logos/bancos/picpay.png) |
 | PinBank | `pinbank` | — | [png](./logos/bancos/pinbank.png) (marca anterior, veja `pinfinance`) |
 | Pine | `pine` | 643 | [svg](./logos/bancos/pine.svg) · [png](./logos/bancos/pine.png) |
-| Planner | `planner` | 100 | [png](./logos/bancos/planner.png) |
+| Planner | `planner` | 100, 410 | [png](./logos/bancos/planner.png) |
 | QI Tech | `qi-tech` | 329, 363 | [svg](./logos/bancos/qi-tech.svg) · [png](./logos/bancos/qi-tech.png) |
 | QQPag (Verdecard) | `qqpag` | — | [svg](./logos/bancos/qqpag.svg) · [png](./logos/bancos/qqpag.png) |
 | Realize | `realize` | 374 | [svg](./logos/bancos/realize.svg) · [png](./logos/bancos/realize.png) |
 | RecargaPay | `recargapay` | — | [svg](./logos/bancos/recargapay.svg) · [png](./logos/bancos/recargapay.png) |
-| Rendimento | `rendimento` | 633 | [svg](./logos/bancos/rendimento.svg) · [png](./logos/bancos/rendimento.png) |
+| Rendimento | `rendimento` | 633, 808 | [svg](./logos/bancos/rendimento.svg) · [png](./logos/bancos/rendimento.png) |
 | Revolut | `revolut` | 620 | [svg](./logos/bancos/revolut.svg) · [png](./logos/bancos/revolut.png) |
 | Rodobens | `rodobens` | 120 | [png](./logos/bancos/rodobens.png) |
 | Safra | `safra` | 074, 422 | [svg](./logos/bancos/safra.svg) · [png](./logos/bancos/safra.png) |
@@ -229,7 +249,7 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Sisprime | `sisprime` | 084 | [svg](./logos/bancos/sisprime.svg) · [png](./logos/bancos/sisprime.png) |
 | Social Bank | `social-bank` | 412 | [png](./logos/bancos/social-bank.png) |
 | Sofisa | `sofisa` | 637 | [svg](./logos/bancos/sofisa.svg) · [png](./logos/bancos/sofisa.png) |
-| Stark Bank | `stark-bank` | 665 | [png](./logos/bancos/stark-bank.png) |
+| Stark Bank | `stark-bank` | 462, 665 | [png](./logos/bancos/stark-bank.png) |
 | State Street | `state-street` | 014 | [png](./logos/bancos/state-street.png) |
 | StoneX | `stonex` | 554 | [svg](./logos/bancos/stonex.svg) · [png](./logos/bancos/stonex.png) |
 | Swap | `swap` | 783 | [svg](./logos/bancos/swap.svg) · [png](./logos/bancos/swap.png) |
@@ -246,6 +266,535 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Woovi | `woovi` | 694 | [png](./logos/bancos/woovi.png) |
 | XP | `xp` | 102, 348 | [svg](./logos/bancos/xp.svg) · [png](./logos/bancos/xp.png) |
 | Yamaha | `yamaha` | 475 | [svg](./logos/bancos/yamaha.svg) · [png](./logos/bancos/yamaha.png) |
+
+</details>
+
+## Instituições de pagamento
+
+<img src="./previa/instituicoes-de-pagamento.png" alt="Logos de instituições de pagamento" width="900">
+
+Empresas que mantêm contas de pagamento, emitem cartões ou moeda eletrônica, credenciam lojistas ou iniciam pagamentos, com autorização do Banco Central.
+
+<!-- outras:instituicoes-de-pagamento -->
+Também fazem parte, com a logo em outra seção: 99Pay, Adyen, Afinz, Asaas, AstroPay, Avancard, Beeteller, Belluno Pagamentos, Blu, Bolt, Brasil Card, Brasil Cash, BS2 Payments (antiga Adiq), Caixa, Caju, Calcard, Cappta, Cartwave, Casas Bahia Pay, Celcoin, Checkout.com, Cielo, ContaAzul, Coopercred, Credishop, CredSystem, dLocal, Dock, EBANX, Efí, Ewally, FITS, Flash, Getnet, GifttyPay (Acesso), Google Pay, iFood Pago, InfinitePay, Inter Pag (antiga Granito), iugu, Kiwify, Kredit Pagamentos, Listo, MagaluPay, Max, Mercado Bitcoin, Mercado Pago, Mr Pay, Mulvi Pay (Banese), Neon, NG.CASH, Nubank, Nuvei, Pag.aí, Pagare, PagBank, PagBrasil, Pagsmile, PagueVeloz, PayPal, PicPay, Pinfinance (antigo Pinbank), PinPag, Pluxee, QQPag (Verdecard), RecargaPay, Rede, Redeflex, Rendimento Pay, Senff, Shopee (Monee), Stark Bank, Stone, Stripe, SumUp, Swap, Swile, Transfeera, Unlimit, Vale Card, Vero (Banrisul), Vindi (Yapay), Visa, Volus, Vuepay, Wise, Woovi, Worldpay.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| 3XPay | `3xpay` | [svg](./logos/instituicoes-de-pagamento/3xpay.svg) · [png](./logos/instituicoes-de-pagamento/3xpay.png) |
+| 8bpay | `8bpay` | [png](./logos/instituicoes-de-pagamento/8bpay.png) |
+| A27 Pagamentos | `a27-pagamentos` | [png](./logos/instituicoes-de-pagamento/a27-pagamentos.png) (baixa resolução) |
+| Accesstage | `accesstage` | [png](./logos/instituicoes-de-pagamento/accesstage.png) |
+| Airwallex | `airwallex` | [svg](./logos/instituicoes-de-pagamento/airwallex.svg) · [png](./logos/instituicoes-de-pagamento/airwallex.png) |
+| Antom | `antom` | [png](./logos/instituicoes-de-pagamento/antom.png) |
+| Aproms Net | `aproms` | [svg](./logos/instituicoes-de-pagamento/aproms.svg) · [png](./logos/instituicoes-de-pagamento/aproms.png) |
+| Aptare | `aptare` | [png](./logos/instituicoes-de-pagamento/aptare.png) (para fundo escuro) |
+| ApusDigital | `apusdigital` | [svg](./logos/instituicoes-de-pagamento/apusdigital.svg) · [png](./logos/instituicoes-de-pagamento/apusdigital.png) |
+| ARQ | `arq` | [svg](./logos/instituicoes-de-pagamento/arq.svg) · [png](./logos/instituicoes-de-pagamento/arq.png) (para fundo escuro) |
+| AstraPay | `astrapay` | [png](./logos/instituicoes-de-pagamento/astrapay.png) |
+| Attrus | `attrus` | [svg](./logos/instituicoes-de-pagamento/attrus.svg) · [png](./logos/instituicoes-de-pagamento/attrus.png) |
+| B3 | `b3` | [png](./logos/instituicoes-de-pagamento/b3.png) |
+| Belvo | `belvo` | [svg](./logos/instituicoes-de-pagamento/belvo.svg) · [png](./logos/instituicoes-de-pagamento/belvo.png) |
+| Bipa | `bipa` | [svg](./logos/instituicoes-de-pagamento/bipa.svg) · [png](./logos/instituicoes-de-pagamento/bipa.png) |
+| Bitso | `bitso` | [svg](./logos/instituicoes-de-pagamento/bitso.svg) · [png](./logos/instituicoes-de-pagamento/bitso.png) |
+| Bitz | `bitz` | [svg](./logos/instituicoes-de-pagamento/bitz.svg) · [png](./logos/instituicoes-de-pagamento/bitz.png) |
+| Biz | `biz` | [svg](./logos/instituicoes-de-pagamento/biz.svg) · [png](./logos/instituicoes-de-pagamento/biz.png) |
+| Boku | `boku` | [svg](./logos/instituicoes-de-pagamento/boku.svg) · [png](./logos/instituicoes-de-pagamento/boku.png) |
+| BSN Digital | `bsn-digital` | [png](./logos/instituicoes-de-pagamento/bsn-digital.png) (para fundo escuro) |
+| Bullla | `bullla` | [svg](./logos/instituicoes-de-pagamento/bullla.svg) · [png](./logos/instituicoes-de-pagamento/bullla.png) |
+| Cactvs | `cactvs` | [png](./logos/instituicoes-de-pagamento/cactvs.png) |
+| Capital 365 | `capital-365` | [png](./logos/instituicoes-de-pagamento/capital-365.png) |
+| Cartão Tenda | `cartao-tenda` | [svg](./logos/instituicoes-de-pagamento/cartao-tenda.svg) · [png](./logos/instituicoes-de-pagamento/cartao-tenda.png) (para fundo escuro) |
+| Clara | `clara` | [png](./logos/instituicoes-de-pagamento/clara.png) (baixa resolução; para fundo escuro) |
+| Conpay | `conpay` | [svg](./logos/instituicoes-de-pagamento/conpay.svg) · [png](./logos/instituicoes-de-pagamento/conpay.png) |
+| Crypto.com | `crypto-com` | [svg](./logos/instituicoes-de-pagamento/crypto-com.svg) · [png](./logos/instituicoes-de-pagamento/crypto-com.png) |
+| CSU Digital | `csu-digital` | [svg](./logos/instituicoes-de-pagamento/csu-digital.svg) · [png](./logos/instituicoes-de-pagamento/csu-digital.png) |
+| Cumbuca | `cumbuca` | [svg](./logos/instituicoes-de-pagamento/cumbuca.svg) · [png](./logos/instituicoes-de-pagamento/cumbuca.png) |
+| Delend | `delend` | [svg](./logos/instituicoes-de-pagamento/delend.svg) · [png](./logos/instituicoes-de-pagamento/delend.png) |
+| e-Frete | `e-frete` | [svg](./logos/instituicoes-de-pagamento/e-frete.svg) · [png](./logos/instituicoes-de-pagamento/e-frete.png) (para fundo escuro) |
+| Edenred Pay | `edenred-pay` | [png](./logos/instituicoes-de-pagamento/edenred-pay.png) |
+| Efex | `efex` | [png](./logos/instituicoes-de-pagamento/efex.png) |
+| Extratta | `extratta` | [svg](./logos/instituicoes-de-pagamento/extratta.svg) · [png](./logos/instituicoes-de-pagamento/extratta.png) |
+| FFCred | `ffcred` | [png](./logos/instituicoes-de-pagamento/ffcred.png) |
+| Finnet | `finnet` | [svg](./logos/instituicoes-de-pagamento/finnet.svg) · [png](./logos/instituicoes-de-pagamento/finnet.png) |
+| Fiserv | `fiserv` | [svg](./logos/instituicoes-de-pagamento/fiserv.svg) · [png](./logos/instituicoes-de-pagamento/fiserv.png) |
+| Fitmoby | `fitmoby` | [png](./logos/instituicoes-de-pagamento/fitmoby.png) |
+| Flagship | `flagship` | [svg](./logos/instituicoes-de-pagamento/flagship.svg) · [png](./logos/instituicoes-de-pagamento/flagship.png) (para fundo escuro) |
+| Fortrust | `fortrust` | [svg](./logos/instituicoes-de-pagamento/fortrust.svg) · [png](./logos/instituicoes-de-pagamento/fortrust.png) |
+| Friday | `friday` | [png](./logos/instituicoes-de-pagamento/friday.png) (baixa resolução) |
+| Giropay | `giropay` | [png](./logos/instituicoes-de-pagamento/giropay.png) |
+| Gowd | `gowd` | [svg](./logos/instituicoes-de-pagamento/gowd.svg) · [png](./logos/instituicoes-de-pagamento/gowd.png) (para fundo escuro) |
+| Hinova Pay | `hinova-pay` | [png](./logos/instituicoes-de-pagamento/hinova-pay.png) |
+| Idea Maker | `idea-maker` | [svg](./logos/instituicoes-de-pagamento/idea-maker.svg) · [png](./logos/instituicoes-de-pagamento/idea-maker.png) |
+| Infinia | `infinia` | [svg](./logos/instituicoes-de-pagamento/infinia.svg) · [png](./logos/instituicoes-de-pagamento/infinia.png) (para fundo escuro) |
+| Iniciador | `iniciador` | [svg](./logos/instituicoes-de-pagamento/iniciador.svg) · [png](./logos/instituicoes-de-pagamento/iniciador.png) (para fundo escuro) |
+| Inovanti | `inovanti` | [png](./logos/instituicoes-de-pagamento/inovanti.png) |
+| Issuer | `issuer` | [png](./logos/instituicoes-de-pagamento/issuer.png) (para fundo escuro) |
+| Klavi | `klavi` | [svg](./logos/instituicoes-de-pagamento/klavi.svg) · [png](./logos/instituicoes-de-pagamento/klavi.png) |
+| La Finteca | `la-finteca` | [svg](./logos/instituicoes-de-pagamento/la-finteca.svg) · [png](./logos/instituicoes-de-pagamento/la-finteca.png) (para fundo escuro) |
+| LB Pay | `lb-pay` | [png](./logos/instituicoes-de-pagamento/lb-pay.png) (para fundo escuro) |
+| Lend | `lend` | [svg](./logos/instituicoes-de-pagamento/lend.svg) · [png](./logos/instituicoes-de-pagamento/lend.png) |
+| Lina | `lina` | [png](./logos/instituicoes-de-pagamento/lina.png) |
+| Localpayment | `localpayment` | [png](./logos/instituicoes-de-pagamento/localpayment.png) |
+| MAG | `mag` | [svg](./logos/instituicoes-de-pagamento/mag.svg) · [png](./logos/instituicoes-de-pagamento/mag.png) (para fundo escuro) |
+| Maps | `maps` | [svg](./logos/instituicoes-de-pagamento/maps.svg) · [png](./logos/instituicoes-de-pagamento/maps.png) |
+| Mêntore | `mentore` | [svg](./logos/instituicoes-de-pagamento/mentore.svg) · [png](./logos/instituicoes-de-pagamento/mentore.png) |
+| Meta | `meta` | [svg](./logos/instituicoes-de-pagamento/meta.svg) · [png](./logos/instituicoes-de-pagamento/meta.png) |
+| Minha Konta | `minha-konta` | [png](./logos/instituicoes-de-pagamento/minha-konta.png) (para fundo escuro) |
+| Monery | `monery` | [svg](./logos/instituicoes-de-pagamento/monery.svg) · [png](./logos/instituicoes-de-pagamento/monery.png) (para fundo escuro) |
+| Mount Pay | `mount-pay` | [png](./logos/instituicoes-de-pagamento/mount-pay.png) |
+| MT Pagamentos | `mt-pagamentos` | [png](./logos/instituicoes-de-pagamento/mt-pagamentos.png) |
+| Muevy | `muevy` | [svg](./logos/instituicoes-de-pagamento/muevy.svg) · [png](./logos/instituicoes-de-pagamento/muevy.png) |
+| Naip | `naip` | [png](./logos/instituicoes-de-pagamento/naip.png) |
+| NDD Pay | `ndd-pay` | [svg](./logos/instituicoes-de-pagamento/ndd-pay.svg) · [png](./logos/instituicoes-de-pagamento/ndd-pay.png) |
+| Nium | `nium` | [svg](./logos/instituicoes-de-pagamento/nium.svg) · [png](./logos/instituicoes-de-pagamento/nium.png) |
+| Okto Payments | `okto` | [png](./logos/instituicoes-de-pagamento/okto.png) |
+| OneKey Payments | `onekey-payments` | [svg](./logos/instituicoes-de-pagamento/onekey-payments.svg) · [png](./logos/instituicoes-de-pagamento/onekey-payments.png) |
+| Pagaleve | `pagaleve` | [svg](./logos/instituicoes-de-pagamento/pagaleve.svg) · [png](./logos/instituicoes-de-pagamento/pagaleve.png) |
+| PagCorp | `pagcorp` | [png](./logos/instituicoes-de-pagamento/pagcorp.png) (para fundo escuro) |
+| PagHiper | `paghiper` | [png](./logos/instituicoes-de-pagamento/paghiper.png) |
+| PagMe | `pagme` | [png](./logos/instituicoes-de-pagamento/pagme.png) |
+| Partner | `partner` | [png](./logos/instituicoes-de-pagamento/partner.png) (para fundo escuro) |
+| Pay | `pay` | [png](./logos/instituicoes-de-pagamento/pay.png) (para fundo escuro) |
+| Pay4Fun | `pay4fun` | [png](./logos/instituicoes-de-pagamento/pay4fun.png) (para fundo escuro) |
+| Paybrokers | `paybrokers` | [svg](./logos/instituicoes-de-pagamento/paybrokers.svg) · [png](./logos/instituicoes-de-pagamento/paybrokers.png) |
+| PayMee | `paymee` | [svg](./logos/instituicoes-de-pagamento/paymee.svg) · [png](./logos/instituicoes-de-pagamento/paymee.png) |
+| PayRetailers | `payretailers` | [svg](./logos/instituicoes-de-pagamento/payretailers.svg) · [png](./logos/instituicoes-de-pagamento/payretailers.png) |
+| Pluggy | `pluggy` | [png](./logos/instituicoes-de-pagamento/pluggy.png) |
+| Pomelo | `pomelo` | [svg](./logos/instituicoes-de-pagamento/pomelo.svg) · [png](./logos/instituicoes-de-pagamento/pomelo.png) (para fundo escuro) |
+| Protege Cash | `protege-cash` | [svg](./logos/instituicoes-de-pagamento/protege-cash.svg) · [png](./logos/instituicoes-de-pagamento/protege-cash.png) |
+| Qesh | `qesh` | [svg](./logos/instituicoes-de-pagamento/qesh.svg) · [png](./logos/instituicoes-de-pagamento/qesh.png) (para fundo escuro) |
+| Qyon | `qyon` | [png](./logos/instituicoes-de-pagamento/qyon.png) (para fundo escuro) |
+| Ringgo | `ringgo` | [png](./logos/instituicoes-de-pagamento/ringgo.png) |
+| Roadcard | `roadcard` | [svg](./logos/instituicoes-de-pagamento/roadcard.svg) · [png](./logos/instituicoes-de-pagamento/roadcard.png) |
+| SafetyPay | `safetypay` | [svg](./logos/instituicoes-de-pagamento/safetypay.svg) · [png](./logos/instituicoes-de-pagamento/safetypay.png) |
+| Sem Parar | `sem-parar` | [png](./logos/instituicoes-de-pagamento/sem-parar.png) |
+| SRM | `srm` | [svg](./logos/instituicoes-de-pagamento/srm.svg) · [png](./logos/instituicoes-de-pagamento/srm.png) |
+| Strada | `strada` | [svg](./logos/instituicoes-de-pagamento/strada.svg) · [png](./logos/instituicoes-de-pagamento/strada.png) |
+| Target Tech | `target-tech` | [png](./logos/instituicoes-de-pagamento/target-tech.png) (para fundo escuro) |
+| Transfero | `transfero` | [svg](./logos/instituicoes-de-pagamento/transfero.svg) · [png](./logos/instituicoes-de-pagamento/transfero.png) |
+| Treeal | `treeal` | [png](./logos/instituicoes-de-pagamento/treeal.png) |
+| Trio | `trio` | [svg](./logos/instituicoes-de-pagamento/trio.svg) · [png](./logos/instituicoes-de-pagamento/trio.png) |
+| UzziPay | `uzzipay` | [png](./logos/instituicoes-de-pagamento/uzzipay.png) |
+| Villela Pay | `villela-pay` | [png](./logos/instituicoes-de-pagamento/villela-pay.png) (para fundo escuro) |
+| We Payments | `we-payments` | [png](./logos/instituicoes-de-pagamento/we-payments.png) |
+| Wohpag | `wohpag` | [png](./logos/instituicoes-de-pagamento/wohpag.png) |
+| Work 8 | `work8` | [svg](./logos/instituicoes-de-pagamento/work8.svg) · [png](./logos/instituicoes-de-pagamento/work8.png) (para fundo escuro) |
+| WX Pay | `wx-pay` | [png](./logos/instituicoes-de-pagamento/wx-pay.png) |
+| Zimpler | `zimpler` | [svg](./logos/instituicoes-de-pagamento/zimpler.svg) · [png](./logos/instituicoes-de-pagamento/zimpler.png) |
+| Zro Bank | `zro-bank` | [svg](./logos/instituicoes-de-pagamento/zro-bank.svg) · [png](./logos/instituicoes-de-pagamento/zro-bank.png) (para fundo escuro) |
+
+</details>
+
+## Sociedades de crédito direto
+
+<img src="./previa/credito-direto.png" alt="Logos de sociedades de crédito direto" width="900">
+
+As SCDs são fintechs que emprestam dinheiro próprio, só por meio eletrônico.
+
+<!-- outras:credito-direto -->
+Também fazem parte, com a logo em outra seção: Accredito, Bitso, Bullla, Casas Bahia Pay, Celcoin, Credishop, Credpar, CredSystem, Delfinance, DM (DMCard), FFCred, Fiserv, Getnet, Hotmart, iFood Pago, Lend, Listo, NG.CASH, Planner, QI Tech, Rede, Rendimento, Revolut, Safra, Sem Parar, Stark Bank, Stone, Vórtx.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| 321bank | `321bank` | [png](./logos/credito-direto/321bank.png) |
+| Alesta | `alesta` | [svg](./logos/credito-direto/alesta.svg) · [png](./logos/credito-direto/alesta.png) |
+| Ant International | `ant-international` | [png](./logos/credito-direto/ant-international.png) |
+| ATF | `atf` | [svg](./logos/credito-direto/atf.svg) · [png](./logos/credito-direto/atf.png) |
+| Aticca | `aticca` | [png](./logos/credito-direto/aticca.png) (para fundo escuro) |
+| Atlanta | `atlanta` | [svg](./logos/credito-direto/atlanta.svg) · [png](./logos/credito-direto/atlanta.png) (para fundo escuro) |
+| b.Uni | `buni` | [svg](./logos/credito-direto/buni.svg) · [png](./logos/credito-direto/buni.png) |
+| Bansur JM | `bansur-jm` | [png](./logos/credito-direto/bansur-jm.png) |
+| Bezz | `bezz` | [png](./logos/credito-direto/bezz.png) |
+| BFC | `bfc` | [png](./logos/credito-direto/bfc.png) (baixa resolução; para fundo escuro) |
+| BigCash | `bigcash` | [png](./logos/credito-direto/bigcash.png) |
+| Bit SCD | `bit-scd` | [png](./logos/credito-direto/bit-scd.png) |
+| BM4Cred | `bm4` | [png](./logos/credito-direto/bm4.png) |
+| BMS | `bms` | [png](./logos/credito-direto/bms.png) |
+| BNK Digital | `bnk-digital` | [png](./logos/credito-direto/bnk-digital.png) |
+| BonusPago | `bonuspago` | [svg](./logos/credito-direto/bonuspago.svg) · [png](./logos/credito-direto/bonuspago.png) |
+| BRCondos | `brcondos` | [svg](./logos/credito-direto/brcondos.svg) · [png](./logos/credito-direto/brcondos.png) |
+| C&A | `cea` | [svg](./logos/credito-direto/cea.svg) · [png](./logos/credito-direto/cea.png) |
+| Canal | `canal` | [png](./logos/credito-direto/canal.png) |
+| Capital Consig | `capital-consig` | [png](./logos/credito-direto/capital-consig.png) |
+| Cartos | `cartos` | [svg](./logos/credito-direto/cartos.svg) · [png](./logos/credito-direto/cartos.png) (para fundo escuro) |
+| CDC | `cdc` | [svg](./logos/credito-direto/cdc.svg) · [png](./logos/credito-direto/cdc.png) |
+| Conlife | `conlife` | [svg](./logos/credito-direto/conlife.svg) · [png](./logos/credito-direto/conlife.png) |
+| Conta Simples | `conta-simples` | [svg](./logos/credito-direto/conta-simples.svg) · [png](./logos/credito-direto/conta-simples.png) |
+| CredFC | `credfc` | [png](./logos/credito-direto/credfc.png) |
+| Credifit | `credifit` | [svg](./logos/credito-direto/credifit.svg) · [png](./logos/credito-direto/credifit.png) |
+| Creditas | `creditas` | [svg](./logos/credito-direto/creditas.svg) · [png](./logos/credito-direto/creditas.png) |
+| Dapper | `dapper` | [png](./logos/credito-direto/dapper.png) |
+| Daux | `daux` | [png](./logos/credito-direto/daux.png) |
+| Delta Global | `delta-global` | [png](./logos/credito-direto/delta-global.png) |
+| DGBk Credit | `dgbk` | [png](./logos/credito-direto/dgbk.png) (para fundo escuro) |
+| DueCred | `duecred` | [svg](./logos/credito-direto/duecred.svg) · [png](./logos/credito-direto/duecred.png) (para fundo escuro) |
+| Easy Money | `easy-money` | [png](./logos/credito-direto/easy-money.png) (para fundo escuro) |
+| EasyCrédito | `easycredito` | [png](./logos/credito-direto/easycredito.png) |
+| Emana Pay | `emana-pay` | [png](./logos/credito-direto/emana-pay.png) (para fundo escuro) |
+| FaturaCred | `faturacred` | [png](./logos/credito-direto/faturacred.png) |
+| Fidem Cred | `fidem` | [png](./logos/credito-direto/fidem.png) |
+| Finazo | `finazo` | [png](./logos/credito-direto/finazo.png) (para fundo escuro) |
+| Finlev | `finlev` | [png](./logos/credito-direto/finlev.png) |
+| First SCD | `first-scd` | [png](./logos/credito-direto/first-scd.png) (para fundo escuro) |
+| Fontecred | `fontecred` | [png](./logos/credito-direto/fontecred.png) |
+| Futuro SCD | `futuro-scd` | [png](./logos/credito-direto/futuro-scd.png) |
+| G5Pay | `g5pay` | [png](./logos/credito-direto/g5pay.png) (baixa resolução) |
+| Galleria SCD | `galleria` | [png](./logos/credito-direto/galleria.png) |
+| Geru | `geru` | [svg](./logos/credito-direto/geru.svg) · [png](./logos/credito-direto/geru.png) |
+| Giro | `giro-scd` | [png](./logos/credito-direto/giro-scd.png) (baixa resolução) |
+| Go SCD | `go-scd` | [png](./logos/credito-direto/go-scd.png) |
+| Grupo Euro17 | `euro17` | [svg](./logos/credito-direto/euro17.svg) · [png](./logos/credito-direto/euro17.png) (para fundo escuro) |
+| Guardian | `guardian` | [svg](./logos/credito-direto/guardian.svg) · [png](./logos/credito-direto/guardian.png) (para fundo escuro) |
+| HR Digital | `hr-digital` | [png](./logos/credito-direto/hr-digital.png) (para fundo escuro) |
+| Humu | `humu` | [svg](./logos/credito-direto/humu.svg) · [png](./logos/credito-direto/humu.png) |
+| J17 | `j17` | [svg](./logos/credito-direto/j17.svg) · [png](./logos/credito-direto/j17.png) (para fundo escuro) |
+| Loan Brasil | `loan-brasil` | [png](./logos/credito-direto/loan-brasil.png) (para fundo escuro) |
+| Magnum SCD | `magnum-scd` | [png](./logos/credito-direto/magnum-scd.png) |
+| Maree | `maree` | [svg](./logos/credito-direto/maree.svg) · [png](./logos/credito-direto/maree.png) |
+| Monetarie | `monetarie` | [svg](./logos/credito-direto/monetarie.svg) · [png](./logos/credito-direto/monetarie.png) |
+| Mottu | `mottu` | [svg](./logos/credito-direto/mottu.svg) · [png](./logos/credito-direto/mottu.png) |
+| Multicred | `multicred` | [png](./logos/credito-direto/multicred.png) |
+| Nagro | `nagro` | [png](./logos/credito-direto/nagro.png) |
+| Niivo | `niivo` | [svg](./logos/credito-direto/niivo.svg) · [png](./logos/credito-direto/niivo.png) (para fundo escuro) |
+| Nixfin | `nixfin` | [png](./logos/credito-direto/nixfin.png) |
+| Numbrs | `numbrs` | [png](./logos/credito-direto/numbrs.png) (para fundo escuro) |
+| Oncred | `oncred` | [svg](./logos/credito-direto/oncred.svg) · [png](./logos/credito-direto/oncred.png) |
+| Opea | `opea` | [svg](./logos/credito-direto/opea.svg) · [png](./logos/credito-direto/opea.png) |
+| Opera Capital | `opera-capital` | [svg](./logos/credito-direto/opera-capital.svg) · [png](./logos/credito-direto/opera-capital.png) |
+| Ótimo | `otimo` | [svg](./logos/credito-direto/otimo.svg) · [png](./logos/credito-direto/otimo.png) (para fundo escuro) |
+| Pagol | `pagol` | [png](./logos/credito-direto/pagol.png) (baixa resolução) |
+| Percapital | `percapital` | [png](./logos/credito-direto/percapital.png) (baixa resolução) |
+| Quadra | `quadra` | [png](./logos/credito-direto/quadra.png) |
+| Querocred | `querocred` | [svg](./logos/credito-direto/querocred.svg) · [png](./logos/credito-direto/querocred.png) |
+| Red SCD | `red-scd` | [png](./logos/credito-direto/red-scd.png) |
+| Sedona | `sedona` | [png](./logos/credito-direto/sedona.png) |
+| Senior Capital | `senior-capital` | [svg](./logos/credito-direto/senior-capital.svg) · [png](./logos/credito-direto/senior-capital.png) |
+| Sethi Soluções Financeiras | `sethi` | [png](./logos/credito-direto/sethi.png) (para fundo escuro) |
+| Somapay | `somapay` | [svg](./logos/credito-direto/somapay.svg) · [png](./logos/credito-direto/somapay.png) |
+| Sudacred | `sudacred` | [png](./logos/credito-direto/sudacred.png) |
+| Superlógica | `superlogica` | [svg](./logos/credito-direto/superlogica.svg) · [png](./logos/credito-direto/superlogica.png) |
+| Tambasa Financeira | `tambasa` | [png](./logos/credito-direto/tambasa.png) |
+| TMB SCD | `tmb` | [png](./logos/credito-direto/tmb.png) (para fundo escuro) |
+| Torra | `torra` | [png](./logos/credito-direto/torra.png) |
+| Trinus | `trinus` | [svg](./logos/credito-direto/trinus.svg) · [png](./logos/credito-direto/trinus.png) (para fundo escuro) |
+| Unavanti | `unavanti` | [png](./logos/credito-direto/unavanti.png) |
+| UY3 | `uy3` | [svg](./logos/credito-direto/uy3.svg) · [png](./logos/credito-direto/uy3.png) |
+| VBS | `vbs` | [png](./logos/credito-direto/vbs.png) (para fundo escuro) |
+| Vivo Pay | `vivo-pay` | [svg](./logos/credito-direto/vivo-pay.svg) · [png](./logos/credito-direto/vivo-pay.png) |
+| VuonCard | `vuoncard` | [svg](./logos/credito-direto/vuoncard.svg) · [png](./logos/credito-direto/vuoncard.png) |
+| Z-ON | `z-on` | [png](./logos/credito-direto/z-on.png) (baixa resolução) |
+| Zili | `zili` | [svg](./logos/credito-direto/zili.svg) · [png](./logos/credito-direto/zili.png) |
+| Zipdin | `zipdin` | [svg](./logos/credito-direto/zipdin.svg) · [png](./logos/credito-direto/zipdin.png) |
+
+</details>
+
+## Financeiras
+
+<img src="./previa/financeiras.png" alt="Logos de financeiras" width="900">
+
+São as sociedades de crédito, financiamento e investimento, conhecidas como SCFI.
+
+<!-- outras:financeiras -->
+Também fazem parte, com a logo em outra seção: 99Pay, Agibank, ASA, Asaas, Banco Alfa, Banco Pan, BRB, Cora, Crefisa, DM (DMCard), Efí, Itaú, Lecca, MagaluPay, Maree, Mercado Pago, Mercantil, Midway, Neon, Nubank, Omni, Parati (meutudo), Pefisa, Realize, Safra, Santander, Sofisa, Stone, SumUp, Trinus.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| Ágil | `agil` | [png](./logos/financeiras/agil.png) (para fundo escuro) |
+| Agoracred | `agoracred` | [png](./logos/financeiras/agoracred.png) |
+| Agrolend | `agrolend` | [png](./logos/financeiras/agrolend.png) (baixa resolução) |
+| AL5 Amaggi | `al5` | [png](./logos/financeiras/al5.png) |
+| Baru Financeira | `baru-financeira` | [svg](./logos/financeiras/baru-financeira.svg) · [png](./logos/financeiras/baru-financeira.png) |
+| Becker Financeira | `becker-financeira` | [png](./logos/financeiras/becker-financeira.png) (para fundo escuro) |
+| BOC Financeira | `boc-financeira` | [png](./logos/financeiras/boc-financeira.png) |
+| Calcred | `calcred` | [png](./logos/financeiras/calcred.png) |
+| Caruana | `caruana` | [png](./logos/financeiras/caruana.png) |
+| Centrocred | `centrocred` | [png](./logos/financeiras/centrocred.png) |
+| CloudWalk | `cloudwalk` | [svg](./logos/financeiras/cloudwalk.svg) · [png](./logos/financeiras/cloudwalk.png) |
+| Comprev | `comprev` | [png](./logos/financeiras/comprev.png) |
+| Crediare | `crediare` | [png](./logos/financeiras/crediare.png) |
+| Credipar | `credipar` | [png](./logos/financeiras/credipar.png) |
+| Credit Saison Brazil | `credit-saison` | [svg](./logos/financeiras/credit-saison.svg) · [png](./logos/financeiras/credit-saison.png) |
+| Creditá | `credita` | [svg](./logos/financeiras/credita.svg) · [png](./logos/financeiras/credita.png) |
+| Dufrio | `dufrio` | [png](./logos/financeiras/dufrio.png) |
+| Facta | `facta` | [png](./logos/financeiras/facta.png) |
+| Farmtech | `farmtech` | [svg](./logos/financeiras/farmtech.svg) · [png](./logos/financeiras/farmtech.png) |
+| Finamax | `finamax` | [png](./logos/financeiras/finamax.png) |
+| Gazin Bank | `gazin-bank` | [svg](./logos/financeiras/gazin-bank.svg) · [png](./logos/financeiras/gazin-bank.png) |
+| Golcred | `golcred` | [png](./logos/financeiras/golcred.png) |
+| Grazziotin Financeira | `grazziotin` | [png](./logos/financeiras/grazziotin.png) (para fundo escuro) |
+| Harmos | `harmos` | [png](./logos/financeiras/harmos.png) |
+| HS Financeira | `hs-financeira` | [png](./logos/financeiras/hs-financeira.png) |
+| JBCred | `jbcred` | [png](./logos/financeiras/jbcred.png) |
+| Kanastra | `kanastra` | [svg](./logos/financeiras/kanastra.svg) · [png](./logos/financeiras/kanastra.png) (para fundo escuro) |
+| Kredilig | `kredilig` | [svg](./logos/financeiras/kredilig.svg) · [png](./logos/financeiras/kredilig.png) |
+| Lebes Financeira | `lebes` | [png](./logos/financeiras/lebes.png) |
+| Mérito | `merito` | [svg](./logos/financeiras/merito.svg) · [png](./logos/financeiras/merito.png) (para fundo escuro) |
+| Multiplike | `multiplike` | [png](./logos/financeiras/multiplike.png) |
+| Ocredi | `ocredi` | [png](./logos/financeiras/ocredi.png) |
+| PlacarPay | `placarpay` | [svg](./logos/financeiras/placarpay.svg) · [png](./logos/financeiras/placarpay.png) |
+| Plantae | `plantae` | [svg](./logos/financeiras/plantae.svg) · [png](./logos/financeiras/plantae.png) |
+| Porto | `porto` | [svg](./logos/financeiras/porto.svg) · [png](./logos/financeiras/porto.png) |
+| RNX | `rnx` | [png](./logos/financeiras/rnx.png) |
+| Sinosserra | `sinosserra` | [png](./logos/financeiras/sinosserra.png) |
+| Socinal | `socinal` | [png](./logos/financeiras/socinal.png) |
+| Solfácil | `solfacil` | [svg](./logos/financeiras/solfacil.svg) · [png](./logos/financeiras/solfacil.png) (para fundo escuro) |
+| Stara Financeira | `stara-financeira` | [png](./logos/financeiras/stara-financeira.png) |
+| Stellantis Financiamentos | `stellantis-financiamentos` | [svg](./logos/financeiras/stellantis-financiamentos.svg) · [png](./logos/financeiras/stellantis-financiamentos.png) |
+| Valor Financiamentos | `valor-financiamentos` | [png](./logos/financeiras/valor-financiamentos.png) |
+| Via Certa | `via-certa` | [svg](./logos/financeiras/via-certa.svg) · [png](./logos/financeiras/via-certa.png) |
+| Zema | `zema` | [png](./logos/financeiras/zema.png) (para fundo escuro) |
+
+</details>
+
+## Cooperativas de crédito
+
+<img src="./previa/cooperativas.png" alt="Logos de cooperativas de crédito" width="900">
+
+Cooperativas que têm marca própria. As que usam só a logo do sistema, como Sicoob, Sicredi, Cresol e Unicred, estão ligadas à logo do sistema em [`dados/instituicoes.json`](./dados/instituicoes.json).
+
+<!-- outras:cooperativas -->
+Também fazem parte, com a logo em outra seção: Ailos, CrediSis, Cresol, Sicoob, Sicredi, Sisprime, Unicred.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| A Nossa Cooperativa | `a-nossa-cooperativa` | [png](./logos/cooperativas/a-nossa-cooperativa.png) |
+| Acentra | `acentra` | [svg](./logos/cooperativas/acentra.svg) · [png](./logos/cooperativas/acentra.png) |
+| Bancredi | `bancredi` | [png](./logos/cooperativas/bancredi.png) |
+| Barracred | `barracred` | [png](./logos/cooperativas/barracred.png) |
+| BD Credi | `bdcredi` | [png](./logos/cooperativas/bdcredi.png) |
+| BeCooper | `becooper` | [svg](./logos/cooperativas/becooper.svg) · [png](./logos/cooperativas/becooper.png) |
+| Cecrem | `cecrem` | [png](./logos/cooperativas/cecrem.png) (para fundo escuro) |
+| Cecresa | `cecresa` | [png](./logos/cooperativas/cecresa.png) |
+| Civia | `civia` | [svg](./logos/cooperativas/civia.svg) · [png](./logos/cooperativas/civia.png) |
+| Cocban | `cocban` | [png](./logos/cooperativas/cocban.png) |
+| Cocreuni | `cocreuni` | [png](./logos/cooperativas/cocreuni.png) |
+| Cogem | `cogem` | [png](./logos/cooperativas/cogem.png) |
+| Coliberte | `coliberte` | [png](./logos/cooperativas/coliberte.png) (para fundo escuro) |
+| Coofab | `coofab` | [png](./logos/cooperativas/coofab.png) |
+| Coofer | `coofer` | [png](./logos/cooperativas/coofer.png) |
+| Cooferse | `cooferse` | [png](./logos/cooperativas/cooferse.png) |
+| Coomar | `coomar` | [png](./logos/cooperativas/coomar.png) (para fundo escuro) |
+| Coop AkzoNobel | `coop-akzonobel` | [png](./logos/cooperativas/coop-akzonobel.png) |
+| Coop Ericsson | `coopericsson` | [png](./logos/cooperativas/coopericsson.png) |
+| Coop JFK | `coop-jfk` | [png](./logos/cooperativas/coop-jfk.png) |
+| Coop Jolimode | `coop-jolimode` | [png](./logos/cooperativas/coop-jolimode.png) |
+| Coop OIB | `coop-oib` | [png](./logos/cooperativas/coop-oib.png) |
+| Coop Reckitt | `coop-reckitt` | [png](./logos/cooperativas/coop-reckitt.png) |
+| Coopaço | `coopaco` | [png](./logos/cooperativas/coopaco.png) |
+| Coopaspacer | `coopaspacer` | [svg](./logos/cooperativas/coopaspacer.svg) · [png](./logos/cooperativas/coopaspacer.png) |
+| CoopBraun | `coopbraun` | [png](./logos/cooperativas/coopbraun.png) |
+| Coopcargill | `coopcargill` | [png](./logos/cooperativas/coopcargill.png) |
+| Coopcomlurb | `coopcomlurb` | [png](./logos/cooperativas/coopcomlurb.png) |
+| Coopcorreios | `coopcorreios` | [png](./logos/cooperativas/coopcorreios.png) |
+| Coopcrece | `coopcrece` | [png](./logos/cooperativas/coopcrece.png) (para fundo escuro) |
+| Coopcred-Ensino | `coopcred-ensino` | [png](./logos/cooperativas/coopcred-ensino.png) |
+| CoopCreder | `coopcreder` | [png](./logos/cooperativas/coopcreder.png) |
+| Coopcredita | `coopcredita` | [png](./logos/cooperativas/coopcredita.png) |
+| Coopcredtransrio | `coopcredtransrio` | [png](./logos/cooperativas/coopcredtransrio.png) (para fundo escuro) |
+| Coopcrefi | `coopcrefi` | [png](./logos/cooperativas/coopcrefi.png) |
+| Coopdana | `coopdana` | [png](./logos/cooperativas/coopdana.png) |
+| Coopeb | `coopeb` | [png](./logos/cooperativas/coopeb.png) |
+| Coopecic | `coopecic` | [png](./logos/cooperativas/coopecic.png) |
+| Coopejus Bahia | `coopejus-bahia` | [png](./logos/cooperativas/coopejus-bahia.png) |
+| Coopelgin | `coopelgin` | [png](./logos/cooperativas/coopelgin.png) |
+| Coopemater | `coopemater` | [png](./logos/cooperativas/coopemater.png) |
+| Cooper Avibras | `cooper-avibras` | [png](./logos/cooperativas/cooper-avibras.png) |
+| Cooper Kyn | `cooper-kyn` | [svg](./logos/cooperativas/cooper-kyn.svg) · [png](./logos/cooperativas/cooper-kyn.png) |
+| Cooper Pilkington | `cooper-pilkington` | [png](./logos/cooperativas/cooper-pilkington.png) |
+| Cooper-Sekurit | `cooper-sekurit` | [png](./logos/cooperativas/cooper-sekurit.png) |
+| Cooperacument | `cooperacument` | [png](./logos/cooperativas/cooperacument.png) |
+| Cooperáguia | `cooperaguia` | [svg](./logos/cooperativas/cooperaguia.svg) · [png](./logos/cooperativas/cooperaguia.png) (para fundo escuro) |
+| Cooperalesp | `cooperalesp` | [png](./logos/cooperativas/cooperalesp.png) |
+| Cooperalpina | `cooperalpina` | [png](./logos/cooperativas/cooperalpina.png) |
+| Cooperata | `cooperata` | [png](./logos/cooperativas/cooperata.png) |
+| Cooperativa Atlas | `cooperativa-atlas` | [png](./logos/cooperativas/cooperativa-atlas.png) |
+| Cooperativa MWM Tupy | `coop-mwm` | [png](./logos/cooperativas/coop-mwm.png) |
+| Cooperativa Novelis | `coop-novelis` | [png](./logos/cooperativas/coop-novelis.png) |
+| Cooperativa Tenaris | `coop-tenaris` | [png](./logos/cooperativas/coop-tenaris.png) |
+| Cooperativa Villares Metals | `coop-villares-metals` | [png](./logos/cooperativas/coop-villares-metals.png) |
+| Cooperbant | `cooperbant` | [png](./logos/cooperativas/cooperbant.png) |
+| Cooperbombril | `cooperbombril` | [png](./logos/cooperativas/cooperbombril.png) |
+| Coopercred CBA | `coopercred-cba` | [png](./logos/cooperativas/coopercred-cba.png) |
+| Coopercred Unilever | `coopercred-unilever` | [png](./logos/cooperativas/coopercred-unilever.png) |
+| Coopercredi Fleury | `coopercredi-fleury` | [png](./logos/cooperativas/coopercredi-fleury.png) |
+| Cooperfarquim | `cooperfarquim` | [png](./logos/cooperativas/cooperfarquim.png) |
+| Cooperfeis | `cooperfeis` | [png](./logos/cooperativas/cooperfeis.png) |
+| Cooperfemsa | `cooperfemsa` | [png](./logos/cooperativas/cooperfemsa.png) |
+| Cooperforte | `cooperforte` | [png](./logos/cooperativas/cooperforte.png) |
+| Cooperhidro | `cooperhidro` | [png](./logos/cooperativas/cooperhidro.png) |
+| Cooperita | `cooperita` | [png](./logos/cooperativas/cooperita.png) |
+| CooperJS | `cooperjs` | [png](./logos/cooperativas/cooperjs.png) |
+| CooperJSS | `cooperjss` | [png](./logos/cooperativas/cooperjss.png) |
+| Cooperlegis | `cooperlegis` | [png](./logos/cooperativas/cooperlegis.png) |
+| Coopermc | `coopermc` | [png](./logos/cooperativas/coopermc.png) |
+| Coopermel | `coopermel` | [png](./logos/cooperativas/coopermel.png) |
+| Coopernitro | `coopernitro` | [png](./logos/cooperativas/coopernitro.png) |
+| Cooperpak | `cooperpak` | [png](./logos/cooperativas/cooperpak.png) (para fundo escuro) |
+| Cooperparques | `cooperparques` | [png](./logos/cooperativas/cooperparques.png) |
+| Cooperpoa | `cooperpoa` | [svg](./logos/cooperativas/cooperpoa.svg) · [png](./logos/cooperativas/cooperpoa.png) |
+| Cooperskf | `cooperskf` | [png](./logos/cooperativas/cooperskf.png) |
+| Coopertel | `coopertel` | [png](./logos/cooperativas/coopertel.png) |
+| Coopertim | `coopertim` | [png](./logos/cooperativas/coopertim.png) |
+| Cooperunicamp | `cooperunicamp` | [png](./logos/cooperativas/cooperunicamp.png) |
+| Coopesf | `coopesf` | [png](./logos/cooperativas/coopesf.png) |
+| Coopestado | `coopestado` | [png](./logos/cooperativas/coopestado.png) |
+| Coopfispro | `coopfispro` | [png](./logos/cooperativas/coopfispro.png) |
+| CoopFMC | `coopfmc` | [png](./logos/cooperativas/coopfmc.png) |
+| Coopharma | `coopharma` | [png](./logos/cooperativas/coopharma.png) |
+| Coopincor | `coopincor` | [svg](./logos/cooperativas/coopincor.svg) · [png](./logos/cooperativas/coopincor.png) |
+| Coopluiza | `coopluiza` | [png](./logos/cooperativas/coopluiza.png) |
+| Coopmauá | `coopmaua` | [png](./logos/cooperativas/coopmaua.png) (para fundo escuro) |
+| Coopoços | `coopocos` | [png](./logos/cooperativas/coopocos.png) |
+| Coopschindler | `coopschindler` | [png](./logos/cooperativas/coopschindler.png) |
+| Coopsebrae | `coopsebrae` | [png](./logos/cooperativas/coopsebrae.png) |
+| CoopSelene | `coopselene` | [svg](./logos/cooperativas/coopselene.svg) · [png](./logos/cooperativas/coopselene.png) |
+| Coopsergs | `coopsergs` | [png](./logos/cooperativas/coopsergs.png) |
+| Coopserj | `coopserj` | [png](./logos/cooperativas/coopserj.png) |
+| Coopsesp | `coopsesp` | [png](./logos/cooperativas/coopsesp.png) |
+| Coopsol | `coopsol` | [png](./logos/cooperativas/coopsol.png) |
+| Cooservcred | `cooservcred` | [png](./logos/cooperativas/cooservcred.png) |
+| Coovall | `coovall` | [png](./logos/cooperativas/coovall.png) |
+| Coovre | `coovre` | [png](./logos/cooperativas/coovre.png) (baixa resolução) |
+| Copbayer | `copbayer` | [png](./logos/cooperativas/copbayer.png) |
+| Copejal | `copejal` | [png](./logos/cooperativas/copejal.png) |
+| Coperura | `coperura` | [png](./logos/cooperativas/coperura.png) (baixa resolução) |
+| Copetro | `copetro` | [png](./logos/cooperativas/copetro.png) |
+| Coplan | `coplan` | [png](./logos/cooperativas/coplan.png) |
+| Copremon | `copremon` | [png](./logos/cooperativas/copremon.png) |
+| Crebel | `crebel` | [png](./logos/cooperativas/crebel.png) |
+| Cred.UFES | `credufes` | [png](./logos/cooperativas/credufes.png) |
+| CredABC | `credabc` | [png](./logos/cooperativas/credabc.png) |
+| CredCol | `credcol` | [png](./logos/cooperativas/credcol.png) |
+| Credcoope | `credcoope` | [png](./logos/cooperativas/credcoope.png) |
+| Credcrea | `credcrea` | [svg](./logos/cooperativas/credcrea.svg) · [png](./logos/cooperativas/credcrea.png) |
+| Credelesc | `credelesc` | [svg](./logos/cooperativas/credelesc.svg) · [png](./logos/cooperativas/credelesc.png) |
+| Credes | `credes` | [svg](./logos/cooperativas/credes.svg) · [png](./logos/cooperativas/credes.png) |
+| Credeste | `credeste` | [png](./logos/cooperativas/credeste.png) |
+| Credestiva | `credestiva` | [png](./logos/cooperativas/credestiva.png) |
+| Credfederal | `credfederal` | [png](./logos/cooperativas/credfederal.png) |
+| Credfisp | `credfisp` | [svg](./logos/cooperativas/credfisp.svg) · [png](./logos/cooperativas/credfisp.png) (para fundo escuro) |
+| Credi Coatings | `credi-coatings` | [png](./logos/cooperativas/credi-coatings.png) |
+| Credi Cooperalfa | `credicooperalfa` | [png](./logos/cooperativas/credicooperalfa.png) |
+| Credi-Garoto | `credi-garoto` | [png](./logos/cooperativas/credi-garoto.png) |
+| Credi-SP | `credi-sp` | [png](./logos/cooperativas/credi-sp.png) (baixa resolução) |
+| Credi&Gente | `credigente` | [svg](./logos/cooperativas/credigente.svg) · [png](./logos/cooperativas/credigente.png) (para fundo escuro) |
+| Crediafam | `crediafam` | [png](./logos/cooperativas/crediafam.png) |
+| CrediBASF | `credibasf` | [png](./logos/cooperativas/credibasf.png) |
+| Credicebrace | `credicebrace` | [svg](./logos/cooperativas/credicebrace.svg) · [png](./logos/cooperativas/credicebrace.png) |
+| Credicentro | `credicentro` | [png](./logos/cooperativas/credicentro.png) (para fundo escuro) |
+| Credicoamo | `credicoamo` | [png](./logos/cooperativas/credicoamo.png) |
+| Credicomin | `credicomin` | [svg](./logos/cooperativas/credicomin.svg) · [png](./logos/cooperativas/credicomin.png) |
+| Credicoopavel | `credicoopavel` | [svg](./logos/cooperativas/credicoopavel.svg) · [png](./logos/cooperativas/credicoopavel.png) |
+| Credifoz | `credifoz` | [svg](./logos/cooperativas/credifoz.svg) · [png](./logos/cooperativas/credifoz.png) |
+| Crediguaçuí | `crediguacui` | [png](./logos/cooperativas/crediguacui.png) |
+| CredIndorama | `credindorama` | [png](./logos/cooperativas/credindorama.png) |
+| Credipaulista | `credipaulista` | [png](./logos/cooperativas/credipaulista.png) |
+| Credisan | `credisan` | [svg](./logos/cooperativas/credisan.svg) · [png](./logos/cooperativas/credisan.png) |
+| Credisanepar | `credisanepar` | [png](./logos/cooperativas/credisanepar.png) |
+| Crediscoop | `crediscoop` | [png](./logos/cooperativas/crediscoop.png) (baixa resolução; para fundo escuro) |
+| Credivista | `credivista` | [png](./logos/cooperativas/credivista.png) |
+| Credjust | `credjust` | [png](./logos/cooperativas/credjust.png) |
+| CredMais | `credmais` | [png](./logos/cooperativas/credmais.png) |
+| Credmaxion | `credmaxion` | [png](./logos/cooperativas/credmaxion.png) |
+| Credmil | `credmil` | [png](./logos/cooperativas/credmil.png) |
+| Credneffa | `credneffa` | [png](./logos/cooperativas/credneffa.png) (baixa resolução; para fundo escuro) |
+| Crednorte | `crednorte` | [png](./logos/cooperativas/crednorte.png) |
+| Crehnor | `crehnor` | [png](./logos/cooperativas/crehnor.png) (baixa resolução) |
+| Cretovale | `cretovale` | [png](./logos/cooperativas/cretovale.png) (para fundo escuro) |
+| Crevisc | `crevisc` | [svg](./logos/cooperativas/crevisc.svg) · [png](./logos/cooperativas/crevisc.png) |
+| Educredi | `educredi` | [png](./logos/cooperativas/educredi.png) |
+| Evolua | `evolua` | [svg](./logos/cooperativas/evolua.svg) · [png](./logos/cooperativas/evolua.png) |
+| Fundcoop | `fundcoop` | [png](./logos/cooperativas/fundcoop.png) |
+| GPAtiva | `gpativa` | [svg](./logos/cooperativas/gpativa.svg) · [png](./logos/cooperativas/gpativa.png) |
+| Independência | `independencia` | [svg](./logos/cooperativas/independencia.svg) · [png](./logos/cooperativas/independencia.png) |
+| Lar Credi | `lar-credi` | [png](./logos/cooperativas/lar-credi.png) |
+| Magicredi-RJ | `magicredi-rj` | [svg](./logos/cooperativas/magicredi-rj.svg) · [png](./logos/cooperativas/magicredi-rj.png) |
+| Magiscred | `magiscred` | [png](./logos/cooperativas/magiscred.png) |
+| Minuano | `minuano` | [png](./logos/cooperativas/minuano.png) |
+| Nescred | `nescred` | [png](./logos/cooperativas/nescred.png) |
+| Nossa Terra Brasil | `nossa-terra` | [png](./logos/cooperativas/nossa-terra.png) |
+| Piloncred | `piloncred` | [png](./logos/cooperativas/piloncred.png) |
+| Poupecredi | `poupecredi` | [png](./logos/cooperativas/poupecredi.png) |
+| Promocred | `promocred` | [png](./logos/cooperativas/promocred.png) |
+| Scoop CPII | `coopcp2` | [png](./logos/cooperativas/coopcp2.png) |
+| Servicoop | `servicoop` | [svg](./logos/cooperativas/servicoop.svg) · [png](./logos/cooperativas/servicoop.png) |
+| Sicres | `sicres` | [png](./logos/cooperativas/sicres.png) |
+| SPCred | `spcred` | [png](./logos/cooperativas/spcred.png) (para fundo escuro) |
+| Sugcred | `sugcred` | [png](./logos/cooperativas/sugcred.png) |
+| Sulcred | `sulcred` | [png](./logos/cooperativas/sulcred.png) |
+| Sulcredi | `sulcredi` | [png](./logos/cooperativas/sulcredi.png) |
+| Sulcredi Amplea | `sulcredi-amplea` | [png](./logos/cooperativas/sulcredi-amplea.png) |
+| Transpocred | `transpocred` | [svg](./logos/cooperativas/transpocred.svg) · [png](./logos/cooperativas/transpocred.png) |
+| Uescoop | `uescoop` | [svg](./logos/cooperativas/uescoop.svg) · [png](./logos/cooperativas/uescoop.png) |
+| Únilos | `unilos` | [svg](./logos/cooperativas/unilos.svg) · [png](./logos/cooperativas/unilos.png) |
+| Uniprime | `uniprime` | [png](./logos/cooperativas/uniprime.png) (para fundo escuro) |
+| Uniprime Greencred | `greencred` | [png](./logos/cooperativas/greencred.png) (para fundo escuro) |
+| Usicred | `usicred` | [svg](./logos/cooperativas/usicred.svg) · [png](./logos/cooperativas/usicred.png) |
+| Viacredi | `viacredi` | [svg](./logos/cooperativas/viacredi.svg) · [png](./logos/cooperativas/viacredi.png) |
+| Viacredi Alto Vale | `viacredi-alto-vale` | [svg](./logos/cooperativas/viacredi-alto-vale.svg) · [png](./logos/cooperativas/viacredi-alto-vale.png) |
+
+</details>
+
+## Crédito ao microempreendedor
+
+<img src="./previa/microcredito.png" alt="Logos de sociedades de crédito ao microempreendedor" width="900">
+
+São as sociedades de crédito ao microempreendedor e à empresa de pequeno porte, conhecidas como SCM.
+
+<!-- outras:microcredito -->
+Também fazem parte, com a logo em outra seção: Casa do Crédito, Itaú.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| Crefaz | `crefaz` | [svg](./logos/microcredito/crefaz.svg) · [png](./logos/microcredito/crefaz.png) (para fundo escuro) |
+| Fidúcia | `fiducia` | [svg](./logos/microcredito/fiducia.svg) · [png](./logos/microcredito/fiducia.png) (para fundo escuro) |
+| Finsol | `finsol` | [png](./logos/microcredito/finsol.png) |
+| Global SCM | `global-scm` | [png](./logos/microcredito/global-scm.png) |
+| HSCM | `hscm` | [svg](./logos/microcredito/hscm.svg) · [png](./logos/microcredito/hscm.png) |
+| Pólocred | `polocred` | [png](./logos/microcredito/polocred.png) |
+| Rapidium | `rapidium` | [png](./logos/microcredito/rapidium.png) (para fundo escuro) |
+| SCB Crédito | `scb-credito` | [png](./logos/microcredito/scb-credito.png) |
+| SocialCred | `socialcred` | [png](./logos/microcredito/socialcred.png) |
+
+</details>
+
+## Empréstimo entre pessoas
+
+<img src="./previa/emprestimo-entre-pessoas.png" alt="Logos de sociedades de empréstimo entre pessoas" width="900">
+
+As SEPs são fintechs que aproximam quem quer emprestar de quem precisa do dinheiro.
+
+<!-- outras:emprestimo-entre-pessoas -->
+Também fazem parte, com a logo em outra seção: PicPay.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| Cap Rate | `cap-rate` | [svg](./logos/emprestimo-entre-pessoas/cap-rate.svg) · [png](./logos/emprestimo-entre-pessoas/cap-rate.png) (para fundo escuro) |
+| Emcash | `emcash` | [png](./logos/emprestimo-entre-pessoas/emcash.png) |
+| Fido | `fido` | [png](./logos/emprestimo-entre-pessoas/fido.png) (baixa resolução) |
+| Inco | `inco` | [png](./logos/emprestimo-entre-pessoas/inco.png) (para fundo escuro) |
+| Mova | `mova` | [svg](./logos/emprestimo-entre-pessoas/mova.svg) · [png](./logos/emprestimo-entre-pessoas/mova.png) |
+| Nexoos | `nexoos` | [png](./logos/emprestimo-entre-pessoas/nexoos.png) |
+| Peak Invest | `peak-invest` | [png](./logos/emprestimo-entre-pessoas/peak-invest.png) (para fundo escuro) |
+| UP.P | `upp` | [png](./logos/emprestimo-entre-pessoas/upp.png) (para fundo escuro) |
 
 </details>
 
@@ -751,7 +1300,7 @@ As logos de bancos, as de Adyen, Cielo, Getnet, InfinitePay, Mercado Pago, PagBa
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
-JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As outras adquirentes e as logos de subadquirentes, carteiras digitais, criptomoedas e recargas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
+JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As outras adquirentes e as logos de subadquirentes, carteiras digitais, criptomoedas e recargas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As de instituições de pagamento, crédito direto, financeiras, cooperativas, microcrédito e empréstimo entre pessoas vêm dos sites das próprias instituições e, em algumas cooperativas, da página de associadas da [FNCC](https://fncc.com.br/associadas/). A lista das instituições é a do [Banco Central](https://www.bcb.gov.br/). As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 
