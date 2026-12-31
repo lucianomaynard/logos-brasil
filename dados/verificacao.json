@@ -449,5 +449,7 @@
   "adquirentes/vero": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.sejavero.com.br/", "alteracao": "Incluída. Logo do site da marca."},
   "adquirentes/worldpay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.worldpay.com/pt-BR", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site mostra a frase \"is now Global Payments\" junto da marca. Ela pode sair de uso."},
   "adquirentes/pinfinance": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pin.finance/", "alteracao": "Logo nova no pacote, com os códigos do Pinbank, nome anterior da empresa."},
-  "adquirentes/pinfinance-fundo-escuro": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pin.finance/", "alteracao": "Incluída. Versão clara, usada no topo do site."}
+  "adquirentes/pinfinance-fundo-escuro": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pin.finance/", "alteracao": "Incluída. Versão clara, usada no topo do site."},
+  "adquirentes/bolt": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://bolt.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/own": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://own.financial/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site só publica a logo em PNG. Falta o SVG."}
 }
