@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { ALIASES, AMPLIACAO_MAXIMA, AREA, LADO, RAIZ, abrirSvg, abs, areaVisivel, catalogo, desenhar, lerJson, montarSvg, paraSharp, pixels } from './comum.mjs';
+import { AMPLIACAO_MAXIMA, AREA, LADO, RAIZ, abrirSvg, abs, areaVisivel, catalogo, copias, desenhar, lerJson, montarSvg, paraSharp, pixels } from './comum.mjs';
 
 const RESOLUCAO = 1200;
 const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('-'));
@@ -159,7 +159,10 @@ const fila = [...lista];
 await Promise.all(Array.from({ length: 6 }, async () => {
   for (let e; (e = fila.shift()); ) await processar(e).catch((x) => falhas.push(`${e.categorias[0]}/${e.id}: ${x.message}`));
 }));
-for (const [antigo, atual] of Object.entries(ALIASES)) if (fs.existsSync(abs(atual))) fs.copyFileSync(abs(atual), abs(antigo));
+for (const [copia, origem] of Object.entries(copias())) if (fs.existsSync(abs(origem))) {
+  fs.mkdirSync(path.dirname(abs(copia)), { recursive: true });
+  fs.copyFileSync(abs(origem), abs(copia));
+}
 
 relatorio.sort((a, b) => a.logo.localeCompare(b.logo));
 if (!pedidos.length) fs.writeFileSync(path.join(RAIZ, 'dados/padronizacao.json'), '[\n' + relatorio.map((l) => '  ' + JSON.stringify(l)).join(',\n') + '\n]\n');

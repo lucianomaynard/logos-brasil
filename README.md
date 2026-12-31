@@ -1,11 +1,11 @@
-<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
+<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
 
 <p align="center">
-  288 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  439 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
-  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, meios de pagamento e operadoras do Brasil" width="900">
+  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas e operadoras do Brasil" width="900">
 </p>
 
 <p align="center">
@@ -20,12 +20,17 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Subadquirentes](#subadquirentes) | 158 | [`logos/subadquirentes`](./logos/subadquirentes) |
+| [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
+| [Criptomoedas](#criptomoedas) | 5 | [`logos/cripto`](./logos/cripto) |
 | [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 220 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Outras 19 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
+Todas têm **PNG**, e 289 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+
+Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
 O [relatório de atualização](./LOGO_UPDATE_REPORT.md) mostra, marca por marca, a fonte consultada, a data e o que ainda falta confirmar.
 
@@ -402,6 +407,207 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
 
+## Subadquirentes
+
+<img src="./previa/subadquirentes.png" alt="Logos de subadquirentes" width="900">
+
+Aqui estão subadquirentes, gateways, plataformas de venda e empresas de parcelamento que processam pagamentos por meio de uma adquirente.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Marca | `id` | Arquivos |
+| --- | --- | --- |
+| AbexPay | `abexpay` | [png](./logos/subadquirentes/abexpay.png) |
+| Akirede | `akirede` | [png](./logos/subadquirentes/akirede.png) |
+| APOIA.se | `apoia-se` | [svg](./logos/subadquirentes/apoia-se.svg) · [png](./logos/subadquirentes/apoia-se.png) |
+| Appmax | `appmax` | [svg](./logos/subadquirentes/appmax.svg) · [png](./logos/subadquirentes/appmax.png) |
+| Asaas | `asaas` | [svg](./logos/subadquirentes/asaas.svg) · [png](./logos/subadquirentes/asaas.png) |
+| Assiny | `assiny` | [png](./logos/subadquirentes/assiny.png) |
+| Asteroide | `asteroide` | [png](./logos/subadquirentes/asteroide.png) (para fundo escuro) |
+| B23 Parcelamentos | `b23-parcelamentos` | [png](./logos/subadquirentes/b23-parcelamentos.png) |
+| Banco Pan | `banco-pan` | [svg](./logos/subadquirentes/banco-pan.svg) · [png](./logos/subadquirentes/banco-pan.png) |
+| Barte | `barte` | [svg](./logos/subadquirentes/barte.svg) · [png](./logos/subadquirentes/barte.png) |
+| Bee2Pay | `bee2pay` | [svg](./logos/subadquirentes/bee2pay.svg) · [png](./logos/subadquirentes/bee2pay.png) |
+| Beeteller | `beeteller` | [svg](./logos/subadquirentes/beeteller.svg) · [png](./logos/subadquirentes/beeteller.png) |
+| Belluno Pagamentos | `belluno` | [png](./logos/subadquirentes/belluno.png) (para fundo escuro) |
+| Bemfácil | `bemfacil` | [png](./logos/subadquirentes/bemfacil.png) |
+| Bemobi | `bemobi` | [png](./logos/subadquirentes/bemobi.png) |
+| BigPag | `bigpag` | [png](./logos/subadquirentes/bigpag.png) |
+| Blu | `blu` | [svg](./logos/subadquirentes/blu.svg) · [png](./logos/subadquirentes/blu.png) |
+| Brasil Cash | `brasil-cash` | [png](./logos/subadquirentes/brasil-cash.png) |
+| BS2 Payments (antiga Adiq) | `bs2-payments` | [png](./logos/subadquirentes/bs2-payments.png) |
+| BTG Pactual | `btg-pactual` | [svg](./logos/subadquirentes/btg-pactual.svg) · [png](./logos/subadquirentes/btg-pactual.png) |
+| Cakto | `cakto` | [svg](./logos/subadquirentes/cakto.svg) · [png](./logos/subadquirentes/cakto.png) |
+| Capim | `capim` | [svg](./logos/subadquirentes/capim.svg) · [png](./logos/subadquirentes/capim.png) |
+| Cappta | `cappta` | [png](./logos/subadquirentes/cappta.png) |
+| Car10 | `car10` | [png](./logos/subadquirentes/car10.png) (baixa resolução) |
+| Cartpanda | `cartpanda` | [svg](./logos/subadquirentes/cartpanda.svg) · [png](./logos/subadquirentes/cartpanda.png) |
+| Cartwave | `cartwave` | [png](./logos/subadquirentes/cartwave.png) |
+| Casa do Crédito | `casa-do-credito` | [png](./logos/subadquirentes/casa-do-credito.png) |
+| CDX Auto | `cdx-auto` | [png](./logos/subadquirentes/cdx-auto.png) |
+| Celcoin | `celcoin` | [svg](./logos/subadquirentes/celcoin.svg) · [png](./logos/subadquirentes/celcoin.png) |
+| Center Pag | `center-pag` | [svg](./logos/subadquirentes/center-pag.svg) · [png](./logos/subadquirentes/center-pag.png) |
+| Codepay | `codepay` | [svg](./logos/subadquirentes/codepay.svg) · [png](./logos/subadquirentes/codepay.png) |
+| ComproPay | `compropay` | [svg](./logos/subadquirentes/compropay.svg) · [png](./logos/subadquirentes/compropay.png) |
+| Contabilizei | `contabilizei` | [svg](./logos/subadquirentes/contabilizei.svg) · [png](./logos/subadquirentes/contabilizei.png) |
+| Credpag | `credpag` | [png](./logos/subadquirentes/credpag.png) |
+| Cronos | `cronos` | [svg](./logos/subadquirentes/cronos.svg) · [png](./logos/subadquirentes/cronos.png) |
+| DeltaPag | `deltapag` | [png](./logos/subadquirentes/deltapag.png) |
+| Divibank | `divibank` | [png](./logos/subadquirentes/divibank.png) (para fundo escuro) |
+| dLocal | `dlocal` | [svg](./logos/subadquirentes/dlocal.svg) · [png](./logos/subadquirentes/dlocal.png) |
+| DM (DMCard) | `dm` | [svg](./logos/subadquirentes/dm.svg) · [png](./logos/subadquirentes/dm.png) |
+| DNA Pagamentos | `dna-pagamentos` | [png](./logos/subadquirentes/dna-pagamentos.png) (para fundo escuro) |
+| DOK Despachante | `dok` | [svg](./logos/subadquirentes/dok.svg) · [png](./logos/subadquirentes/dok.png) |
+| EBANX | `ebanx` | [svg](./logos/subadquirentes/ebanx.svg) · [png](./logos/subadquirentes/ebanx.png) |
+| EBW Bank | `ebw-bank` | [png](./logos/subadquirentes/ebw-bank.png) |
+| EDANPAY | `edanpay` | [png](./logos/subadquirentes/edanpay.png) (para fundo escuro) |
+| Efí | `efi` | [svg](./logos/subadquirentes/efi.svg) · [png](./logos/subadquirentes/efi.png) |
+| Europag | `europag` | [png](./logos/subadquirentes/europag.png) (para fundo escuro) |
+| EvoluServices | `evoluservices` | [png](./logos/subadquirentes/evoluservices.png) |
+| Fix Pay | `fix-pay` | [svg](./logos/subadquirentes/fix-pay.svg) · [png](./logos/subadquirentes/fix-pay.png) |
+| Flypay | `flypay` | [svg](./logos/subadquirentes/flypay.svg) · [png](./logos/subadquirentes/flypay.png) |
+| Frogway (Frogpay) | `frogway` | [png](./logos/subadquirentes/frogway.png) |
+| Geopagos | `geopagos` | [svg](./logos/subadquirentes/geopagos.svg) · [png](./logos/subadquirentes/geopagos.png) (para fundo escuro) |
+| Giro Pagamentos | `giro-pagamentos` | [png](./logos/subadquirentes/giro-pagamentos.png) |
+| Greenn Pay | `greenn` | [svg](./logos/subadquirentes/greenn.svg) · [png](./logos/subadquirentes/greenn.png) |
+| GregPay | `gregpay` | [png](./logos/subadquirentes/gregpay.png) (para fundo escuro) |
+| Gringo | `gringo` | [png](./logos/subadquirentes/gringo.png) |
+| HeroSpark | `herospark` | [svg](./logos/subadquirentes/herospark.svg) · [png](./logos/subadquirentes/herospark.png) |
+| Hotmart | `hotmart` | [svg](./logos/subadquirentes/hotmart.svg) · [png](./logos/subadquirentes/hotmart.png) |
+| Hubla | `hubla` | [png](./logos/subadquirentes/hubla.png) |
+| Hyperlocal | `hyperlocal` | [png](./logos/subadquirentes/hyperlocal.png) |
+| iPag | `ipag` | [png](./logos/subadquirentes/ipag.png) |
+| iugu | `iugu` | [svg](./logos/subadquirentes/iugu.svg) · [png](./logos/subadquirentes/iugu.png) |
+| KeyPay | `keypay` | [png](./logos/subadquirentes/keypay.png) (baixa resolução) |
+| Kiwify | `kiwify` | [svg](./logos/subadquirentes/kiwify.svg) · [png](./logos/subadquirentes/kiwify.png) |
+| Kredit Pagamentos | `kredit` | [png](./logos/subadquirentes/kredit.png) |
+| Lastlink | `lastlink` | [png](./logos/subadquirentes/lastlink.png) |
+| Lend4U (antiga Lendpay) | `lend4u` | [svg](./logos/subadquirentes/lend4u.svg) · [png](./logos/subadquirentes/lend4u.png) |
+| Lera Bank | `lera-bank` | [png](./logos/subadquirentes/lera-bank.png) (para fundo escuro) |
+| LigaSegura | `ligasegura` | [png](./logos/subadquirentes/ligasegura.png) |
+| Listo | `listo` | [svg](./logos/subadquirentes/listo.svg) · [png](./logos/subadquirentes/listo.png) |
+| LogPro | `logpro` | [png](./logos/subadquirentes/logpro.png) |
+| Lucree | `lucree` | [png](./logos/subadquirentes/lucree.png) |
+| LW Tecnologia | `lw-tecnologia` | [svg](./logos/subadquirentes/lw-tecnologia.svg) · [png](./logos/subadquirentes/lw-tecnologia.png) |
+| Lyra | `lyra` | [svg](./logos/subadquirentes/lyra.svg) · [png](./logos/subadquirentes/lyra.png) |
+| LyTex Pagamentos | `lytex` | [png](./logos/subadquirentes/lytex.png) |
+| MagaluPay | `magalupay` | [svg](./logos/subadquirentes/magalupay.svg) · [png](./logos/subadquirentes/magalupay.png) |
+| MaisTODOS | `maistodos` | [png](./logos/subadquirentes/maistodos.png) |
+| Malga | `malga` | [svg](./logos/subadquirentes/malga.svg) · [png](./logos/subadquirentes/malga.png) |
+| Maupi | `maupi` | [png](./logos/subadquirentes/maupi.png) |
+| Meep | `meep` | [svg](./logos/subadquirentes/meep.svg) · [png](./logos/subadquirentes/meep.png) |
+| Mercado Pago | `mercado-pago` | [svg](./logos/subadquirentes/mercado-pago.svg) · [png](./logos/subadquirentes/mercado-pago.png) |
+| Moka Pay | `moka-pay` | [png](./logos/subadquirentes/moka-pay.png) |
+| Monetizze | `monetizze` | [png](./logos/subadquirentes/monetizze.png) |
+| Montanari Tecnologia | `montanari` | [png](./logos/subadquirentes/montanari.png) |
+| Mooz | `mooz` | [svg](./logos/subadquirentes/mooz.svg) · [png](./logos/subadquirentes/mooz.png) |
+| Mr Pay | `mr-pay` | [svg](./logos/subadquirentes/mr-pay.svg) · [png](./logos/subadquirentes/mr-pay.png) |
+| Multicom | `multicom` | [png](./logos/subadquirentes/multicom.png) |
+| Mulvi Pay | `mulvi-pay` | [svg](./logos/subadquirentes/mulvi-pay.svg) · [png](./logos/subadquirentes/mulvi-pay.png) |
+| Muse | `muse` | [svg](./logos/subadquirentes/muse.svg) · [png](./logos/subadquirentes/muse.png) |
+| Nayax | `nayax` | [svg](./logos/subadquirentes/nayax.svg) · [png](./logos/subadquirentes/nayax.png) |
+| Neo Pay | `neo-pay` | [png](./logos/subadquirentes/neo-pay.png) |
+| NetCred | `netcred` | [png](./logos/subadquirentes/netcred.png) |
+| Nuvei | `nuvei` | [svg](./logos/subadquirentes/nuvei.svg) · [png](./logos/subadquirentes/nuvei.png) |
+| Nuvemshop | `nuvemshop` | [png](./logos/subadquirentes/nuvemshop.png) |
+| Nuvende | `nuvende` | [svg](./logos/subadquirentes/nuvende.svg) · [png](./logos/subadquirentes/nuvende.png) |
+| Online IPS | `online-ips` | [png](./logos/subadquirentes/online-ips.png) (para fundo escuro) |
+| Origam | `origam` | [svg](./logos/subadquirentes/origam.svg) · [png](./logos/subadquirentes/origam.png) |
+| Pagali | `pagali` | [svg](./logos/subadquirentes/pagali.svg) · [png](./logos/subadquirentes/pagali.png) |
+| Pagar.me | `pagar-me` | [svg](./logos/subadquirentes/pagar-me.svg) · [png](./logos/subadquirentes/pagar-me.png) |
+| Pagare | `pagare` | [png](./logos/subadquirentes/pagare.png) |
+| PagBank | `pagbank` | [svg](./logos/subadquirentes/pagbank.svg) · [png](./logos/subadquirentes/pagbank.png) |
+| PagBrasil | `pagbrasil` | [png](./logos/subadquirentes/pagbrasil.png) |
+| Pagmoda | `pagmoda` | [png](./logos/subadquirentes/pagmoda.png) |
+| PagPlan | `pagplan` | [svg](./logos/subadquirentes/pagplan.svg) · [png](./logos/subadquirentes/pagplan.png) |
+| PagPós | `pagpos` | [png](./logos/subadquirentes/pagpos.png) |
+| Pagsmile | `pagsmile` | [svg](./logos/subadquirentes/pagsmile.svg) · [png](./logos/subadquirentes/pagsmile.png) |
+| PagueVeloz | `pagueveloz` | [svg](./logos/subadquirentes/pagueveloz.svg) · [png](./logos/subadquirentes/pagueveloz.png) |
+| Parcela Express (PEX) | `parcela-express` | [png](./logos/subadquirentes/parcela-express.png) (para fundo escuro) |
+| Parcelamos Tudo | `parcelamos-tudo` | [svg](./logos/subadquirentes/parcelamos-tudo.svg) · [png](./logos/subadquirentes/parcelamos-tudo.png) |
+| Parcele Agora | `parcele-agora` | [png](./logos/subadquirentes/parcele-agora.png) |
+| Passou Ganhou | `passou-ganhou` | [svg](./logos/subadquirentes/passou-ganhou.svg) · [png](./logos/subadquirentes/passou-ganhou.png) |
+| PayGo | `paygo` | [png](./logos/subadquirentes/paygo.png) |
+| Paynet | `paynet` | [svg](./logos/subadquirentes/paynet.svg) · [png](./logos/subadquirentes/paynet.png) |
+| PayPal | `paypal` | [svg](./logos/subadquirentes/paypal.svg) · [png](./logos/subadquirentes/paypal.png) |
+| PAYPI | `paypi` | [svg](./logos/subadquirentes/paypi.svg) · [png](./logos/subadquirentes/paypi.png) |
+| Payt | `payt` | [svg](./logos/subadquirentes/payt.svg) · [png](./logos/subadquirentes/payt.png) |
+| Paytime | `paytime` | [svg](./logos/subadquirentes/paytime.svg) · [png](./logos/subadquirentes/paytime.png) |
+| PayUP | `payup` | [svg](./logos/subadquirentes/payup.svg) · [png](./logos/subadquirentes/payup.png) |
+| Perfect Pay | `perfect-pay` | [png](./logos/subadquirentes/perfect-pay.png) |
+| PicPay | `picpay` | [svg](./logos/subadquirentes/picpay.svg) · [png](./logos/subadquirentes/picpay.png) |
+| PinBank | `pinbank` | [png](./logos/subadquirentes/pinbank.png) (marca anterior, veja `pinfinance`) |
+| Pink Cash (antiga Pink Pay) | `pink-cash` | [png](./logos/subadquirentes/pink-cash.png) |
+| PinPag | `pinpag` | [svg](./logos/subadquirentes/pinpag.svg) · [png](./logos/subadquirentes/pinpag.png) |
+| PixPay | `pixpay` | [png](./logos/subadquirentes/pixpay.png) |
+| PJBank | `pjbank` | [svg](./logos/subadquirentes/pjbank.svg) · [png](./logos/subadquirentes/pjbank.png) (para fundo escuro) |
+| Pocket Pay | `pocket-pay` | [png](./logos/subadquirentes/pocket-pay.png) |
+| PowerPay | `powerpay` | [png](./logos/subadquirentes/powerpay.png) |
+| PPRO | `ppro` | [svg](./logos/subadquirentes/ppro.svg) · [png](./logos/subadquirentes/ppro.png) |
+| ProntoPaguei | `prontopaguei` | [svg](./logos/subadquirentes/prontopaguei.svg) · [png](./logos/subadquirentes/prontopaguei.png) |
+| Rapyd (antiga PayU) | `rapyd` | [png](./logos/subadquirentes/rapyd.png) |
+| RecargaPay | `recargapay` | [svg](./logos/subadquirentes/recargapay.svg) · [png](./logos/subadquirentes/recargapay.png) |
+| RecebeAqui | `recebeaqui` | [png](./logos/subadquirentes/recebeaqui.png) |
+| Rendimento Pay | `rendimento-pay` | [png](./logos/subadquirentes/rendimento-pay.png) |
+| RP3 Pay | `rp3-pay` | [svg](./logos/subadquirentes/rp3-pay.svg) · [png](./logos/subadquirentes/rp3-pay.png) |
+| Safe2Pay | `safe2pay` | [png](./logos/subadquirentes/safe2pay.png) |
+| Serveloja | `serveloja` | [svg](./logos/subadquirentes/serveloja.svg) · [png](./logos/subadquirentes/serveloja.png) |
+| Simpay | `simpay` | [png](./logos/subadquirentes/simpay.png) |
+| Sistematize | `sistematize` | [png](./logos/subadquirentes/sistematize.png) |
+| Smart Pagamentos | `smart-pagamentos` | [svg](./logos/subadquirentes/smart-pagamentos.svg) · [png](./logos/subadquirentes/smart-pagamentos.png) |
+| Solutions One | `solutions-one` | [png](./logos/subadquirentes/solutions-one.png) |
+| Sopague | `sopague` | [png](./logos/subadquirentes/sopague.png) |
+| Soulpay | `soulpay` | [svg](./logos/subadquirentes/soulpay.svg) · [png](./logos/subadquirentes/soulpay.png) |
+| Stark Bank | `stark-bank` | [png](./logos/subadquirentes/stark-bank.png) |
+| SumUp | `sumup` | [svg](./logos/subadquirentes/sumup.svg) · [png](./logos/subadquirentes/sumup.png) |
+| Ticket and Go | `ticket-and-go` | [svg](./logos/subadquirentes/ticket-and-go.svg) · [png](./logos/subadquirentes/ticket-and-go.png) |
+| Tuna | `tuna` | [svg](./logos/subadquirentes/tuna.svg) · [png](./logos/subadquirentes/tuna.png) (para fundo escuro) |
+| Up Vendas | `up-vendas` | [png](./logos/subadquirentes/up-vendas.png) |
+| UvviPague | `uvvipague` | [png](./logos/subadquirentes/uvvipague.png) |
+| Valorem | `valorem` | [png](./logos/subadquirentes/valorem.png) (para fundo escuro) |
+| Valori | `valori` | [png](./logos/subadquirentes/valori.png) |
+| Vindi (Yapay) | `vindi` | [svg](./logos/subadquirentes/vindi.svg) · [png](./logos/subadquirentes/vindi.png) |
+| WisePay | `wisepay` | [png](./logos/subadquirentes/wisepay.png) |
+| XPay (antiga 2M Payments) | `xpay` | [png](./logos/subadquirentes/xpay.png) |
+| Yever | `yever` | [svg](./logos/subadquirentes/yever.svg) · [png](./logos/subadquirentes/yever.png) |
+| YumePay | `yumepay` | [svg](./logos/subadquirentes/yumepay.svg) · [png](./logos/subadquirentes/yumepay.png) |
+| Zapay | `zapay` | [png](./logos/subadquirentes/zapay.png) |
+| Zig | `zig` | [png](./logos/subadquirentes/zig.png) (baixa resolução) |
+| Zignet | `zignet` | [png](./logos/subadquirentes/zignet.png) |
+| Zoop | `zoop` | [svg](./logos/subadquirentes/zoop.svg) · [png](./logos/subadquirentes/zoop.png) |
+
+</details>
+
+## Carteiras digitais
+
+<img src="./previa/carteiras-digitais.png" alt="Logos de carteiras digitais" width="900">
+
+| Marca | `id` | Arquivos |
+| --- | --- | --- |
+| 99Pay | `99pay` | [svg](./logos/carteiras-digitais/99pay.svg) · [png](./logos/carteiras-digitais/99pay.png) |
+| Airtm | `airtm` | [svg](./logos/carteiras-digitais/airtm.svg) · [png](./logos/carteiras-digitais/airtm.png) |
+| Alipay | `alipay` | [png](./logos/carteiras-digitais/alipay.png) |
+| Apple Pay | `apple-pay` | [svg](./logos/carteiras-digitais/apple-pay.svg) · [png](./logos/carteiras-digitais/apple-pay.png) |
+| AstroPay | `astropay` | [svg](./logos/carteiras-digitais/astropay.svg) · [png](./logos/carteiras-digitais/astropay.png) |
+| Casas Bahia Pay | `casas-bahia-pay` | [svg](./logos/carteiras-digitais/casas-bahia-pay.svg) · [png](./logos/carteiras-digitais/casas-bahia-pay.png) |
+| Google Pay | `google-pay` | [png](./logos/carteiras-digitais/google-pay.png) |
+| MagaluPay | `magalupay` | [svg](./logos/carteiras-digitais/magalupay.svg) · [png](./logos/carteiras-digitais/magalupay.png) |
+| Méliuz | `meliuz` | [svg](./logos/carteiras-digitais/meliuz.svg) · [png](./logos/carteiras-digitais/meliuz.png) |
+| Mercado Pago | `mercado-pago` | [svg](./logos/carteiras-digitais/mercado-pago.svg) · [png](./logos/carteiras-digitais/mercado-pago.png) |
+| Neteller | `neteller` | [png](./logos/carteiras-digitais/neteller.png) |
+| Nomad | `nomad` | [svg](./logos/carteiras-digitais/nomad.svg) · [png](./logos/carteiras-digitais/nomad.png) |
+| PagBank | `pagbank` | [svg](./logos/carteiras-digitais/pagbank.svg) · [png](./logos/carteiras-digitais/pagbank.png) |
+| PayPal | `paypal` | [svg](./logos/carteiras-digitais/paypal.svg) · [png](./logos/carteiras-digitais/paypal.png) |
+| PicPay | `picpay` | [svg](./logos/carteiras-digitais/picpay.svg) · [png](./logos/carteiras-digitais/picpay.png) |
+| RecargaPay | `recargapay` | [svg](./logos/carteiras-digitais/recargapay.svg) · [png](./logos/carteiras-digitais/recargapay.png) |
+| Revolut | `revolut` | [svg](./logos/carteiras-digitais/revolut.svg) · [png](./logos/carteiras-digitais/revolut.png) |
+| Samsung Pay | `samsung-pay` | [svg](./logos/carteiras-digitais/samsung-pay.svg) · [png](./logos/carteiras-digitais/samsung-pay.png) |
+| Shopee (Monee) | `shopee` | [svg](./logos/carteiras-digitais/shopee.svg) · [png](./logos/carteiras-digitais/shopee.png) |
+| Skrill | `skrill` | [png](./logos/carteiras-digitais/skrill.png) |
+| WeChat Pay (Weixin Pay) | `wechat-pay` | [svg](./logos/carteiras-digitais/wechat-pay.svg) · [png](./logos/carteiras-digitais/wechat-pay.png) |
+| Wise | `wise` | [svg](./logos/carteiras-digitais/wise.svg) · [png](./logos/carteiras-digitais/wise.png) |
+
 ## Meios de pagamento
 
 <img src="./previa/meios-de-pagamento.png" alt="Pix, Boleto, Apple Pay, Google Pay e Samsung Pay" width="750">
@@ -417,6 +623,20 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Samsung Pay | `samsung-pay` | [svg](./logos/meios-de-pagamento/samsung-pay.svg) · [png](./logos/meios-de-pagamento/samsung-pay.png) |
 
 O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf) indica como preferencial a versão com símbolo verde e texto cinza, que aqui é o `pix`. A versão com texto preto continua disponível como `pix-preto`.
+
+## Criptomoedas
+
+<img src="./previa/cripto.png" alt="Bitcoin, BRLA, BRZ, USDC e USDT" width="900">
+
+USDT e USDC acompanham o dólar. BRZ e BRLA acompanham o real.
+
+| Marca | `id` | Arquivos |
+| --- | --- | --- |
+| Bitcoin (BTC) | `bitcoin` | [svg](./logos/cripto/bitcoin.svg) · [png](./logos/cripto/bitcoin.png) |
+| BRLA (Avenia) | `brla` | [png](./logos/cripto/brla.png) |
+| BRZ (Transfero) | `brz` | [svg](./logos/cripto/brz.svg) · [png](./logos/cripto/brz.png) |
+| USDC (USD Coin) | `usdc` | [svg](./logos/cripto/usdc.svg) · [png](./logos/cripto/usdc.png) |
+| USDT (Tether) | `usdt` | [svg](./logos/cripto/usdt.svg) · [png](./logos/cripto/usdt.png) |
 
 ## Operadoras
 
@@ -436,7 +656,7 @@ O [manual do Banco Central](https://www.bcb.gov.br/content/estabilidadefinanceir
 ## Dicas
 
 - **Prefira fundo claro.** Apple Pay, Samsung Pay, Boleto, Elo e outras são escuras e somem em fundo escuro. Nesse caso, coloque a logo sobre um cartão branco.
-- **Algumas são só para fundo escuro.** São as marcadas com `"fundo_escuro": true`, como `ouze` e `algar-fundo-escuro`. O texto delas é branco.
+- **Algumas são só para fundo escuro.** São as marcadas com `"fundo_escuro": true`, como `ouze`, `algar-fundo-escuro` e `divibank`. O texto delas é branco.
 - **Marcas que mudaram de nome** continuam no pacote, com o campo `substituida_por` apontando para a atual. Exemplo: `greencard` aponta para `green-beneficios`.
 - **Não mude cores nem distorça as logos.** Cada marca tem o próprio manual de uso.
 - **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`.
@@ -459,7 +679,7 @@ Os arquivos de `logos/` são gerados. Para mudar uma logo, mexa sempre no origin
 **Adicionar uma logo**
 
 1. Coloque o arquivo em `fontes/<categoria>/<id>.svg`, ou `.png` se não houver SVG. O `id` usa minúsculas, sem acentos e com hífens.
-2. Inclua a entrada em `dados/logos.json`.
+2. Inclua a entrada em `dados/logos.json`. O arquivo fica na pasta da primeira categoria da lista. Se `subadquirentes` ou `carteiras-digitais` vier depois, a cópia nessa pasta é criada sozinha.
 3. Registre a fonte oficial, a data e o status em `dados/verificacao.json`.
 4. Se o arquivo tiver fundo branco que não faz parte da marca, inclua o `id` em `fontes/opcoes.json`.
 5. Rode `npm run tudo`.
@@ -482,7 +702,7 @@ As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e 
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
-JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
+JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As logos de subadquirentes, carteiras digitais e criptomoedas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 

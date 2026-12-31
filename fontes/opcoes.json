@@ -149,5 +149,29 @@
   },
   "vr": {
     "remover_fundo_branco": "png"
+  },
+  "deltapag": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "multicom": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "paygo": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "rapyd": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "simpay": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "zig": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   }
 }

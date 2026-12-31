@@ -2,7 +2,7 @@
   "name": "logos-brasil",
   "version": "2.0.0",
   "private": true,
-  "description": "Logos de bancos, bandeiras, vouchers, adquirentes, meios de pagamento e operadoras do Brasil",
+  "description": "Logos de bancos, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas e operadoras do Brasil",
   "license": "MIT",
   "type": "module",
   "engines": { "node": ">=18.17" },

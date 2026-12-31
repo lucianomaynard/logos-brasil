@@ -1,17 +1,16 @@
 // Gera previa/index.html: todas as logos em cards iguais, com fundo claro e escuro.
 import fs from 'node:fs';
-import { AREA, LADO, abs, catalogo } from './comum.mjs';
+import { AREA, LADO, TITULOS, abs, catalogo, daCategoria } from './comum.mjs';
 
-const NOMES = { bancos: 'Bancos e instituições', bandeiras: 'Bandeiras de cartão', vouchers: 'Vouchers e benefícios', adquirentes: 'Adquirentes', 'meios-de-pagamento': 'Meios de pagamento', operadoras: 'Operadoras' };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const cat = catalogo();
 const card = (e) => {
   const selos = [e.svg ? 'SVG' : 'só PNG', e.vetorizado && 'vetorizada', e.baixa_resolucao && 'baixa resolução', e.fundo_escuro && 'fundo escuro', e.substituida_por && 'marca anterior'].filter(Boolean);
   return `<li class="card" data-busca="${esc(`${e.nome} ${e.id}`.toLowerCase())}" data-svg="${e.svg ? `../${e.svg}` : ''}" data-png="../${e.png}"><div class="logo"><img src="../${e.svg ?? e.png}" alt="${esc(e.nome)}" width="128" height="128" loading="lazy"></div><b>${esc(e.nome)}</b><code>${e.id}</code><small>${selos.join(' · ')}</small></li>`;
 };
-const secoes = Object.keys(NOMES).map((c) => {
-  const l = cat.filter((e) => e.categorias[0] === c);
-  return `<section id="${c}"><h2>${NOMES[c]} <span>${l.length}</span></h2><ul>${l.map(card).join('')}</ul></section>`;
+const secoes = Object.keys(TITULOS).map((c) => {
+  const l = daCategoria(cat, c);
+  return `<section id="${c}"><h2>${TITULOS[c]} <span>${l.length}</span></h2><ul>${l.map(card).join('')}</ul></section>`;
 }).join('\n');
 
 const html = `<!doctype html>
