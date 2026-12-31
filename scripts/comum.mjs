@@ -30,7 +30,7 @@ export const TITULOS = {
 
 // O arquivo mora na pasta da primeira categoria. Nestas categorias, a logo que mora em outra pasta
 // também ganha uma cópia, para a pasta ficar completa. Ex.: logos/carteiras-digitais/picpay.svg.
-export const COM_COPIA = ['subadquirentes', 'carteiras-digitais'];
+export const COM_COPIA = ['adquirentes', 'subadquirentes', 'carteiras-digitais'];
 export function daCategoria(cat, c) {
   if (!COM_COPIA.includes(c)) return cat.filter((e) => e.categorias[0] === c);
   return cat.filter((e) => e.categorias.includes(c)).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
@@ -53,6 +53,9 @@ export const ALIASES = {
   'logos/bancos/pinfinance.svg': 'logos/adquirentes/pinfinance.svg',
   'logos/bancos/pinfinance.png': 'logos/adquirentes/pinfinance.png',
   'logos/subadquirentes/pinbank.png': 'logos/bancos/pinbank.png',
+  'logos/subadquirentes/rendimento-pay.png': 'logos/adquirentes/rendimento-pay.png',
+  'logos/subadquirentes/listo.svg': 'logos/bancos/listo.svg',
+  'logos/subadquirentes/listo.png': 'logos/bancos/listo.png',
 };
 
 /** Todas as cópias geradas: { cópia: arquivo de origem }. */

@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
 
 <p align="center">
-  459 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  460 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 142 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 30 | [`logos/adquirentes`](./logos/adquirentes) |
-| [Subadquirentes](#subadquirentes) | 158 | [`logos/subadquirentes`](./logos/subadquirentes) |
+| [Adquirentes](#adquirentes) | 35 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Subadquirentes](#subadquirentes) | 156 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Criptomoedas](#criptomoedas) | 5 | [`logos/cripto`](./logos/cripto) |
@@ -28,7 +28,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 303 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 304 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -401,11 +401,13 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Bolt | `bolt` | — | [svg](./logos/adquirentes/bolt.svg) · [png](./logos/adquirentes/bolt.png) |
 | Checkout.com | `checkout-com` | — | [svg](./logos/adquirentes/checkout-com.svg) · [png](./logos/adquirentes/checkout-com.png) |
 | Cielo | `cielo` | 362 | [svg](./logos/adquirentes/cielo.svg) · [png](./logos/adquirentes/cielo.png) |
+| Dock | `dock` | 301 | [svg](./logos/adquirentes/dock.svg) · [png](./logos/adquirentes/dock.png) |
 | Elavon | `elavon` | — | [svg](./logos/adquirentes/elavon.svg) · [png](./logos/adquirentes/elavon.png) |
 | Getnet | `getnet` | 703 | [svg](./logos/adquirentes/getnet.svg) · [png](./logos/adquirentes/getnet.png) |
 | Global Payments | `global-payments` | — | [svg](./logos/adquirentes/global-payments.svg) · [png](./logos/adquirentes/global-payments.png) |
 | InfinitePay | `infinitepay` | 542 | [svg](./logos/adquirentes/infinitepay.svg) · [png](./logos/adquirentes/infinitepay.png) |
 | Inter Pag (antiga Granito) | `inter-pag` | — | [png](./logos/adquirentes/inter-pag.png) |
+| Listo | `listo` | 397 | [svg](./logos/adquirentes/listo.svg) · [png](./logos/adquirentes/listo.png) |
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
 | Mulvi Pay (Banese) | `mulvi` | — | [svg](./logos/adquirentes/mulvi.svg) · [png](./logos/adquirentes/mulvi.png) |
 | OWN Financial | `own` | — | [png](./logos/adquirentes/own.png) |
@@ -415,12 +417,15 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Pinfinance (fundo escuro) | `pinfinance-fundo-escuro` | — | [svg](./logos/adquirentes/pinfinance-fundo-escuro.svg) · [png](./logos/adquirentes/pinfinance-fundo-escuro.png) (para fundo escuro) |
 | Planet | `planet` | — | [svg](./logos/adquirentes/planet.svg) · [png](./logos/adquirentes/planet.png) |
 | Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
+| Redeflex | `redeflex` | — | [svg](./logos/adquirentes/redeflex.svg) · [png](./logos/adquirentes/redeflex.png) |
+| Rendimento Pay | `rendimento-pay` | — | [png](./logos/adquirentes/rendimento-pay.png) |
 | SafraPay | `safrapay` | — | [svg](./logos/adquirentes/safrapay.svg) · [png](./logos/adquirentes/safrapay.png) |
 | Saque e Pague | `saque-e-pague` | — | [png](./logos/adquirentes/saque-e-pague.png) |
 | Sipag (Sicoob) | `sipag` | — | [png](./logos/adquirentes/sipag.png) |
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | Stripe | `stripe` | — | [svg](./logos/adquirentes/stripe.svg) · [png](./logos/adquirentes/stripe.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
+| Tribanco | `tribanco` | 634 | [svg](./logos/adquirentes/tribanco.svg) · [png](./logos/adquirentes/tribanco.png) |
 | Unlimit | `unlimit` | — | [svg](./logos/adquirentes/unlimit.svg) · [png](./logos/adquirentes/unlimit.png) |
 | Vero (Banrisul) | `vero` | — | [svg](./logos/adquirentes/vero.svg) · [png](./logos/adquirentes/vero.png) |
 | Worldpay | `worldpay` | — | [svg](./logos/adquirentes/worldpay.svg) · [png](./logos/adquirentes/worldpay.png) |
@@ -504,7 +509,6 @@ Aqui estão subadquirentes, gateways, plataformas de venda e empresas de parcela
 | Lend4U (antiga Lendpay) | `lend4u` | [svg](./logos/subadquirentes/lend4u.svg) · [png](./logos/subadquirentes/lend4u.png) |
 | Lera Bank | `lera-bank` | [png](./logos/subadquirentes/lera-bank.png) (para fundo escuro) |
 | LigaSegura | `ligasegura` | [png](./logos/subadquirentes/ligasegura.png) |
-| Listo | `listo` | [svg](./logos/subadquirentes/listo.svg) · [png](./logos/subadquirentes/listo.png) |
 | LogPro | `logpro` | [png](./logos/subadquirentes/logpro.png) |
 | Lucree | `lucree` | [png](./logos/subadquirentes/lucree.png) |
 | LW Tecnologia | `lw-tecnologia` | [svg](./logos/subadquirentes/lw-tecnologia.svg) · [png](./logos/subadquirentes/lw-tecnologia.png) |
@@ -566,7 +570,6 @@ Aqui estão subadquirentes, gateways, plataformas de venda e empresas de parcela
 | Rapyd (antiga PayU) | `rapyd` | [png](./logos/subadquirentes/rapyd.png) |
 | RecargaPay | `recargapay` | [svg](./logos/subadquirentes/recargapay.svg) · [png](./logos/subadquirentes/recargapay.png) |
 | RecebeAqui | `recebeaqui` | [png](./logos/subadquirentes/recebeaqui.png) |
-| Rendimento Pay | `rendimento-pay` | [png](./logos/subadquirentes/rendimento-pay.png) |
 | RP3 Pay | `rp3-pay` | [svg](./logos/subadquirentes/rp3-pay.svg) · [png](./logos/subadquirentes/rp3-pay.png) |
 | Safe2Pay | `safe2pay` | [png](./logos/subadquirentes/safe2pay.png) |
 | Serveloja | `serveloja` | [svg](./logos/subadquirentes/serveloja.svg) · [png](./logos/subadquirentes/serveloja.png) |
@@ -677,7 +680,7 @@ USDT e USDC acompanham o dólar. BRZ e BRLA acompanham o real.
 - **Algumas são só para fundo escuro.** São as marcadas com `"fundo_escuro": true`, como `ouze`, `algar-fundo-escuro` e `divibank`. O texto delas é branco.
 - **Marcas que mudaram de nome** continuam no pacote, com o campo `substituida_por` apontando para a atual. Exemplo: `greencard` aponta para `green-beneficios`.
 - **Não mude cores nem distorça as logos.** Cada marca tem o próprio manual de uso.
-- **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`. A Serveloja mudou de `logos/adquirentes/` para `logos/subadquirentes/`, e a Pinfinance, de `logos/bancos/` para `logos/adquirentes/`. Os endereços anteriores também funcionam.
+- **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`. A Serveloja mudou de `logos/adquirentes/` para `logos/subadquirentes/`, a Pinfinance, de `logos/bancos/` para `logos/adquirentes/`, e a Rendimento Pay, de `logos/subadquirentes/` para `logos/adquirentes/`. Os endereços anteriores também funcionam.
 
 ## Como manter o pacote
 
@@ -697,7 +700,7 @@ Os arquivos de `logos/` são gerados. Para mudar uma logo, mexa sempre no origin
 **Adicionar uma logo**
 
 1. Coloque o arquivo em `fontes/<categoria>/<id>.svg`, ou `.png` se não houver SVG. O `id` usa minúsculas, sem acentos e com hífens.
-2. Inclua a entrada em `dados/logos.json`. O arquivo fica na pasta da primeira categoria da lista. Se `subadquirentes` ou `carteiras-digitais` vier depois, a cópia nessa pasta é criada sozinha.
+2. Inclua a entrada em `dados/logos.json`. O arquivo fica na pasta da primeira categoria da lista. Se `adquirentes`, `subadquirentes` ou `carteiras-digitais` vier depois, a cópia nessa pasta é criada sozinha.
 3. Registre a fonte oficial, a data e o status em `dados/verificacao.json`.
 4. Se o arquivo tiver fundo branco que não faz parte da marca, inclua o `id` em `fontes/opcoes.json`.
 5. Rode `npm run tudo`.

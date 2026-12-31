@@ -399,7 +399,7 @@
   "subadquirentes/prontopaguei": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://prontopaguei.com/", "alteracao": "Incluída. Logo do site da marca."},
   "subadquirentes/rapyd": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.rapyd.net/pt-br/", "alteracao": "Incluída. Logo do site da marca. O endereço da PayU leva para ela."},
   "subadquirentes/recebeaqui": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.recebeaqui.com/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site mostra a edição de 10 anos. Falta a versão sem o selo."},
-  "subadquirentes/rendimento-pay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.rendimentopay.com.br/", "alteracao": "Incluída. Símbolo usado no site da marca."},
+  "adquirentes/rendimento-pay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.rendimentopay.com.br/", "alteracao": "Incluída. Símbolo usado no site da marca."},
   "subadquirentes/rp3-pay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.rp3pay.com.br/", "alteracao": "Incluída. Símbolo usado no site da marca."},
   "subadquirentes/safe2pay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://lp.safe2pay.com.br/", "alteracao": "Incluída. Símbolo usado no site da marca."},
   "subadquirentes/simpay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://apps.apple.com/br/app/simpay-conta-digital-e-pix/id6806263181", "alteracao": "Incluída. Ícone do aplicativo oficial na App Store."},
@@ -457,5 +457,6 @@
   "adquirentes/mulvi": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.mulvipay.com.br/", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Elo."},
   "adquirentes/planet": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.weareplanet.com/", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026. A razão social é Planet Payment do Brasil."},
   "adquirentes/saque-e-pague": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.saqueepague.com.br/", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026.", "pendencia": "Falta a logo em SVG."},
-  "adquirentes/stripe": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://stripe.com/br", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026."}
+  "adquirentes/stripe": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://stripe.com/br", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026."},
+  "adquirentes/redeflex": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.redeflex.com.br/", "alteracao": "Incluída. Logo do site da marca. O site informa que ela atua como adquirente desde 2025."}
 }
