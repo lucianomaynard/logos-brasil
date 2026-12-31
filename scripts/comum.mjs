@@ -50,6 +50,9 @@ export const ALIASES = {
   'logos/adquirentes/serveloja.png': 'logos/subadquirentes/serveloja.png',
   'logos/adquirentes/serveloja-simbolo.svg': 'logos/subadquirentes/serveloja-simbolo.svg',
   'logos/adquirentes/serveloja-simbolo.png': 'logos/subadquirentes/serveloja-simbolo.png',
+  'logos/bancos/pinfinance.svg': 'logos/adquirentes/pinfinance.svg',
+  'logos/bancos/pinfinance.png': 'logos/adquirentes/pinfinance.png',
+  'logos/subadquirentes/pinbank.png': 'logos/bancos/pinbank.png',
 };
 
 /** Todas as cópias geradas: { cópia: arquivo de origem }. */

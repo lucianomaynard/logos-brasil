@@ -100,9 +100,8 @@
   "bancos/parati": {"status": "PADRONIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://parati-cfi.com.br", "pendencia": "Marca anterior, mantida para não quebrar links. A atual é meutudo."},
   "bancos/pefisa": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://storage.googleapis.com/pnb-openbank-pefisa-prd/LOGO_PEFISA_Prancheta.svg"},
   "bancos/picpay": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://picpay.s3.sa-east-1.amazonaws.com/openbanking/picpay-logo-icon-pf.svg"},
-  "bancos/pinbank": {"status": "PADRONIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.pinbank.com.br", "pendencia": "A empresa ainda se chama Pinbank, mas o site usa a marca Pinfinance."},
+  "bancos/pinbank": {"status": "PADRONIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.pinbank.com.br", "pendencia": "Marca anterior, mantida para não quebrar links. O site leva para pin.finance, e a atual é pinfinance."},
   "bancos/pine": {"status": "PENDENTE DE VERIFICAÇÃO", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.pine.com", "pendencia": "O arquivo vem de um servidor sem ligação clara com o banco, e o site não abriu."},
-  "bancos/pinfinance": {"status": "ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://pin.finance/images/brand/pinfinance-wordmark-graphite.svg", "alteracao": "Logo nova no pacote. É a marca usada hoje no site do Pinbank."},
   "bancos/planner": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.planner.com.br/wp-content/uploads/2021/05/Planner_Azul_Icon.png"},
   "bancos/qi-tech": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://storage.googleapis.com/qitech-website-documents/qi_logo_blue.svg"},
   "bancos/qqpag": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://api.queroquero.com.br/webapps/assets/assets/logo/icone_QQPag.svg"},
@@ -448,5 +447,7 @@
   "adquirentes/sipag": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://apps.apple.com/br/app/sipag/id1273350234", "alteracao": "Incluída. Ícone do aplicativo oficial na App Store.", "pendencia": "Falta a logo com o nome, em SVG."},
   "adquirentes/unlimit": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.unlimit.com/pt-br/", "alteracao": "Incluída. Logo do site da marca."},
   "adquirentes/vero": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.sejavero.com.br/", "alteracao": "Incluída. Logo do site da marca."},
-  "adquirentes/worldpay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.worldpay.com/pt-BR", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site mostra a frase \"is now Global Payments\" junto da marca. Ela pode sair de uso."}
+  "adquirentes/worldpay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.worldpay.com/pt-BR", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site mostra a frase \"is now Global Payments\" junto da marca. Ela pode sair de uso."},
+  "adquirentes/pinfinance": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pin.finance/", "alteracao": "Logo nova no pacote, com os códigos do Pinbank, nome anterior da empresa."},
+  "adquirentes/pinfinance-fundo-escuro": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pin.finance/", "alteracao": "Incluída. Versão clara, usada no topo do site."}
 }
