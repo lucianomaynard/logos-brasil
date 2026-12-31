@@ -37,7 +37,7 @@ export function daCategoria(cat, c) {
 }
 export const naPasta = (p, c) => `logos/${c}/${path.posix.basename(p)}`;
 
-// Endereços da primeira versão do repositório, mantidos como cópias.
+// Endereços que mudaram de lugar, mantidos como cópias para não quebrar quem já usa.
 export const ALIASES = {
   'logos/algar.svg': 'logos/operadoras/algar.svg',
   'logos/claro.svg': 'logos/operadoras/claro.svg',
@@ -46,6 +46,10 @@ export const ALIASES = {
   'logos/sercomtel.svg': 'logos/operadoras/sercomtel.svg',
   'logos/tim.svg': 'logos/operadoras/tim.svg',
   'logos/vivo.svg': 'logos/operadoras/vivo.svg',
+  'logos/adquirentes/serveloja.svg': 'logos/subadquirentes/serveloja.svg',
+  'logos/adquirentes/serveloja.png': 'logos/subadquirentes/serveloja.png',
+  'logos/adquirentes/serveloja-simbolo.svg': 'logos/subadquirentes/serveloja-simbolo.svg',
+  'logos/adquirentes/serveloja-simbolo.png': 'logos/subadquirentes/serveloja-simbolo.png',
 };
 
 /** Todas as cópias geradas: { cópia: arquivo de origem }. */

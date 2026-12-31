@@ -19,8 +19,8 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 143 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
-| [Subadquirentes](#subadquirentes) | 158 | [`logos/subadquirentes`](./logos/subadquirentes) |
+| [Adquirentes](#adquirentes) | 9 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Subadquirentes](#subadquirentes) | 159 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Criptomoedas](#criptomoedas) | 5 | [`logos/cripto`](./logos/cripto) |
@@ -402,8 +402,6 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
 | Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
-| Serveloja | `serveloja` | — | [svg](./logos/adquirentes/serveloja.svg) · [png](./logos/adquirentes/serveloja.png) |
-| Serveloja (símbolo) | `serveloja-simbolo` | — | [svg](./logos/adquirentes/serveloja-simbolo.svg) · [png](./logos/adquirentes/serveloja-simbolo.png) |
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
 
@@ -553,6 +551,7 @@ Aqui estão subadquirentes, gateways, plataformas de venda e empresas de parcela
 | RP3 Pay | `rp3-pay` | [svg](./logos/subadquirentes/rp3-pay.svg) · [png](./logos/subadquirentes/rp3-pay.png) |
 | Safe2Pay | `safe2pay` | [png](./logos/subadquirentes/safe2pay.png) |
 | Serveloja | `serveloja` | [svg](./logos/subadquirentes/serveloja.svg) · [png](./logos/subadquirentes/serveloja.png) |
+| Serveloja (símbolo) | `serveloja-simbolo` | [svg](./logos/subadquirentes/serveloja-simbolo.svg) · [png](./logos/subadquirentes/serveloja-simbolo.png) |
 | Simpay | `simpay` | [png](./logos/subadquirentes/simpay.png) |
 | Sistematize | `sistematize` | [png](./logos/subadquirentes/sistematize.png) |
 | Smart Pagamentos | `smart-pagamentos` | [svg](./logos/subadquirentes/smart-pagamentos.svg) · [png](./logos/subadquirentes/smart-pagamentos.png) |
@@ -659,7 +658,7 @@ USDT e USDC acompanham o dólar. BRZ e BRLA acompanham o real.
 - **Algumas são só para fundo escuro.** São as marcadas com `"fundo_escuro": true`, como `ouze`, `algar-fundo-escuro` e `divibank`. O texto delas é branco.
 - **Marcas que mudaram de nome** continuam no pacote, com o campo `substituida_por` apontando para a atual. Exemplo: `greencard` aponta para `green-beneficios`.
 - **Não mude cores nem distorça as logos.** Cada marca tem o próprio manual de uso.
-- **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`.
+- **Links da primeira versão:** `logos/vivo.svg`, `logos/claro.svg` e os outros endereços antigos das operadoras continuam no repositório. Em projetos novos, use `logos/operadoras/`. A Serveloja mudou de `logos/adquirentes/` para `logos/subadquirentes/`, e os dois endereços funcionam.
 
 ## Como manter o pacote
 
@@ -698,7 +697,7 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos e adquirentes (exceto Rede e Serveloja) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
+As logos de bancos e adquirentes (exceto Rede) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
