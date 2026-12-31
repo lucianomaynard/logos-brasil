@@ -1,8 +1,7 @@
 // Atualiza LOGO_UPDATE_REPORT.md e as tabelas do README.md a partir da pasta dados/.
 import fs from 'node:fs';
-import { abs, catalogo, lerJson } from './comum.mjs';
+import { TITULOS, abs, catalogo, lerJson, daCategoria, naPasta } from './comum.mjs';
 
-const TITULOS = { bancos: 'Bancos e instituições', bandeiras: 'Bandeiras de cartão', vouchers: 'Vouchers e benefícios', adquirentes: 'Adquirentes', 'meios-de-pagamento': 'Meios de pagamento', operadoras: 'Operadoras' };
 const SITUACOES = {
   ATUALIZADA: 'A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela.',
   'JÁ ESTAVA ATUALIZADA': 'A arte confere com um canal da própria marca. Só mudou o enquadramento.',
@@ -48,11 +47,11 @@ fs.writeFileSync(abs('LOGO_UPDATE_REPORT.md'), `${intro}\n\n${linhas.join('\n\n'
 
 let md = fs.readFileSync(abs('README.md'), 'utf8');
 for (const [c, titulo] of Object.entries(TITULOS)) {
-  const l = cat.filter((e) => e.categorias[0] === c);
+  const l = daCategoria(cat, c);
   const codigo = c === 'bancos' || c === 'adquirentes';
   const tab = l.map((e) => {
     const obs = [e.baixa_resolucao && 'baixa resolução', e.fundo_escuro && 'para fundo escuro', e.substituida_por && `marca anterior, veja \`${e.substituida_por}\``].filter(Boolean).join('; ');
-    return `| ${cel(e.nome)} | \`${e.id}\` | ${codigo ? `${e.compe?.join(', ') || '—'} | ` : ''}${[e.svg, e.png].filter(Boolean).map(link).join(' · ')}${obs ? ` (${obs})` : ''} |`;
+    return `| ${cel(e.nome)} | \`${e.id}\` | ${codigo ? `${e.compe?.join(', ') || '—'} | ` : ''}${[e.svg, e.png].filter(Boolean).map((p) => link(naPasta(p, c))).join(' · ')}${obs ? ` (${obs})` : ''} |`;
   });
   const i = md.indexOf(`\n## ${titulo}\n`), t = md.indexOf('\n| ---', i), a = md.indexOf('\n', t + 1) + 1;
   let b = a;

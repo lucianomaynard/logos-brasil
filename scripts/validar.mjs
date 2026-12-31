@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { ALIASES, AREA, LADO, RAIZ, abrirSvg, abs, areaVisivel, catalogo, desenhar, lerJson, pixels } from './comum.mjs';
+import { AREA, LADO, RAIZ, TITULOS, abrirSvg, abs, areaVisivel, catalogo, copias, desenhar, lerJson, pixels } from './comum.mjs';
 
 const erros = [];
 const feitos = {};
@@ -11,7 +11,8 @@ const cat = catalogo();
 const ver = lerJson('dados/verificacao.json', {});
 const opcoes = lerJson('fontes/opcoes.json', {});
 const proc = Object.fromEntries(lerJson('dados/padronizacao.json', []).map((l) => [l.logo, l]));
-const CATEGORIAS = ['bancos', 'bandeiras', 'vouchers', 'adquirentes', 'meios-de-pagamento', 'operadoras'];
+const CATEGORIAS = Object.keys(TITULOS);
+const COPIAS = copias(cat);
 const STATUS = ['ATUALIZADA', 'JÁ ESTAVA ATUALIZADA', 'PADRONIZADA', 'PENDENTE DE VERIFICAÇÃO', 'NÃO ENCONTRADA'];
 const existe = (p) => fs.existsSync(abs(p));
 
@@ -73,12 +74,12 @@ await Promise.all(Array.from({ length: 6 }, async () => {
 
 const chaves = cat.map((e) => `${e.categorias[0]}/${e.id}`);
 ok('sem logos repetidas no catálogo', new Set(chaves).size === chaves.length, 'há entradas repetidas');
-const esperados = new Set([...cat.flatMap((e) => [e.svg, e.png]), ...Object.keys(ALIASES)].filter(Boolean));
+const esperados = new Set([...cat.flatMap((e) => [e.svg, e.png]), ...Object.keys(COPIAS)].filter(Boolean));
 for (const f of fs.readdirSync(abs('logos'), { recursive: true })) {
   const p = path.posix.join('logos', String(f).split(path.sep).join('/'));
   if (fs.statSync(abs(p)).isFile() && !p.endsWith('.DS_Store')) ok('arquivo está no catálogo', esperados.has(p), p);
 }
-for (const [antigo, atual] of Object.entries(ALIASES)) ok('endereços da primeira versão', existe(antigo) && fs.readFileSync(abs(antigo)).equals(fs.readFileSync(abs(atual))), antigo);
+for (const [copia, origem] of Object.entries(COPIAS)) ok('cópias iguais ao original', existe(copia) && fs.readFileSync(abs(copia)).equals(fs.readFileSync(abs(origem))), copia);
 const publicos = fs.readFileSync(abs('dados/caminhos-publicos.txt'), 'utf8').split('\n').filter(Boolean);
 for (const p of publicos) ok('nenhum endereço público removido', existe(p), p);
 for (const doc of ['README.md', 'LICENSE.md', 'LOGO_UPDATE_REPORT.md', 'previa/index.html']) {

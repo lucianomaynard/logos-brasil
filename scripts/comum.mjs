@@ -15,6 +15,28 @@ export const abs = (p) => path.join(RAIZ, p);
 export const lerJson = (p, padrao) => (fs.existsSync(abs(p)) ? JSON.parse(fs.readFileSync(abs(p), 'utf8')) : padrao);
 export const catalogo = () => lerJson('dados/logos.json');
 
+/** Categorias, na ordem em que aparecem. A chave é o nome da pasta. */
+export const TITULOS = {
+  bancos: 'Bancos e instituições',
+  bandeiras: 'Bandeiras de cartão',
+  vouchers: 'Vouchers e benefícios',
+  adquirentes: 'Adquirentes',
+  subadquirentes: 'Subadquirentes',
+  'carteiras-digitais': 'Carteiras digitais',
+  'meios-de-pagamento': 'Meios de pagamento',
+  cripto: 'Criptomoedas',
+  operadoras: 'Operadoras',
+};
+
+// O arquivo mora na pasta da primeira categoria. Nestas categorias, a logo que mora em outra pasta
+// também ganha uma cópia, para a pasta ficar completa. Ex.: logos/carteiras-digitais/picpay.svg.
+export const COM_COPIA = ['subadquirentes', 'carteiras-digitais'];
+export function daCategoria(cat, c) {
+  if (!COM_COPIA.includes(c)) return cat.filter((e) => e.categorias[0] === c);
+  return cat.filter((e) => e.categorias.includes(c)).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+}
+export const naPasta = (p, c) => `logos/${c}/${path.posix.basename(p)}`;
+
 // Endereços da primeira versão do repositório, mantidos como cópias.
 export const ALIASES = {
   'logos/algar.svg': 'logos/operadoras/algar.svg',
@@ -25,6 +47,15 @@ export const ALIASES = {
   'logos/tim.svg': 'logos/operadoras/tim.svg',
   'logos/vivo.svg': 'logos/operadoras/vivo.svg',
 };
+
+/** Todas as cópias geradas: { cópia: arquivo de origem }. */
+export function copias(cat = catalogo()) {
+  const r = { ...ALIASES };
+  for (const c of COM_COPIA) for (const e of cat) {
+    if (e.categorias[0] !== c && e.categorias.includes(c)) for (const p of [e.svg, e.png].filter(Boolean)) r[naPasta(p, c)] = p;
+  }
+  return r;
+}
 
 /** Separa a tag <svg> do conteúdo, sem mexer nos vetores, e descarta metadados. */
 export function abrirSvg(texto) {
