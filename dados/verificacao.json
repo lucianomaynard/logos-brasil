@@ -437,5 +437,16 @@
   "cripto/brla": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://avenia.io/brla", "alteracao": "Incluída. Símbolo da moeda na página da Avenia, a emissora."},
   "cripto/brz": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://transfero.com/brz-stablecoin", "alteracao": "Incluída. Símbolo da moeda na página da Transfero, a emissora."},
   "cripto/usdc": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.circle.com/pressroom", "alteracao": "Incluída. Símbolo do kit de marca da Circle, a emissora."},
-  "cripto/usdt": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://tether.to/en/", "alteracao": "Incluída. Símbolo recortado da logo do site da Tether."}
+  "cripto/usdt": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://tether.to/en/", "alteracao": "Incluída. Símbolo recortado da logo do site da Tether."},
+  "adquirentes/afinz": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://apps.apple.com/br/app/afinz/id1416167782", "alteracao": "Incluída. Ícone do aplicativo oficial na App Store.", "pendencia": "Falta a logo em SVG. O site recusa acesso automático."},
+  "adquirentes/bin": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.bin.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/elavon": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.elavon.com/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "A operação brasileira foi vendida para a Stone em 2016. Falta confirmar se a marca ainda credencia no Brasil."},
+  "adquirentes/global-payments": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.globalpayments.com/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/inter-pag": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://apps.apple.com/br/app/inter-pag/id1450658363", "alteracao": "Incluída. Ícone do aplicativo oficial na App Store.", "pendencia": "Falta a logo em SVG."},
+  "adquirentes/pag-ai": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://pag.ai/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/safrapay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.safrapay.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/sipag": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://apps.apple.com/br/app/sipag/id1273350234", "alteracao": "Incluída. Ícone do aplicativo oficial na App Store.", "pendencia": "Falta a logo com o nome, em SVG."},
+  "adquirentes/unlimit": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.unlimit.com/pt-br/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/vero": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.sejavero.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "adquirentes/worldpay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.worldpay.com/pt-BR", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site mostra a frase \"is now Global Payments\" junto da marca. Ela pode sair de uso."}
 }
