@@ -19,7 +19,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 142 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 35 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 38 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Subadquirentes](#subadquirentes) | 156 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
@@ -399,6 +399,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Ágilli | `agilli` | — | [png](./logos/adquirentes/agilli.png) |
 | Bin (Fiserv) | `bin` | — | [svg](./logos/adquirentes/bin.svg) · [png](./logos/adquirentes/bin.png) |
 | Bolt | `bolt` | — | [svg](./logos/adquirentes/bolt.svg) · [png](./logos/adquirentes/bolt.png) |
+| BS2 Payments (antiga Adiq) | `bs2-payments` | — | [png](./logos/adquirentes/bs2-payments.png) |
 | Checkout.com | `checkout-com` | — | [svg](./logos/adquirentes/checkout-com.svg) · [png](./logos/adquirentes/checkout-com.png) |
 | Cielo | `cielo` | 362 | [svg](./logos/adquirentes/cielo.svg) · [png](./logos/adquirentes/cielo.png) |
 | Dock | `dock` | 301 | [svg](./logos/adquirentes/dock.svg) · [png](./logos/adquirentes/dock.png) |
@@ -413,6 +414,8 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | OWN Financial | `own` | — | [png](./logos/adquirentes/own.png) |
 | Pag.aí | `pag-ai` | — | [svg](./logos/adquirentes/pag-ai.svg) · [png](./logos/adquirentes/pag-ai.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
+| PayPal | `paypal` | — | [svg](./logos/adquirentes/paypal.svg) · [png](./logos/adquirentes/paypal.png) |
+| PicPay | `picpay` | 079, 380, 469 | [svg](./logos/adquirentes/picpay.svg) · [png](./logos/adquirentes/picpay.png) |
 | Pinfinance (antigo Pinbank) | `pinfinance` | 529 | [svg](./logos/adquirentes/pinfinance.svg) · [png](./logos/adquirentes/pinfinance.png) |
 | Pinfinance (fundo escuro) | `pinfinance-fundo-escuro` | — | [svg](./logos/adquirentes/pinfinance-fundo-escuro.svg) · [png](./logos/adquirentes/pinfinance-fundo-escuro.png) (para fundo escuro) |
 | Planet | `planet` | — | [svg](./logos/adquirentes/planet.svg) · [png](./logos/adquirentes/planet.png) |
