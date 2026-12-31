@@ -18,6 +18,12 @@ export const catalogo = () => lerJson('dados/logos.json');
 /** Categorias, na ordem em que aparecem. A chave é o nome da pasta. */
 export const TITULOS = {
   bancos: 'Bancos e instituições',
+  'instituicoes-de-pagamento': 'Instituições de pagamento',
+  'credito-direto': 'Sociedades de crédito direto',
+  financeiras: 'Financeiras',
+  cooperativas: 'Cooperativas de crédito',
+  microcredito: 'Crédito ao microempreendedor',
+  'emprestimo-entre-pessoas': 'Empréstimo entre pessoas',
   bandeiras: 'Bandeiras de cartão',
   vouchers: 'Vouchers e benefícios',
   adquirentes: 'Adquirentes',

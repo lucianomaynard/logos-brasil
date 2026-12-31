@@ -3,10 +3,19 @@
     "remover_fundo_branco": true,
     "branco_interno": true
   },
+  "agoracred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
   "arbi": {
     "remover_fundo_branco": true
   },
   "banco-de-la-nacion-argentina": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "bancredi": {
     "remover_fundo_branco": true,
     "branco_interno": true
   },
@@ -20,6 +29,11 @@
     "remover_fundo_branco": true,
     "branco_interno": true
   },
+  "boc-financeira": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
   "bocom-bbm": {
     "remover_fundo_branco": true,
     "branco_interno": true
@@ -32,13 +46,139 @@
   "bv": {
     "remover_fundo_branco": true
   },
+  "comprev": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coofer": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooferse": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coop-akzonobel": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
+  "coop-novelis": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coop-oib": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coop-tenaris": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coopbraun": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coopcomlurb": {
+    "remover_fundo_branco": true
+  },
+  "cooper-avibras": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooper-pilkington": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooper-sekurit": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooperalpina": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "coopercred": {
     "remover_fundo_branco": true
+  },
+  "coopercred-cba": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coopercredi-fleury": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooperfeis": {
+    "remover_fundo_branco": true
+  },
+  "coopericsson": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "cooperjss": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
+  "coopermel": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coopserj": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "coovall": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "crebel": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "credcol": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "credestiva": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "crediafam": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   },
   "credialimentacao": {
     "remover_fundo_branco": true
   },
+  "credibasf": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "credindorama": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
+  "credipar": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
+  },
   "credit-agricole": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "credivista": {
+    "remover_fundo_branco": true,
+    "limiar": 215
+  },
+  "credjust": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "crednorte": {
     "remover_fundo_branco": true,
     "branco_interno": true
   },
@@ -47,6 +187,10 @@
   },
   "cresol": {
     "remover_fundo_branco": true
+  },
+  "deltapag": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   },
   "deutsche-bank": {
     "remover_fundo_branco": true
@@ -60,10 +204,26 @@
     "branco_interno": true,
     "raio": 9
   },
+  "friday": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "getnet": {
     "remover_fundo_branco": true
   },
+  "global-scm": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "go-scd": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "goldman-sachs": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "lebes": {
     "remover_fundo_branco": true,
     "branco_interno": true
   },
@@ -73,7 +233,23 @@
   "max": {
     "remover_fundo_branco": true
   },
+  "minuano": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "mizuho": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "multicom": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "multicred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "nagro": {
     "remover_fundo_branco": true,
     "branco_interno": true
   },
@@ -87,11 +263,27 @@
     "remover_fundo_branco": true,
     "branco_interno": true
   },
+  "pagme": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "parana-banco": {
     "remover_fundo_branco": true
   },
+  "paygo": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "piloncred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "praticard": {
     "remover_fundo_branco": true
+  },
+  "rapyd": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   },
   "revolut": {
     "remover_fundo_branco": true
@@ -102,8 +294,29 @@
   "santander": {
     "remover_fundo_branco": true
   },
+  "sedona": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "sem-parar": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "sicredi": {
     "remover_fundo_branco": true
+  },
+  "simpay": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "sipag": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "socialcred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true,
+    "limiar": 205
   },
   "sofisa": {
     "remover_fundo_branco": true
@@ -124,6 +337,14 @@
   "stone": {
     "remover_fundo_branco": true
   },
+  "sudacred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
+  "sulcred": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "ubs": {
     "remover_fundo_branco": true,
     "branco_interno": true
@@ -139,6 +360,10 @@
   "unik": {
     "remover_fundo_branco": true
   },
+  "valor-financiamentos": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
+  },
   "vero-pay": {
     "remover_fundo_branco": true,
     "branco_interno": true,
@@ -150,31 +375,11 @@
   "vr": {
     "remover_fundo_branco": "png"
   },
-  "deltapag": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
-  "multicom": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
-  "paygo": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
-  "rapyd": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
-  "simpay": {
+  "wx-pay": {
     "remover_fundo_branco": true,
     "branco_interno": true
   },
   "zig": {
-    "remover_fundo_branco": true,
-    "branco_interno": true
-  },
-  "sipag": {
     "remover_fundo_branco": true,
     "branco_interno": true
   }

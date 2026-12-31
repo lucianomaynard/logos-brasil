@@ -80,6 +80,10 @@ for (const f of fs.readdirSync(abs('logos'), { recursive: true })) {
   if (fs.statSync(abs(p)).isFile() && !p.endsWith('.DS_Store')) ok('arquivo está no catálogo', esperados.has(p), p);
 }
 for (const [copia, origem] of Object.entries(COPIAS)) ok('cópias iguais ao original', existe(copia) && fs.readFileSync(abs(copia)).equals(fs.readFileSync(abs(origem))), copia);
+const porId = new Set(cat.flatMap((e) => [e.svg, e.png].filter(Boolean).map((p) => `${e.id} ${p}`)));
+for (const i of lerJson('dados/instituicoes.json', [])) {
+  ok('instituições do Banco Central', CATEGORIAS.includes(i.categoria) && (i.logo ? porId.has(`${i.logo} ${i.arquivo}`) : !!i.pendencia), i.nome);
+}
 const publicos = fs.readFileSync(abs('dados/caminhos-publicos.txt'), 'utf8').split('\n').filter(Boolean);
 for (const p of publicos) ok('nenhum endereço público removido', existe(p), p);
 for (const doc of ['README.md', 'LICENSE.md', 'LOGO_UPDATE_REPORT.md', 'previa/index.html']) {

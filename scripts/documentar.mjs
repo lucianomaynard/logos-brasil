@@ -60,6 +60,9 @@ for (const [c, titulo] of Object.entries(TITULOS)) {
   while (md[b] === '|') b = md.indexOf('\n', b) + 1;
   if (i < 0 || t < 0) throw new Error(`Tabela de ${titulo} não encontrada no README.`);
   md = md.slice(0, a) + tab.join('\n') + '\n' + md.slice(b);
+  // Marcas que também são desta categoria, mas têm a logo em outra seção.
+  const outras = cat.filter((e) => e.categorias.indexOf(c) > 0).map((e) => e.nome).sort((x, y) => x.localeCompare(y, 'pt-BR'));
+  md = md.replace(new RegExp(`(<!-- outras:${c} -->)(\\n[^\\n]+)?`), (_, m) => `${m}${outras.length ? `\nTambém fazem parte, com a logo em outra seção: ${outras.join(', ')}.` : ''}`);
   md = md.replace(new RegExp(`(\\| \\[${titulo}\\]\\([^)]*\\) \\| )\\d+`), `$1${l.length}`);
 }
 fs.writeFileSync(abs('README.md'), md);

@@ -39,11 +39,13 @@ async function semFundoSvg(texto, op) {
 /**
  * Torna transparente o branco ligado à borda de uma imagem, preservando o branco interno.
  * Com `branco_interno: true`, o miolo das letras também fica transparente.
+ * `limiar` diz a partir de que valor (0 a 255) um pixel conta como branco. Baixar ajuda em JPG com ruído.
  */
 function semFundoPng(p, op = {}) {
   const { data: d, w, h } = p;
   const raio = op.raio ?? 3; // largura do contorno suavizado, em pixels
-  const claro = (i) => d[i * 4 + 3] < 13 || Math.min(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) > 232;
+  const limiar = op.limiar ?? 232;
+  const claro = (i) => d[i * 4 + 3] < 13 || Math.min(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) > limiar;
   const fora = new Uint8Array(w * h);
   if (op.branco_interno) for (let i = 0; i < w * h; i++) fora[i] = claro(i) ? 1 : 0;
   const fila = [];
