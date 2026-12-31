@@ -6,7 +6,7 @@ const SITUACOES = {
   ATUALIZADA: 'A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela.',
   'JÁ ESTAVA ATUALIZADA': 'A arte confere com um canal da própria marca. Só mudou o enquadramento.',
   PADRONIZADA: 'Só mudou o enquadramento. É uma versão anterior mantida por compatibilidade, uma variação ou um símbolo sem dono.',
-  'PENDENTE DE VERIFICAÇÃO': 'Não foi possível confirmar, ou a marca mudou e falta um arquivo adequado. A arte foi mantida.',
+  'PENDENTE DE VERIFICAÇÃO': 'Não foi possível confirmar, ou a marca mudou e falta um arquivo adequado. A arte foi mantida. Nas logos novas, a coluna de pendência diz o que falta confirmar.',
   'NÃO ENCONTRADA': 'O site da marca não respondeu. A arte foi mantida.',
 };
 const cat = catalogo();
