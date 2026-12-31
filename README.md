@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
 
 <p align="center">
-  451 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  453 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 142 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 22 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 24 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Subadquirentes](#subadquirentes) | 158 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
@@ -28,7 +28,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 298 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 299 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -397,6 +397,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Adyen | `adyen` | — | [svg](./logos/adquirentes/adyen.svg) · [png](./logos/adquirentes/adyen.png) |
 | Afinz | `afinz` | — | [png](./logos/adquirentes/afinz.png) |
 | Bin (Fiserv) | `bin` | — | [svg](./logos/adquirentes/bin.svg) · [png](./logos/adquirentes/bin.png) |
+| Bolt | `bolt` | — | [svg](./logos/adquirentes/bolt.svg) · [png](./logos/adquirentes/bolt.png) |
 | Cielo | `cielo` | 362 | [svg](./logos/adquirentes/cielo.svg) · [png](./logos/adquirentes/cielo.png) |
 | Elavon | `elavon` | — | [svg](./logos/adquirentes/elavon.svg) · [png](./logos/adquirentes/elavon.png) |
 | Getnet | `getnet` | 703 | [svg](./logos/adquirentes/getnet.svg) · [png](./logos/adquirentes/getnet.png) |
@@ -404,6 +405,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | InfinitePay | `infinitepay` | 542 | [svg](./logos/adquirentes/infinitepay.svg) · [png](./logos/adquirentes/infinitepay.png) |
 | Inter Pag (antiga Granito) | `inter-pag` | — | [png](./logos/adquirentes/inter-pag.png) |
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
+| OWN Financial | `own` | — | [png](./logos/adquirentes/own.png) |
 | Pag.aí | `pag-ai` | — | [svg](./logos/adquirentes/pag-ai.svg) · [png](./logos/adquirentes/pag-ai.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
 | Pinfinance (antigo Pinbank) | `pinfinance` | 529 | [svg](./logos/adquirentes/pinfinance.svg) · [png](./logos/adquirentes/pinfinance.png) |
