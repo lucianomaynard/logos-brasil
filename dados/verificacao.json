@@ -896,5 +896,12 @@
   "microcredito/polocred": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.polocred.com.br/", "alteracao": "Incluída. Logo do site da marca."},
   "microcredito/rapidium": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.rapidium.com.br/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site só tem a versão de letras claras. Falta uma para fundo claro."},
   "microcredito/scb-credito": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.scbcredito.com.br/", "alteracao": "Incluída. Logo do site da marca."},
-  "microcredito/socialcred": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.socialcred.com.br/", "alteracao": "Incluída. Logo do site da marca."}
+  "microcredito/socialcred": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.socialcred.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "microcredito-oscip/abcred": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://abcred.org.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "microcredito-oscip/banco-da-familia": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://bf.org.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "microcredito-oscip/blusol": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.blusol.org.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "microcredito-oscip/casa-do-microcredito": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://casadomicrocredito.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "microcredito-oscip/credisol": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://credisolbrasil.org.br/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site só tem a versão de letras claras. Falta uma para fundo claro."},
+  "oscip/oscip-br": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.oscipbr.org/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "É o ícone do site. O topo da página usa uma variação que diz \"COSCIP/BR\"."},
+  "oscip/recicleiros": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://recicleiros.org.br/", "alteracao": "Incluída. Logo do site da marca."}
 }

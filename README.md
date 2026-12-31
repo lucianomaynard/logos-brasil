@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Fintechs, Cooperativas, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto, Recargas e Operadoras do Brasil</h1>
 
 <p align="center">
-  898 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  905 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -21,8 +21,10 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Sociedades de crédito direto](#sociedades-de-crédito-direto) | 89 | [`logos/credito-direto`](./logos/credito-direto) |
 | [Financeiras](#financeiras) | 44 | [`logos/financeiras`](./logos/financeiras) |
 | [Cooperativas de crédito](#cooperativas-de-crédito) | 175 | [`logos/cooperativas`](./logos/cooperativas) |
-| [Crédito ao microempreendedor](#crédito-ao-microempreendedor) | 9 | [`logos/microcredito`](./logos/microcredito) |
+| [Microcrédito / OSCIP](#microcrédito--oscip) | 5 | [`logos/microcredito-oscip`](./logos/microcredito-oscip) |
+| [Microcrédito / Outras](#microcrédito--outras) | 9 | [`logos/microcredito`](./logos/microcredito) |
 | [Empréstimo entre pessoas](#empréstimo-entre-pessoas) | 8 | [`logos/emprestimo-entre-pessoas`](./logos/emprestimo-entre-pessoas) |
+| [OSCIP](#oscip) | 7 | [`logos/oscip`](./logos/oscip) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 38 | [`logos/adquirentes`](./logos/adquirentes) |
@@ -35,7 +37,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 455 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 456 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 41 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -747,11 +749,30 @@ Também fazem parte, com a logo em outra seção: Ailos, CrediSis, Cresol, Sicoo
 
 </details>
 
-## Crédito ao microempreendedor
+## Microcrédito / OSCIP
+
+<img src="./previa/microcredito-oscip.png" alt="Logos de OSCIPs de microcrédito" width="900">
+
+Organizações da Sociedade Civil de Interesse Público que emprestam a pequenos empreendedores, e a ABCRED, associação que as representa. Elas não aparecem nas listas do Banco Central, por isso não têm ISPB.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| ABCRED | `abcred` | [png](./logos/microcredito-oscip/abcred.png) |
+| Banco da Família | `banco-da-familia` | [png](./logos/microcredito-oscip/banco-da-familia.png) |
+| BluSol | `blusol` | [png](./logos/microcredito-oscip/blusol.png) |
+| Casa do Microcrédito | `casa-do-microcredito` | [png](./logos/microcredito-oscip/casa-do-microcredito.png) |
+| Credisol | `credisol` | [svg](./logos/microcredito-oscip/credisol.svg) · [png](./logos/microcredito-oscip/credisol.png) (para fundo escuro) |
+
+</details>
+
+## Microcrédito / Outras
 
 <img src="./previa/microcredito.png" alt="Logos de sociedades de crédito ao microempreendedor" width="900">
 
-São as sociedades de crédito ao microempreendedor e à empresa de pequeno porte, conhecidas como SCM.
+Empresas de microcrédito que não são OSCIP. Aqui estão as sociedades de crédito ao microempreendedor e à empresa de pequeno porte (SCM), autorizadas pelo Banco Central.
 
 <!-- outras:microcredito -->
 Também fazem parte, com a logo em outra seção: Casa do Crédito, Itaú.
@@ -795,6 +816,27 @@ Também fazem parte, com a logo em outra seção: PicPay.
 | Nexoos | `nexoos` | [png](./logos/emprestimo-entre-pessoas/nexoos.png) |
 | Peak Invest | `peak-invest` | [png](./logos/emprestimo-entre-pessoas/peak-invest.png) (para fundo escuro) |
 | UP.P | `upp` | [png](./logos/emprestimo-entre-pessoas/upp.png) (para fundo escuro) |
+
+</details>
+
+## OSCIP
+
+<img src="./previa/oscip.png" alt="Logos de OSCIPs" width="900">
+
+Todas as OSCIPs do pacote, de qualquer área, e as entidades que as representam. As de microcrédito também têm uma seção própria.
+
+<details>
+<summary><strong>Ver a lista completa com os arquivos</strong></summary>
+
+| Instituição | `id` | Arquivos |
+| --- | --- | --- |
+| ABCRED | `abcred` | [png](./logos/oscip/abcred.png) |
+| Banco da Família | `banco-da-familia` | [png](./logos/oscip/banco-da-familia.png) |
+| BluSol | `blusol` | [png](./logos/oscip/blusol.png) |
+| Casa do Microcrédito | `casa-do-microcredito` | [png](./logos/oscip/casa-do-microcredito.png) |
+| Credisol | `credisol` | [svg](./logos/oscip/credisol.svg) · [png](./logos/oscip/credisol.png) (para fundo escuro) |
+| OSCIP/BR | `oscip-br` | [png](./logos/oscip/oscip-br.png) |
+| Recicleiros | `recicleiros` | [png](./logos/oscip/recicleiros.png) |
 
 </details>
 
