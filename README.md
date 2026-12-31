@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes e Operadoras do Brasil</h1>
 
 <p align="center">
-  285 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  288 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 | Categoria | Logos | Pasta |
 | --- | --- | --- |
-| [Bancos e instituições](#bancos-e-instituições) | 140 | [`logos/bancos`](./logos/bancos) |
+| [Bancos e instituições](#bancos-e-instituições) | 143 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
 | [Adquirentes](#adquirentes) | 11 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
-Todas têm **PNG**, e 218 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 220 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 19 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -150,6 +150,9 @@ Stone, PagBank, Mercado Pago e outras que também têm código de banco estão e
 | Crefisa | `crefisa` | 069 | [svg](./logos/bancos/crefisa.svg) · [png](./logos/bancos/crefisa.png) |
 | Cresol | `cresol` | 133 | [svg](./logos/bancos/cresol.svg) · [png](./logos/bancos/cresol.png) |
 | Daycoval | `daycoval` | 707 | [svg](./logos/bancos/daycoval.svg) · [png](./logos/bancos/daycoval.png) |
+| Delfinance | `delfinance` | 435 | [svg](./logos/bancos/delfinance.svg) · [png](./logos/bancos/delfinance.png) |
+| Delfinance (cinza, fundo escuro) | `delfinance-cinza` | — | [svg](./logos/bancos/delfinance-cinza.svg) · [png](./logos/bancos/delfinance-cinza.png) (para fundo escuro) |
+| Delfinance (fundo escuro) | `delfinance-fundo-escuro` | — | [png](./logos/bancos/delfinance-fundo-escuro.png) (para fundo escuro) |
 | Deutsche Bank | `deutsche-bank` | 487 | [png](./logos/bancos/deutsche-bank.png) |
 | Digimais | `digimais` | 654 | [svg](./logos/bancos/digimais.svg) · [png](./logos/bancos/digimais.png) |
 | Digio | `digio` | 335 | [svg](./logos/bancos/digio.svg) · [png](./logos/bancos/digio.png) |
