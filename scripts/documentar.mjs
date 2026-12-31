@@ -1,6 +1,6 @@
 // Atualiza LOGO_UPDATE_REPORT.md e as tabelas do README.md a partir da pasta dados/.
 import fs from 'node:fs';
-import { TITULOS, abs, catalogo, lerJson, daCategoria, naPasta } from './comum.mjs';
+import { ALIASES, TITULOS, abs, catalogo, lerJson, daCategoria, naPasta } from './comum.mjs';
 
 const SITUACOES = {
   ATUALIZADA: 'A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela.',
@@ -14,6 +14,8 @@ const ver = lerJson('dados/verificacao.json');
 const proc = Object.fromEntries(lerJson('dados/padronizacao.json').map((l) => [l.logo, l]));
 const opcoes = lerJson('fontes/opcoes.json', {});
 const antigos = new Set(fs.readFileSync(abs('dados/caminhos-publicos.txt'), 'utf8').split('\n').filter(Boolean));
+// Endereço público que a logo já tinha: o atual ou, se ela mudou de pasta, o anterior.
+const enderecoAntigo = (a) => (antigos.has(a) ? a : Object.keys(ALIASES).find((k) => ALIASES[k] === a && antigos.has(k)));
 const chave = (e) => `${e.categorias[0]}/${e.id}`;
 const cel = (t) => t.replace(/\|/g, '\\|');
 const data = (d) => d.split('-').reverse().join('/');
@@ -22,7 +24,7 @@ const link = (p) => `[${p.split('.').pop()}](./${p})`;
 const linhas = Object.entries(TITULOS).map(([c, titulo]) => {
   const l = cat.filter((e) => e.categorias[0] === c).map((e) => {
     const v = ver[chave(e)], p = proc[chave(e)], arqs = [e.svg, e.png].filter(Boolean);
-    const antes = arqs.filter((a) => antigos.has(a));
+    const antes = arqs.map(enderecoAntigo).filter(Boolean);
     const mud = [v.alteracao, 'Padronizada em 256×256.', opcoes[e.id]?.remover_fundo_branco && 'Fundo branco retirado.'].filter(Boolean).join(' ');
     const pen = [v.pendencia, p.aviso && `Ficou menor que o padrão: ${p.aviso}.`].filter(Boolean).join(' ');
     return `| ${cel(e.nome)} | ${antes.length ? antes.map((a) => `\`${a.split('/').slice(1).join('/')}\``).join(' ') : 'não existia'} | ${arqs.map(link).join(' · ')} | ${v.fonte_oficial} | ${data(v.verificado_em)} | ${v.status} | ${cel(mud)} | ${cel(pen) || '—'} |`;
@@ -30,7 +32,7 @@ const linhas = Object.entries(TITULOS).map(([c, titulo]) => {
   return `## ${titulo}\n\n| Empresa | Arquivo original | Arquivo atualizado | Fonte oficial consultada | Data da verificação | Status | Alterações | Pendências |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n${l.join('\n')}`;
 });
 const conta = (s) => cat.filter((e) => ver[chave(e)].status === s).length;
-const novas = cat.filter((e) => !antigos.has(e.png));
+const novas = cat.filter((e) => !enderecoAntigo(e.png));
 const intro = `# Relatório de atualização das logos
 
 | Status | Logos | Significado |
