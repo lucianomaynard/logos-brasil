@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
 
 <p align="center">
-  459 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  460 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 142 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 34 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 35 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Subadquirentes](#subadquirentes) | 156 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
@@ -28,7 +28,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 303 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 304 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -417,6 +417,7 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Pinfinance (fundo escuro) | `pinfinance-fundo-escuro` | — | [svg](./logos/adquirentes/pinfinance-fundo-escuro.svg) · [png](./logos/adquirentes/pinfinance-fundo-escuro.png) (para fundo escuro) |
 | Planet | `planet` | — | [svg](./logos/adquirentes/planet.svg) · [png](./logos/adquirentes/planet.png) |
 | Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
+| Redeflex | `redeflex` | — | [svg](./logos/adquirentes/redeflex.svg) · [png](./logos/adquirentes/redeflex.png) |
 | Rendimento Pay | `rendimento-pay` | — | [png](./logos/adquirentes/rendimento-pay.png) |
 | SafraPay | `safrapay` | — | [svg](./logos/adquirentes/safrapay.svg) · [png](./logos/adquirentes/safrapay.png) |
 | Saque e Pague | `saque-e-pague` | — | [png](./logos/adquirentes/saque-e-pague.png) |
