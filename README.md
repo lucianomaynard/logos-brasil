@@ -1,7 +1,7 @@
 <h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
 
 <p align="center">
-  439 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  450 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Bancos e instituições](#bancos-e-instituições) | 143 | [`logos/bancos`](./logos/bancos) |
 | [Bandeiras de cartão](#bandeiras-de-cartão) | 28 | [`logos/bandeiras`](./logos/bandeiras) |
 | [Vouchers e benefícios](#vouchers-e-benefícios) | 91 | [`logos/vouchers`](./logos/vouchers) |
-| [Adquirentes](#adquirentes) | 9 | [`logos/adquirentes`](./logos/adquirentes) |
+| [Adquirentes](#adquirentes) | 20 | [`logos/adquirentes`](./logos/adquirentes) |
 | [Subadquirentes](#subadquirentes) | 159 | [`logos/subadquirentes`](./logos/subadquirentes) |
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
@@ -28,7 +28,7 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 289 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 297 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
 Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
@@ -396,14 +396,25 @@ Cartões de alimentação, refeição, convênio, frota e crédito aceitos em re
 | Instituição | `id` | COMPE | Arquivos |
 | --- | --- | --- | --- |
 | Adyen | `adyen` | — | [svg](./logos/adquirentes/adyen.svg) · [png](./logos/adquirentes/adyen.png) |
+| Afinz | `afinz` | — | [png](./logos/adquirentes/afinz.png) |
+| Bin (Fiserv) | `bin` | — | [svg](./logos/adquirentes/bin.svg) · [png](./logos/adquirentes/bin.png) |
 | Cielo | `cielo` | 362 | [svg](./logos/adquirentes/cielo.svg) · [png](./logos/adquirentes/cielo.png) |
+| Elavon | `elavon` | — | [svg](./logos/adquirentes/elavon.svg) · [png](./logos/adquirentes/elavon.png) |
 | Getnet | `getnet` | 703 | [svg](./logos/adquirentes/getnet.svg) · [png](./logos/adquirentes/getnet.png) |
+| Global Payments | `global-payments` | — | [svg](./logos/adquirentes/global-payments.svg) · [png](./logos/adquirentes/global-payments.png) |
 | InfinitePay | `infinitepay` | 542 | [svg](./logos/adquirentes/infinitepay.svg) · [png](./logos/adquirentes/infinitepay.png) |
+| Inter Pag (antiga Granito) | `inter-pag` | — | [png](./logos/adquirentes/inter-pag.png) |
 | Mercado Pago | `mercado-pago` | 323, 518 | [svg](./logos/adquirentes/mercado-pago.svg) · [png](./logos/adquirentes/mercado-pago.png) |
+| Pag.aí | `pag-ai` | — | [svg](./logos/adquirentes/pag-ai.svg) · [png](./logos/adquirentes/pag-ai.png) |
 | PagBank | `pagbank` | 290 | [svg](./logos/adquirentes/pagbank.svg) · [png](./logos/adquirentes/pagbank.png) |
 | Rede | `rede` | — | [svg](./logos/adquirentes/rede.svg) · [png](./logos/adquirentes/rede.png) |
+| SafraPay | `safrapay` | — | [svg](./logos/adquirentes/safrapay.svg) · [png](./logos/adquirentes/safrapay.png) |
+| Sipag (Sicoob) | `sipag` | — | [png](./logos/adquirentes/sipag.png) |
 | Stone | `stone` | 197, 672 | [svg](./logos/adquirentes/stone.svg) · [png](./logos/adquirentes/stone.png) |
 | SumUp | `sumup` | 404 | [svg](./logos/adquirentes/sumup.svg) · [png](./logos/adquirentes/sumup.png) |
+| Unlimit | `unlimit` | — | [svg](./logos/adquirentes/unlimit.svg) · [png](./logos/adquirentes/unlimit.png) |
+| Vero (Banrisul) | `vero` | — | [svg](./logos/adquirentes/vero.svg) · [png](./logos/adquirentes/vero.png) |
+| Worldpay | `worldpay` | — | [svg](./logos/adquirentes/worldpay.svg) · [png](./logos/adquirentes/worldpay.png) |
 
 ## Subadquirentes
 
@@ -697,11 +708,11 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos e adquirentes (exceto Rede) e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
+As logos de bancos, as de Adyen, Cielo, Getnet, InfinitePay, Mercado Pago, PagBank, Stone e SumUp e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
-JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As logos de subadquirentes, carteiras digitais e criptomoedas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
+JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As outras adquirentes e as logos de subadquirentes, carteiras digitais e criptomoedas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 

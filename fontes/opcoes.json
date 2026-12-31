@@ -173,5 +173,9 @@
   "zig": {
     "remover_fundo_branco": true,
     "branco_interno": true
+  },
+  "sipag": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   }
 }
