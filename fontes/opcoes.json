@@ -382,5 +382,9 @@
   "zig": {
     "remover_fundo_branco": true,
     "branco_interno": true
+  },
+  "oscip-br": {
+    "remover_fundo_branco": true,
+    "branco_interno": true
   }
 }

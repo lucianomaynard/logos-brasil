@@ -22,8 +22,10 @@ export const TITULOS = {
   'credito-direto': 'Sociedades de crédito direto',
   financeiras: 'Financeiras',
   cooperativas: 'Cooperativas de crédito',
-  microcredito: 'Crédito ao microempreendedor',
+  'microcredito-oscip': 'Microcrédito / OSCIP',
+  microcredito: 'Microcrédito / Outras',
   'emprestimo-entre-pessoas': 'Empréstimo entre pessoas',
+  oscip: 'OSCIP',
   bandeiras: 'Bandeiras de cartão',
   vouchers: 'Vouchers e benefícios',
   adquirentes: 'Adquirentes',
@@ -37,7 +39,7 @@ export const TITULOS = {
 
 // O arquivo mora na pasta da primeira categoria. Nestas categorias, a logo que mora em outra pasta
 // também ganha uma cópia, para a pasta ficar completa. Ex.: logos/carteiras-digitais/picpay.svg.
-export const COM_COPIA = ['adquirentes', 'subadquirentes', 'carteiras-digitais', 'recargas'];
+export const COM_COPIA = ['adquirentes', 'subadquirentes', 'carteiras-digitais', 'recargas', 'oscip'];
 export function daCategoria(cat, c) {
   if (!COM_COPIA.includes(c)) return cat.filter((e) => e.categorias[0] === c);
   return cat.filter((e) => e.categorias.includes(c)).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
