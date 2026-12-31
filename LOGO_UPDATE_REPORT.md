@@ -2,14 +2,14 @@
 
 | Status | Logos | Significado |
 | --- | --- | --- |
-| ATUALIZADA | 22 | A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela. |
+| ATUALIZADA | 25 | A arte foi trocada pela atual, ou a logo é nova no pacote. Veio de um canal da própria marca, menos a Face Card, explicada na linha dela. |
 | JÁ ESTAVA ATUALIZADA | 179 | A arte confere com um canal da própria marca. Só mudou o enquadramento. |
 | PADRONIZADA | 8 | Só mudou o enquadramento. É uma versão anterior mantida por compatibilidade, uma variação ou um símbolo sem dono. |
 | PENDENTE DE VERIFICAÇÃO | 53 | Não foi possível confirmar, ou a marca mudou e falta um arquivo adequado. A arte foi mantida. |
 | NÃO ENCONTRADA | 23 | O site da marca não respondeu. A arte foi mantida. |
-| **Total** | **285** | |
+| **Total** | **288** | |
 
-Todas as 285 logos foram padronizadas em 256×256, qualquer que seja o status. Antes eram 271; entraram 14 e nenhuma foi removida. As novas são: `meutudo`, `pinfinance`, `banescard-visa`, `dm-fortbrasil`, `caju`, `flash`, `green-beneficios`, `ifood-beneficios`, `onecard-fundo-escuro`, `ouze`, `personal-card-fundo-escuro`, `swile`, `verocard-fundo-escuro`, `algar-fundo-escuro`.
+Todas as 288 logos foram padronizadas em 256×256, qualquer que seja o status. Antes eram 271; entraram 17 e nenhuma foi removida. As novas são: `delfinance`, `delfinance-cinza`, `delfinance-fundo-escuro`, `meutudo`, `pinfinance`, `banescard-visa`, `dm-fortbrasil`, `caju`, `flash`, `green-beneficios`, `ifood-beneficios`, `onecard-fundo-escuro`, `ouze`, `personal-card-fundo-escuro`, `swile`, `verocard-fundo-escuro`, `algar-fundo-escuro`.
 
 A coluna "Fonte oficial consultada" mostra o endereço visitado. Nas logos pendentes ou não encontradas, ele não confirma a arte. Sites que recusam acesso automático não foram contornados.
 
@@ -71,6 +71,9 @@ Este arquivo é gerado por `npm run documentar`. Para corrigir uma linha, edite 
 | Crefisa | `bancos/crefisa.svg` `bancos/crefisa.png` | [svg](./logos/bancos/crefisa.svg) · [png](./logos/bancos/crefisa.png) | https://www.crefisa.com.br/wp-content/uploads/2019/05/Logo.svg | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. Fundo branco retirado. | — |
 | Cresol | `bancos/cresol.svg` `bancos/cresol.png` | [svg](./logos/bancos/cresol.svg) · [png](./logos/bancos/cresol.png) | https://cresol.com.br | 29/12/2026 | PENDENTE DE VERIFICAÇÃO | Padronizada em 256×256. Fundo branco retirado. | A fonte oficial não respondeu ou recusou o acesso automático. |
 | Daycoval | `bancos/daycoval.svg` `bancos/daycoval.png` | [svg](./logos/bancos/daycoval.svg) · [png](./logos/bancos/daycoval.png) | https://ri.daycoval.com.br/Content/images/empresas/logo-D.svg | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | — |
+| Delfinance | não existia | [svg](./logos/bancos/delfinance.svg) · [png](./logos/bancos/delfinance.png) | https://delfinance.com.br/img/del-brackets.png | 31/12/2026 | ATUALIZADA | Incluída. Símbolo usado no site, em SVG original da marca. Padronizada em 256×256. | — |
+| Delfinance (cinza, fundo escuro) | não existia | [svg](./logos/bancos/delfinance-cinza.svg) · [png](./logos/bancos/delfinance-cinza.png) | https://delfinance.com.br/img/logo-delfinance-cinza-nova.svg | 31/12/2026 | ATUALIZADA | Incluída. Versão cinza e branca, em SVG original do site. Padronizada em 256×256. | — |
+| Delfinance (fundo escuro) | não existia | [png](./logos/bancos/delfinance-fundo-escuro.png) | https://delfinance.com.br/img/logo-principal-fundos-escuros.png | 31/12/2026 | ATUALIZADA | Incluída. Logo do topo do site, verde e branca. Padronizada em 256×256. | Falta o SVG original desta versão. |
 | Deutsche Bank | `bancos/deutsche-bank.png` | [png](./logos/bancos/deutsche-bank.png) | https://www.db.com | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. Fundo branco retirado. | — |
 | Digimais | `bancos/digimais.svg` `bancos/digimais.png` | [svg](./logos/bancos/digimais.svg) · [png](./logos/bancos/digimais.png) | https://www.bancodigimais.com.br/images/icons/logos/icon-logo-horizontal-dark.svg | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | — |
 | Digio | `bancos/digio.svg` `bancos/digio.png` | [svg](./logos/bancos/digio.svg) · [png](./logos/bancos/digio.png) | https://static.digio.com.br/media/logo_81e95ae2ab.svg | 29/12/2026 | JÁ ESTAVA ATUALIZADA | Padronizada em 256×256. | — |

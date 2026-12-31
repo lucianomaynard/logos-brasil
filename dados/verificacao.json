@@ -283,5 +283,8 @@
   "operadoras/correios": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.correioscelular.com.br/"},
   "operadoras/sercomtel": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.sercomtel.com.br/"},
   "operadoras/tim": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.tim.com.br/rj"},
-  "operadoras/vivo": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://vivo.com.br/para-voce"}
+  "operadoras/vivo": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://vivo.com.br/para-voce"},
+  "bancos/delfinance": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://delfinance.com.br/img/del-brackets.png", "alteracao": "Incluída. Símbolo usado no site, em SVG original da marca."},
+  "bancos/delfinance-cinza": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://delfinance.com.br/img/logo-delfinance-cinza-nova.svg", "alteracao": "Incluída. Versão cinza e branca, em SVG original do site."},
+  "bancos/delfinance-fundo-escuro": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://delfinance.com.br/img/logo-principal-fundos-escuros.png", "alteracao": "Incluída. Logo do topo do site, verde e branca.", "pendencia": "Falta o SVG original desta versão."}
 }
