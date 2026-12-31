@@ -1,0 +1,20 @@
+[
+  {"id":"bancos","titulo":"Bancos e instituições"},
+  {"id":"instituicoes-de-pagamento","titulo":"Instituições de pagamento"},
+  {"id":"credito-direto","titulo":"Sociedades de crédito direto"},
+  {"id":"financeiras","titulo":"Financeiras"},
+  {"id":"cooperativas","titulo":"Cooperativas de crédito"},
+  {"id":"microcredito-oscip","titulo":"Microcrédito / OSCIP"},
+  {"id":"microcredito","titulo":"Microcrédito / Outras"},
+  {"id":"emprestimo-entre-pessoas","titulo":"Empréstimo entre pessoas"},
+  {"id":"oscip","titulo":"OSCIP"},
+  {"id":"bandeiras","titulo":"Bandeiras de cartão"},
+  {"id":"vouchers","titulo":"Vouchers e benefícios"},
+  {"id":"adquirentes","titulo":"Adquirentes"},
+  {"id":"subadquirentes","titulo":"Subadquirentes"},
+  {"id":"carteiras-digitais","titulo":"Carteiras digitais"},
+  {"id":"meios-de-pagamento","titulo":"Meios de pagamento"},
+  {"id":"cripto","titulo":"Criptomoedas"},
+  {"id":"recargas","titulo":"Recargas e serviços digitais"},
+  {"id":"operadoras","titulo":"Operadoras"}
+]

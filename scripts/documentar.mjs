@@ -1,4 +1,4 @@
-// Atualiza LOGO_UPDATE_REPORT.md e as tabelas do README.md a partir da pasta dados/.
+// Atualiza LOGO_UPDATE_REPORT.md, as tabelas do README.md e dados/categorias.json a partir da pasta dados/.
 import fs from 'node:fs';
 import { ALIASES, TITULOS, abs, catalogo, lerJson, daCategoria, naPasta } from './comum.mjs';
 
@@ -66,4 +66,6 @@ for (const [c, titulo] of Object.entries(TITULOS)) {
   md = md.replace(new RegExp(`(\\| \\[${titulo}\\]\\([^)]*\\) \\| )\\d+`), `$1${l.length}`);
 }
 fs.writeFileSync(abs('README.md'), md);
+// Nomes das categorias, para o site e para quem usa os dados.
+fs.writeFileSync(abs('dados/categorias.json'), `[\n${Object.entries(TITULOS).map(([id, titulo]) => `  ${JSON.stringify({ id, titulo })}`).join(',\n')}\n]\n`);
 console.log(`Relatório e README atualizados: ${cat.length} logos.`);
