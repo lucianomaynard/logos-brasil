@@ -93,6 +93,10 @@ for (const doc of ['README.md', 'LICENSE.md', 'LOGO_UPDATE_REPORT.md', 'previa/i
   }
 }
 
+// O site (index.html e site/) lê os dados direto da pasta dados/.
+ok('categorias do site em dia', JSON.stringify(lerJson('dados/categorias.json', [])) === JSON.stringify(Object.entries(TITULOS).map(([id, titulo]) => ({ id, titulo }))), 'rode npm run documentar');
+for (const m of fs.readFileSync(abs('index.html'), 'utf8').matchAll(/(?:src|href)="((?:site|dados|previa)\/[^"#]+)"/g)) ok('arquivos do site', existe(m[1]), m[1]);
+
 for (const [t, [bons, ruins]] of Object.entries(feitos)) console.log(`${ruins ? 'FALHOU' : 'ok    '} ${t} (${bons}${ruins ? `, ${ruins} com erro` : ''})`);
 const antes = publicos.filter((p) => p.split('/').length === 3 && p.endsWith('.png')).length;
 console.log(`\nLogos: ${antes} antes, ${cat.length} agora (${cat.length - antes >= 0 ? '+' : ''}${cat.length - antes}). SVG: ${cat.filter((e) => e.svg).length}. PNG: ${cat.length}.`);

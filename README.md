@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lucianomaynard/logos-brasil/archive/refs/heads/main.zip"><strong>Baixar tudo em ZIP</strong></a>
+  <a href="https://lucianomaynard.github.io/logos-brasil/"><strong>Buscar e baixar no site</strong></a> · <a href="https://github.com/lucianomaynard/logos-brasil/archive/refs/heads/main.zip"><strong>Baixar tudo em ZIP</strong></a>
 </p>
 
 Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de taxas, extrato: quase todo sistema brasileiro precisa dessas logos em algum momento. Aqui elas estão reunidas em um só lugar.
@@ -44,6 +44,12 @@ Outras 41 só foram encontradas em imagens pequenas e aparecem nas tabelas como 
 O [relatório de atualização](./LOGO_UPDATE_REPORT.md) mostra, marca por marca, a fonte consultada, a data e o que ainda falta confirmar.
 
 ## Como usar
+
+### Pelo site
+
+Em [lucianomaynard.github.io/logos-brasil](https://lucianomaynard.github.io/logos-brasil/) você busca por nome, código do banco, CNPJ ou razão social e baixa na hora, em SVG ou PNG de até 2048 px. Também dá para marcar várias logos e baixar um ZIP só com elas, copiar a imagem ou o código e ver como fica em fundo claro ou escuro.
+
+O endereço guarda a busca, então dá para mandar o link pronto: [`?cat=bandeiras`](https://lucianomaynard.github.io/logos-brasil/?cat=bandeiras), [`?q=341`](https://lucianomaynard.github.io/logos-brasil/?q=341).
 
 ### Direto da internet, sem baixar nada
 
@@ -1310,9 +1316,11 @@ Empresas de recarga de celular, gift cards e distribuição de créditos e servi
 | `npm run padronizar` | Lê os originais de `fontes/` e gera os arquivos de `logos/` em 256×256 |
 | `npm run padronizar -- visa elo` | Faz o mesmo só com as logos informadas |
 | `npm run previa` | Atualiza a página `previa/index.html` |
-| `npm run documentar` | Atualiza o relatório e as tabelas deste README |
+| `npm run documentar` | Atualiza o relatório, as tabelas deste README e as categorias do site |
 | `npm run validar` | Testa os arquivos, as medidas, a transparência, as proporções e os links |
 | `npm run tudo` | Roda os quatro, nessa ordem |
+
+O site é o `index.html` com a pasta `site/`, sem nenhuma etapa de montagem: ele lê `dados/` e se atualiza sozinho quando uma logo entra. Para ver no seu computador, rode `npx serve` nesta pasta.
 
 Os arquivos de `logos/` são gerados. Para mudar uma logo, mexa sempre no original, em `fontes/`.
 

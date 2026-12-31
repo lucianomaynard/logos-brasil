@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logos do Brasil: bancos, cartões, maquininhas e operadoras em SVG e PNG</title>
+<meta name="description" content="Busque e baixe logos de bancos, fintechs, cooperativas, bandeiras, vouchers, adquirentes, carteiras digitais, cripto e operadoras do Brasil. SVG e PNG com fundo transparente, sem cadastro.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://lucianomaynard.github.io/logos-brasil/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Logos do Brasil, em SVG e PNG">
+<meta property="og:description" content="Busque por nome, código do banco ou CNPJ e baixe na hora.">
+<meta property="og:url" content="https://lucianomaynard.github.io/logos-brasil/">
+<meta property="og:image" content="https://lucianomaynard.github.io/logos-brasil/previa/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/estilo.css">
+<link rel="preload" href="dados/logos.json" as="fetch" crossorigin>
+<script src="site/tema.js"></script>
+<script type="module" src="site/app.js"></script>
+</head>
+<body>
+<a class="pular" href="#resultado">Ir para as logos</a>
+
+<svg width="0" height="0" hidden>
+  <symbol id="i-lupa" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></symbol>
+  <symbol id="i-baixar" viewBox="0 0 20 20"><path d="M10 3v9.5M6 9l4 4 4-4M3.5 17h13"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+  <symbol id="i-antes" viewBox="0 0 20 20"><path d="m12.5 4-6 6 6 6"/></symbol>
+  <symbol id="i-depois" viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 20 20"><path d="M16.5 12A7 7 0 0 1 8 3.5a7 7 0 1 0 8.5 8.5Z"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M16 4l-1.4 1.4M5.4 14.6 4 16"/></symbol>
+</svg>
+
+<header class="topo">
+  <a class="marca" href="./">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11V4h7M21 4h7v7M28 21v7h-7M11 28H4v-7"/><circle cx="16" cy="16" r="5.5"/></svg>
+    <span>Logos do Brasil</span>
+  </a>
+  <form class="busca" role="search">
+    <svg class="i" aria-hidden="true"><use href="#i-lupa"/></svg>
+    <input id="busca" type="search" name="q" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Nome, código do banco ou CNPJ" aria-label="Buscar logo por nome, código do banco ou CNPJ">
+    <kbd aria-hidden="true">/</kbd>
+  </form>
+  <nav class="atalhos" aria-label="Links do projeto">
+    <a href="https://github.com/lucianomaynard/logos-brasil">GitHub</a>
+    <button type="button" id="tema" class="so-icone" aria-label="Usar tema escuro"><svg class="i"><use href="#i-lua"/></svg></button>
+  </nav>
+</header>
+
+<div class="corpo">
+  <nav class="categorias" id="categorias" aria-label="Categorias"></nav>
+
+  <main id="resultado" tabindex="-1">
+    <div class="titulo">
+      <h1 id="titulo">Logos do Brasil para baixar</h1>
+      <p id="resumo">Bancos, cartões, maquininhas, vouchers, Pix, cripto e operadoras. Todas no mesmo tamanho, com fundo transparente.</p>
+    </div>
+    <div class="barra">
+      <p id="contagem" role="status"></p>
+      <label class="marcar"><input type="checkbox" id="so-svg"> Só com SVG</label>
+      <button type="button" class="texto" id="todas" hidden></button>
+    </div>
+    <div id="aviso" class="aviso" hidden></div>
+    <ul id="grade" class="grade"></ul>
+    <div id="fim" aria-hidden="true"></div>
+    <noscript><p class="aviso">A busca precisa de JavaScript. Sem ele, use a <a href="https://github.com/lucianomaynard/logos-brasil#readme">lista completa no GitHub</a>.</p></noscript>
+  </main>
+</div>
+
+<footer class="rodape">
+  <p>Cada marca pertence à sua empresa. As logos estão aqui para identificar meios de pagamento e serviços, e o uso segue as regras de cada dona. Este projeto não tem vínculo com nenhuma delas.</p>
+  <p>Parte do acervo vem do <a href="https://github.com/lucianomaynard/logos-brasil#créditos">trabalho de Rafael Matos</a>, com licença MIT. <a href="https://github.com/lucianomaynard/logos-brasil/blob/main/LICENSE.md">Licença</a> · <a href="https://github.com/lucianomaynard/logos-brasil/blob/main/LOGO_UPDATE_REPORT.md">Fonte de cada logo</a> · <a href="https://github.com/lucianomaynard/logos-brasil/issues/new?title=Incluir%20logo%3A%20">Pedir uma logo</a></p>
+</footer>
+
+<section class="selecao" id="selecao" aria-label="Logos selecionadas" hidden>
+  <p id="sel-texto" role="status"></p>
+  <label><span>Formato</span>
+    <select id="sel-formato" aria-label="Formato dos arquivos"><option value="svg">SVG</option><option value="png">PNG</option><option value="ambos">SVG e PNG</option></select>
+  </label>
+  <button type="button" class="cheio" id="sel-baixar"><svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg><span>Baixar ZIP</span></button>
+  <button type="button" class="texto" id="sel-limpar">Limpar</button>
+</section>
+
+<dialog id="ficha" class="ficha" aria-labelledby="f-nome">
+  <div class="f-palco" id="f-palco" data-fundo="claro">
+    <img id="f-img" alt="" width="256" height="256">
+    <div class="f-fundos" role="group" aria-label="Fundo da prévia">
+      <button type="button" data-fundo="claro">Claro</button><button type="button" data-fundo="escuro">Escuro</button><button type="button" data-fundo="xadrez">Transparente</button>
+    </div>
+  </div>
+  <div class="f-dados">
+    <div class="f-topo">
+      <button type="button" class="so-icone" id="f-antes" aria-label="Logo anterior"><svg class="i"><use href="#i-antes"/></svg></button>
+      <button type="button" class="so-icone" id="f-depois" aria-label="Próxima logo"><svg class="i"><use href="#i-depois"/></svg></button>
+      <button type="button" class="so-icone" id="f-fechar" aria-label="Fechar"><svg class="i"><use href="#i-fechar"/></svg></button>
+    </div>
+    <h2 id="f-nome" tabindex="-1" autofocus></h2>
+    <p class="f-cats" id="f-cats"></p>
+    <p class="f-nota" id="f-nota" hidden></p>
+    <div class="f-baixar">
+      <a class="cheio" id="f-svg"><svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg>Baixar SVG</a>
+      <div class="f-png">
+        <button type="button" class="cheio" id="f-png"><svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg>Baixar PNG</button>
+        <select id="f-tam" aria-label="Tamanho do PNG"><option value="256">256 px</option><option value="512">512 px</option><option value="1024">1024 px</option><option value="2048">2048 px</option></select>
+      </div>
+    </div>
+    <h3>Copiar</h3>
+    <div class="f-copiar">
+      <button type="button" data-copiar="imagem">Imagem</button><button type="button" data-copiar="svg">Código SVG</button><button type="button" data-copiar="link">Link do arquivo</button><button type="button" data-copiar="html">HTML</button>
+    </div>
+    <dl id="f-codigos"></dl>
+    <p class="f-links"><a id="f-fonte" target="_blank" rel="noopener noreferrer">De onde veio</a><a id="f-erro" target="_blank" rel="noopener noreferrer">Avisar um erro</a></p>
+  </div>
+</dialog>
+
+<div class="recado" id="recado" role="status" aria-live="polite"></div>
+
+<template id="t-seta"><svg class="i" aria-hidden="true"><use href="#i-baixar"/></svg></template>
+<template id="t-card">
+  <li class="card">
+    <div class="quadro"><button type="button" class="abrir"><img alt="" width="256" height="256" loading="lazy" decoding="async"></button><input type="checkbox" class="escolher"></div>
+    <p class="nome"></p>
+    <p class="detalhe"></p>
+    <p class="baixar"></p>
+  </li>
+</template>
+</body>
+</html>
