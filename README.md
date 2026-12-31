@@ -1,11 +1,11 @@
-<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto e Operadoras do Brasil</h1>
+<h1 align="center">Logos de Bancos, Bandeiras, Vouchers, Adquirentes, Subadquirentes, Carteiras Digitais, Cripto, Recargas e Operadoras do Brasil</h1>
 
 <p align="center">
-  460 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
+  471 logos organizadas por categoria, todas em 256×256, com fundo transparente e nomes fáceis de achar.
 </p>
 
 <p align="center">
-  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas e operadoras do Brasil" width="900">
+  <img src="./previa/capa.png" alt="Logos de bancos, bandeiras, vouchers, adquirentes, subadquirentes, carteiras digitais, meios de pagamento, criptomoedas, recargas e operadoras do Brasil" width="900">
 </p>
 
 <p align="center">
@@ -24,13 +24,14 @@ Checkout, maquininha, tela de recarga, lista de bancos para Pix, comparador de t
 | [Carteiras digitais](#carteiras-digitais) | 22 | [`logos/carteiras-digitais`](./logos/carteiras-digitais) |
 | [Meios de pagamento](#meios-de-pagamento) | 7 | [`logos/meios-de-pagamento`](./logos/meios-de-pagamento) |
 | [Criptomoedas](#criptomoedas) | 5 | [`logos/cripto`](./logos/cripto) |
+| [Recargas e serviços digitais](#recargas-e-serviços-digitais) | 15 | [`logos/recargas`](./logos/recargas) |
 | [Operadoras](#operadoras) | 8 | [`logos/operadoras`](./logos/operadoras) |
 
 Algumas marcas aparecem em mais de uma categoria, como PicPay e Mercado Pago. No total elas contam uma vez só.
 
-Todas têm **PNG**, e 304 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
+Todas têm **PNG**, e 310 delas também têm **SVG**, que fica nítido em qualquer tamanho. Dessas, 65 foram vetorizadas a partir de uma imagem: são traçados fiéis, não os arquivos originais das marcas, e estão marcadas com `"vetorizado": true` em [`dados/logos.json`](./dados/logos.json).
 
-Outras 22 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
+Outras 24 só foram encontradas em imagens pequenas e aparecem nas tabelas como "baixa resolução". Se você tiver o arquivo original de alguma, [envie para cá](#como-contribuir).
 
 O [relatório de atualização](./LOGO_UPDATE_REPORT.md) mostra, marca por marca, a fonte consultada, a data e o que ainda falta confirmar.
 
@@ -662,6 +663,30 @@ USDT e USDC acompanham o dólar. BRZ e BRLA acompanham o real.
 | USDC (USD Coin) | `usdc` | [svg](./logos/cripto/usdc.svg) · [png](./logos/cripto/usdc.png) |
 | USDT (Tether) | `usdt` | [svg](./logos/cripto/usdt.svg) · [png](./logos/cripto/usdt.png) |
 
+## Recargas e serviços digitais
+
+<img src="./previa/recargas.png" alt="Logos de empresas de recarga e serviços digitais" width="860">
+
+Empresas de recarga de celular, gift cards e distribuição de créditos e serviços digitais.
+
+| Marca | `id` | Arquivos |
+| --- | --- | --- |
+| Bemobi | `bemobi` | [png](./logos/recargas/bemobi.png) |
+| Cardway | `cardway` | [svg](./logos/recargas/cardway.svg) · [png](./logos/recargas/cardway.png) |
+| Celcoin | `celcoin` | [svg](./logos/recargas/celcoin.svg) · [png](./logos/recargas/celcoin.png) |
+| Ding | `ding` | [svg](./logos/recargas/ding.svg) · [png](./logos/recargas/ding.png) |
+| Enterative | `enterative` | [png](./logos/recargas/enterative.png) |
+| epay | `epay` | [svg](./logos/recargas/epay.svg) · [png](./logos/recargas/epay.png) |
+| Incentivale | `incentivale` | [png](./logos/recargas/incentivale.png) (baixa resolução) |
+| Movilway | `movilway` | [png](./logos/recargas/movilway.png) |
+| Ponto Certo | `ponto-certo` | [svg](./logos/recargas/ponto-certo.svg) · [png](./logos/recargas/ponto-certo.png) |
+| RecargaPay | `recargapay` | [svg](./logos/recargas/recargapay.svg) · [png](./logos/recargas/recargapay.png) |
+| Recharge.com | `recharge` | [svg](./logos/recargas/recharge.svg) · [png](./logos/recargas/recharge.png) |
+| Reloadly | `reloadly` | [svg](./logos/recargas/reloadly.svg) · [png](./logos/recargas/reloadly.png) |
+| RV Digital | `rv-digital` | [png](./logos/recargas/rv-digital.png) (baixa resolução) |
+| Servlot | `servlot` | [svg](./logos/recargas/servlot.svg) · [png](./logos/recargas/servlot.png) |
+| Ubiqfy | `ubiqfy` | [png](./logos/recargas/ubiqfy.png) (para fundo escuro) |
+
 ## Operadoras
 
 <img src="./previa/operadoras.png" alt="Logos de operadoras de telefonia" width="700">
@@ -703,7 +728,7 @@ Os arquivos de `logos/` são gerados. Para mudar uma logo, mexa sempre no origin
 **Adicionar uma logo**
 
 1. Coloque o arquivo em `fontes/<categoria>/<id>.svg`, ou `.png` se não houver SVG. O `id` usa minúsculas, sem acentos e com hífens.
-2. Inclua a entrada em `dados/logos.json`. O arquivo fica na pasta da primeira categoria da lista. Se `adquirentes`, `subadquirentes` ou `carteiras-digitais` vier depois, a cópia nessa pasta é criada sozinha.
+2. Inclua a entrada em `dados/logos.json`. O arquivo fica na pasta da primeira categoria da lista. Se `adquirentes`, `subadquirentes`, `carteiras-digitais` ou `recargas` vier depois, a cópia nessa pasta é criada sozinha.
 3. Registre a fonte oficial, a data e o status em `dados/verificacao.json`.
 4. Se o arquivo tiver fundo branco que não faz parte da marca, inclua o `id` em `fontes/opcoes.json`.
 5. Rode `npm run tudo`.
@@ -722,11 +747,11 @@ Representa uma das marcas e quer pedir correção ou remoção? [Abra uma issue]
 
 ## Créditos
 
-As logos de bancos, as de Adyen, Cielo, Getnet, InfinitePay, Mercado Pago, PagBank, Stone e SumUp e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo e Pinfinance foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
+As logos de bancos, as de Adyen, Cielo, Getnet, InfinitePay, Mercado Pago, PagBank, Stone e SumUp e os códigos ISPB e COMPE vêm do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), de **Rafael Matos**, sob licença MIT. Lá você encontra a base completa, com a origem de cada arquivo e pacote para npm. Aqui os arquivos foram renomeados, agrupados por categoria e enquadrados em 256×256. Banestes, BRB, Dock, meutudo, Pinfinance e RecargaPay foram trocadas ou incluídas depois, a partir dos canais das próprias marcas.
 
 Avancard e Mais! também partem de arquivos desse projeto, assim como a imagem usada na Senff e a parte "btg" da BTG Pay, completada a partir de uma foto de divulgação do cartão.
 
-JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As outras adquirentes e as logos de subadquirentes, carteiras digitais e criptomoedas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
+JCB, Discover, UnionPay e Cirrus vêm do projeto [gilbarbara/logos](https://github.com/gilbarbara/logos), em domínio público (CC0). As outras adquirentes e as logos de subadquirentes, carteiras digitais, criptomoedas e recargas incluídas em dezembro de 2026 vêm dos sites das próprias marcas ou dos aplicativos oficiais na App Store. As demais logos vêm dos sites das próprias marcas, do [Wikimedia Commons](https://commons.wikimedia.org/), de páginas que listam bandeiras aceitas em maquininhas e de arquivos reunidos pelo autor. Quando a origem é conhecida, o endereço está no campo `fonte` de [`dados/logos.json`](./dados/logos.json).
 
 Os textos, os dados e os exemplos de código estão sob a licença MIT. Os detalhes estão em [`LICENSE.md`](./LICENSE.md).
 

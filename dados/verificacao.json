@@ -106,7 +106,7 @@
   "bancos/qi-tech": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://storage.googleapis.com/qitech-website-documents/qi_logo_blue.svg"},
   "bancos/qqpag": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://api.queroquero.com.br/webapps/assets/assets/logo/icone_QQPag.svg"},
   "bancos/realize": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://http-oof-realize.s3.sa-east-1.amazonaws.com/Logo_Realize_512x512.svg"},
-  "bancos/recargapay": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://cnt.recarga.com/assets/open-finance/recargapay-color.svg"},
+  "bancos/recargapay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://recargapay.com.br/", "alteracao": "Trocada pela logo atual do site, azul e com o nome. A anterior era só o símbolo, em cinza e laranja."},
   "bancos/rendimento": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://cdn.rendimento.com.br/open-banking/logo.svg"},
   "bancos/revolut": {"status": "JÁ ESTAVA ATUALIZADA", "verificado_em": "2026-12-29", "fonte_oficial": "https://assets.revolut.com/Brand/OpenFinance/Logos/Symbol/Revolut%20OpenFinance_BR%20Symbol.svg"},
   "bancos/rodobens": {"status": "PENDENTE DE VERIFICAÇÃO", "verificado_em": "2026-12-29", "fonte_oficial": "https://www.rodobens.com.br", "pendencia": "A fonte oficial não respondeu ou recusou o acesso automático."},
@@ -458,5 +458,16 @@
   "adquirentes/planet": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.weareplanet.com/", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026. A razão social é Planet Payment do Brasil."},
   "adquirentes/saque-e-pague": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.saqueepague.com.br/", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026.", "pendencia": "Falta a logo em SVG."},
   "adquirentes/stripe": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://stripe.com/br", "alteracao": "Incluída. Logo do site da marca. Está entre os credenciadores da lista da Visa de novembro de 2026."},
-  "adquirentes/redeflex": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.redeflex.com.br/", "alteracao": "Incluída. Logo do site da marca. O site informa que ela atua como adquirente desde 2025."}
+  "adquirentes/redeflex": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.redeflex.com.br/", "alteracao": "Incluída. Logo do site da marca. O site informa que ela atua como adquirente desde 2025."},
+  "recargas/cardway": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.cardway.com.br/cardhub/", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/ding": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.ding.com/pt-br/gift-cards/brasil", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/enterative": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.enterative.com.br/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "Falta um arquivo vetorial."},
+  "recargas/epay": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://epaybrasil.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/incentivale": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://incentivale.com.br/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O maior arquivo do site tem 165 × 99 pixels. Falta um maior ou vetorial."},
+  "recargas/movilway": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://movilway.com/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "Falta um arquivo vetorial."},
+  "recargas/recharge": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.recharge.com/en/br", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/reloadly": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://www.reloadly.com/", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/rv-digital": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://rvdigitalbrasil.com.br/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O arquivo mais nítido do site tem 100 × 100 pixels; o de 512 é uma imagem menor esticada. Falta um maior ou vetorial."},
+  "recargas/servlot": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://servlot.com.br/", "alteracao": "Incluída. Logo do site da marca."},
+  "recargas/ubiqfy": {"status": "ATUALIZADA", "verificado_em": "2026-12-31", "fonte_oficial": "https://ubiqfy.com/", "alteracao": "Incluída. Logo do site da marca.", "pendencia": "O site só tem a versão de letras brancas. Falta uma para fundo claro."}
 }

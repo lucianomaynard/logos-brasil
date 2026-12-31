@@ -30,7 +30,7 @@ SOFTWARE.
 
 ## 3. Material de terceiros
 
-As logos de `logos/bancos/` e `logos/adquirentes/` (exceto Banestes, BRB, Dock, meutudo, Pinfinance, Rede, Redeflex, Rendimento Pay, Serveloja, Delfinance, Afinz, Ágilli, Bin, Bolt, Checkout.com, Elavon, Global Payments, Inter Pag, Mulvi Pay, OWN Financial, Pag.aí, Planet, SafraPay, Saque e Pague, Sipag, Stripe, Unlimit, Vero e Worldpay), os arquivos de Avancard e Senff em `logos/vouchers/`, os de Mais! e parte da BTG Pay em `logos/bandeiras/` e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
+As logos de `logos/bancos/` e `logos/adquirentes/` (exceto Banestes, BRB, Dock, meutudo, Pinfinance, RecargaPay, Rede, Redeflex, Rendimento Pay, Serveloja, Delfinance, Afinz, Ágilli, Bin, Bolt, Checkout.com, Elavon, Global Payments, Inter Pag, Mulvi Pay, OWN Financial, Pag.aí, Planet, SafraPay, Saque e Pague, Sipag, Stripe, Unlimit, Vero e Worldpay), os arquivos de Avancard e Senff em `logos/vouchers/`, os de Mais! e parte da BTG Pay em `logos/bandeiras/` e os códigos de instituições em `dados/logos.json` foram obtidos do projeto [logos-bancos-br](https://github.com/rzmt/logos-bancos-br), versão 0.8.7, distribuído sob a licença MIT abaixo. Assim como neste repositório, a licença daquele projeto não cobre as marcas.
 
 MIT License
 

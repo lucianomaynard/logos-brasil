@@ -25,12 +25,13 @@ export const TITULOS = {
   'carteiras-digitais': 'Carteiras digitais',
   'meios-de-pagamento': 'Meios de pagamento',
   cripto: 'Criptomoedas',
+  recargas: 'Recargas e serviços digitais',
   operadoras: 'Operadoras',
 };
 
 // O arquivo mora na pasta da primeira categoria. Nestas categorias, a logo que mora em outra pasta
 // também ganha uma cópia, para a pasta ficar completa. Ex.: logos/carteiras-digitais/picpay.svg.
-export const COM_COPIA = ['adquirentes', 'subadquirentes', 'carteiras-digitais'];
+export const COM_COPIA = ['adquirentes', 'subadquirentes', 'carteiras-digitais', 'recargas'];
 export function daCategoria(cat, c) {
   if (!COM_COPIA.includes(c)) return cat.filter((e) => e.categorias[0] === c);
   return cat.filter((e) => e.categorias.includes(c)).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
